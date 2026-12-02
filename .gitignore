@@ -1,0 +1,27 @@
+# Dependencies & Remotion caches
+studio/node_modules/
+studio/.remotion/
+studio/.render_tmp/
+studio/out/
+studio/previews/
+*.log
+
+# Heavy media binaries (keep final deliverables organized locally or track metadata/scripts)
+studio/public/broll/*.mp4
+studio/public/broll/*.mov
+studio/public/media/*.mp4
+studio/public/voiceover*.mp3
+studio/public/voiceover*.wav
+studio/public/raw_vo.*
+output/videos/*.mp4
+reference/**/*.mp4
+reference/**/*.mov
+reference/**/*.mkv
+reference/**/*.mp3
+reference/**/*.wav
+!studio/public/sfx/*.wav
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini

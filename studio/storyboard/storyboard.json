@@ -1,0 +1,15 @@
+[
+  {
+    "id": 1,
+    "from": 0,
+    "to": 180,
+    "key": "studio_ready",
+    "chapter": "০১ | স্টুডিও",
+    "type": "hero_stage",
+    "theme": "charcoal",
+    "transition": "dissolve",
+    "headline": "AI Video Studio",
+    "sfx": "click.wav",
+    "spoken": "AI Video Studio ready for new project."
+  }
+]

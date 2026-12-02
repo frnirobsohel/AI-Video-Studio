@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "start": 0.1,
+    "end": 2.9,
+    "text": "AI Video Studio রেডি",
+    "words": [
+      { "text": "AI", "start": 0.1, "end": 0.6 },
+      { "text": "Video", "start": 0.6, "end": 1.3 },
+      { "text": "Studio", "start": 1.3, "end": 2.0 },
+      { "text": "রেডি", "start": 2.0, "end": 2.9 }
+    ]
+  }
+]
