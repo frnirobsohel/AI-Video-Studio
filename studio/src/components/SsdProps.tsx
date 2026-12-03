@@ -188,15 +188,17 @@ export const StorageSpeedPipelineSVG: React.FC<{ frame: number; stage?: "q" | "b
  */
 export const HddPlatterMechanicsSVG: React.FC<{
   frame: number;
+  localFrame?: number;
   variant: "platter" | "rpm_fast" | "magnetism" | "actuator";
-}> = ({ frame, variant }) => {
+  showBits?: boolean;
+}> = ({ frame, localFrame = 0, variant, showBits = false }) => {
   const spinRate = variant === "rpm_fast" ? 28 : 14;
   const spin = (frame * spinRate) % 360;
   const armAngle = variant === "actuator" ? Math.sin(frame * 0.42) * 26 - 8 : Math.sin(frame * 0.16) * 10 - 10;
   const rpm =
     variant === "rpm_fast"
       ? 7200
-      : Math.round(interpolate(frame, [0, 38], [5400, 7200], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }));
+      : Math.round(interpolate(localFrame, [0, 38], [5400, 7200], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }));
 
   return (
     <svg width="1380" height="620" viewBox="0 0 1380 620">
@@ -225,7 +227,7 @@ export const HddPlatterMechanicsSVG: React.FC<{
             />
             {variant === "magnetism" && (
               <text x="380" y="148" textAnchor="middle" fill="#FFFFFF" fontSize="16" fontWeight="900" fontFamily="JetBrains Mono">
-                {idx % 2 === 0 ? "N" : "S"}
+                {showBits ? (idx % 2 === 0 ? "1" : "0") : idx % 2 === 0 ? "N" : "S"}
               </text>
             )}
           </g>
@@ -316,16 +318,21 @@ export const PendriveToNandSVG: React.FC<{ frame: number; zoomChip?: boolean }> 
 /**
  * Full-Stage 2.5" SATA vs Chewing-Gum M.2 NVMe Slot Installation
  */
-export const SataVsNvmeFormSVG: React.FC<{ frame: number; focusNvme?: boolean }> = ({ frame, focusNvme = false }) => {
+export const SataVsNvmeFormSVG: React.FC<{ frame: number; localFrame?: number; focusNvme?: boolean; leapBadge?: boolean }> = ({
+  frame,
+  localFrame = 0,
+  focusNvme = false,
+  leapBadge = false,
+}) => {
   const slideIn = focusNvme
-    ? interpolate(frame, [0, 24], [110, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })
+    ? interpolate(localFrame, [0, 24], [110, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })
     : 0;
   const pulse = (frame * 14) % 300;
 
   return (
     <svg width="1440" height="580" viewBox="0 0 1440 580">
       {/* 2.5" SATA SSD Left */}
-      <g opacity={focusNvme ? 0.45 : 1}>
+      <g opacity={focusNvme || leapBadge ? 0.45 : 1}>
         <rect x="75" y="100" width="430" height="330" rx="20" fill="#14171C" stroke="#94A3B8" strokeWidth="6" />
         <rect x="115" y="148" width="350" height="190" rx="8" fill="#1E293B" />
         <text x="290" y="232" textAnchor="middle" fill="#EAE5D9" fontSize="36" fontWeight="900" fontFamily="Plus Jakarta Sans">
@@ -339,8 +346,16 @@ export const SataVsNvmeFormSVG: React.FC<{ frame: number; focusNvme?: boolean }>
         </text>
       </g>
 
-      {/* Arrow */}
+      {/* Arrow (+ Optional 25x Evolution Leap Pill) */}
       <path d="M 555 265 L 645 265 M 620 240 L 645 265 L 620 290" stroke="#FACC15" strokeWidth="8" fill="none" strokeLinecap="round" strokeLinejoin="round" />
+      {leapBadge && (
+        <g>
+          <rect x="520" y="172" width="160" height="44" rx="8" fill="#16A34A" stroke="#FACC15" strokeWidth="3" />
+          <text x="600" y="202" textAnchor="middle" fill="#FFFFFF" fontSize="20" fontWeight="900" fontFamily="JetBrains Mono">
+            UP TO 25x!
+          </text>
+        </g>
+      )}
 
       {/* Direct Motherboard M.2 Socket Right */}
       <rect x="695" y="85" width="675" height="360" rx="20" fill="#0F172A" stroke="#2E4AE8" strokeWidth="5" />
@@ -551,12 +566,36 @@ export const ComparisonPointGraphicSVG: React.FC<{
  */
 export const BootStopwatchDuelSVG: React.FC<{
   frame: number;
-  phase?: "hdd" | "ssd" | "both";
+  phase?: "both" | "hdd_early" | "hdd_late" | "ssd_run" | "ssd_done";
 }> = ({ frame, phase = "both" }) => {
-  const hddSec = phase === "ssd" ? 60 : phase === "both" ? 0 : Math.round(interpolate(frame, [2, 52], [12, 60], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }));
-  const ssdSec = phase === "hdd" || phase === "both" ? 0 : Math.round(interpolate(frame, [2, 24], [0, 12], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }));
-  const hddBar = phase === "ssd" ? 100 : phase === "both" ? 18 : Math.min(100, interpolate(frame, [2, 52], [18, 92], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }));
-  const ssdBar = phase === "hdd" ? 0 : phase === "both" ? 18 : Math.min(100, interpolate(frame, [2, 24], [5, 100], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }));
+  const hddSec =
+    phase === "both"
+      ? 0
+      : phase === "hdd_early"
+        ? Math.round(interpolate(frame, [0, 75], [8, 38], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }))
+        : phase === "hdd_late"
+          ? Math.round(interpolate(frame, [0, 75], [38, 60], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }))
+          : 60;
+  const ssdSec =
+    phase === "ssd_done"
+      ? 12
+      : phase === "ssd_run"
+        ? Math.round(interpolate(frame, [0, 48], [1, 12], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }))
+        : 0;
+  const hddBar =
+    phase === "both"
+      ? 16
+      : phase === "hdd_early"
+        ? Math.min(65, interpolate(frame, [0, 75], [16, 62], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }))
+        : 94;
+  const ssdBar =
+    phase === "ssd_done"
+      ? 100
+      : phase === "ssd_run"
+        ? Math.min(100, interpolate(frame, [0, 48], [12, 100], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }))
+        : 14;
+  const hddFocus = phase === "hdd_early" || phase === "hdd_late";
+  const ssdFocus = phase === "ssd_run" || phase === "ssd_done";
 
   return (
     <div style={{ position: "absolute", inset: 0, display: "flex" }}>
@@ -569,14 +608,14 @@ export const BootStopwatchDuelSVG: React.FC<{
           display: "flex",
           flexDirection: "column",
           justifyContent: "center",
-          opacity: phase === "ssd" ? 0.55 : 1,
+          opacity: ssdFocus ? 0.45 : 1,
         }}
       >
         <div style={{ fontFamily: "'JetBrains Mono', monospace", fontSize: 22, fontWeight: 900, color: "#E63B2E", letterSpacing: "3px", marginBottom: 14 }}>
           HDD BOOT TEST • SLOW
         </div>
         <div style={{ fontFamily: "'JetBrains Mono', monospace", fontSize: 168, fontWeight: 900, color: "#E63B2E", lineHeight: 0.92 }}>
-          {phase === "both" ? "??s" : `${hddSec}s+`}
+          {phase === "both" ? "??s" : phase === "hdd_early" ? `${hddSec}s` : `${hddSec}s+`}
         </div>
         <div style={{ width: "100%", height: 22, backgroundColor: "rgba(255,255,255,0.12)", borderRadius: 4, marginTop: 28, overflow: "hidden" }}>
           <div style={{ width: `${hddBar}%`, height: "100%", backgroundColor: "#E63B2E" }} />
@@ -597,14 +636,14 @@ export const BootStopwatchDuelSVG: React.FC<{
           display: "flex",
           flexDirection: "column",
           justifyContent: "center",
-          opacity: phase === "hdd" ? 0.4 : 1,
+          opacity: hddFocus ? 0.35 : 1,
         }}
       >
         <div style={{ fontFamily: "'JetBrains Mono', monospace", fontSize: 22, fontWeight: 900, color: "#4ADE80", letterSpacing: "3px", marginBottom: 14 }}>
           SSD BOOT TEST • INSTANT
         </div>
         <div style={{ fontFamily: "'JetBrains Mono', monospace", fontSize: 168, fontWeight: 900, color: "#4ADE80", lineHeight: 0.92 }}>
-          {phase === "hdd" ? "..." : phase === "both" ? "?s" : `${ssdSec}s`}
+          {hddFocus ? "..." : phase === "both" ? "?s" : `${ssdSec}s`}
         </div>
         <div style={{ width: "100%", height: 22, backgroundColor: "rgba(255,255,255,0.12)", borderRadius: 4, marginTop: 28, overflow: "hidden" }}>
           <div style={{ width: `${ssdBar}%`, height: "100%", backgroundColor: "#4ADE80" }} />
@@ -620,11 +659,12 @@ export const BootStopwatchDuelSVG: React.FC<{
 /**
  * Full-Stage Progressive Axised Storage Speed Race Chart (1520px wide)
  */
-export const StorageSpeedRaceChartSVG: React.FC<{ frame: number; revealStage?: 1 | 2 | 3 | 4 }> = ({
-  frame,
-  revealStage = 4,
-}) => {
-  const k = Math.min(1, frame / 24);
+export const StorageSpeedRaceChartSVG: React.FC<{
+  frame: number;
+  revealStage?: 0 | 1 | 2 | 3 | 4;
+  animateBar?: boolean;
+}> = ({ frame, revealStage = 4, animateBar = true }) => {
+  const k = animateBar ? Math.min(1, frame / 22) : 1;
   const eased = 1 - Math.pow(1 - k, 3);
 
   const bars = [
@@ -876,7 +916,8 @@ export const SmartHybridComboSVG: React.FC<{ frame: number; focusDrive?: "both" 
 export const HddVsSsdComparisonTableSVG: React.FC<{
   activeRow: number;
   frame: number;
-}> = ({ activeRow, frame }) => {
+  animateRow?: boolean;
+}> = ({ activeRow, frame, animateRow = true }) => {
   const rows = [
     {
       idx: 1,
@@ -945,7 +986,7 @@ export const HddVsSsdComparisonTableSVG: React.FC<{
         const y = headerH + i * rowH;
         const isReached = r.idx <= activeRow;
         const isCurrent = r.idx === activeRow;
-        const enterScale = isCurrent ? Math.min(1, frame / 10) : 1;
+        const enterScale = isCurrent && animateRow ? Math.min(1, frame / 10) : 1;
         const opacity = isReached ? 0.3 + 0.7 * enterScale : 0.16;
         const rowBg = isCurrent ? "rgba(250,204,21,0.14)" : i % 2 === 0 ? "#181C24" : "#12151C";
 
