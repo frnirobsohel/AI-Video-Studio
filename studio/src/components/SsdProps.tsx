@@ -692,31 +692,71 @@ export const PriceRatioComparisonSVG: React.FC<{ frame: number }> = ({ frame }) 
 /**
  * Full-Stage Smart Hybrid Combo Blueprint (256/512GB SSD = OS/Apps + 1TB+ HDD = Data)
  */
-export const SmartHybridComboSVG: React.FC<{ frame: number; focusDrive?: "both" | "ssd" | "hdd" }> = ({
+export const SmartHybridComboSVG: React.FC<{ frame: number; focusDrive?: "both" | "ssd" | "hdd" | "avoid_big_ssd" }> = ({
   frame,
   focusDrive = "both",
 }) => {
   const pulse = (frame * 12) % 240;
-  return (
-    <svg width="1460" height="580" viewBox="0 0 1460 580">
-      {/* SSD OS Drive Left */}
-      <g opacity={focusDrive === "hdd" ? 0.45 : 1}>
-        <rect x="65" y="80" width="600" height="410" rx="22" fill="#0F172A" stroke="#38BDF8" strokeWidth={focusDrive === "ssd" ? "8" : "5"} />
-        <rect x="110" y="122" width="230" height="50" rx="6" fill="#2E4AE8" />
-        <text x="225" y="155" textAnchor="middle" fill="#FFFFFF" fontSize="22" fontWeight="900" fontFamily="JetBrains Mono">
-          DRIVE C: • SSD
+  if (focusDrive === "avoid_big_ssd") {
+    const enter = spring({ frame, fps: 30, config: { damping: 16, stiffness: 185 } });
+    return (
+      <svg width="1460" height="580" viewBox="0 0 1460 580" style={{ opacity: enter }}>
+        {/* Left: Huge Expensive 1TB+ SSD (Avoid!) */}
+        <rect x="115" y="75" width="580" height="420" rx="22" fill="#2A1215" stroke="#E63B2E" strokeWidth="7" />
+        <rect x="160" y="118" width="265" height="50" rx="6" fill="#E63B2E" />
+        <text x="292" y="151" textAnchor="middle" fill="#FFFFFF" fontSize="22" fontWeight="900" fontFamily="JetBrains Mono">
+          AVOID HUGE SSD ✗
         </text>
-        <text x="110" y="236" fill="#EAE5D9" fontSize="48" fontWeight="800" fontFamily="Hind Siliguri">
+        <text x="160" y="238" fill="#EAE5D9" fontSize="54" fontWeight="900" fontFamily="Hind Siliguri">
+          ১ TB+ বড় SSD
+        </text>
+        <text x="160" y="306" fill="#FCA5A5" fontSize="32" fontWeight="700" fontFamily="Hind Siliguri">
+          ✗ একসাথে অনেক বাড়তি খরচ
+        </text>
+        <text x="160" y="358" fill="#94A3B8" fontSize="26" fontWeight="600" fontFamily="Hind Siliguri">
+          বাজেট কম থাকলে কেনার দরকার নেই
+        </text>
+        {/* Bold Red Cross / Strike Pill */}
+        <circle cx="620" cy="148" r="36" fill="#E63B2E" stroke="#EAE5D9" strokeWidth="4" />
+        <path d="M 604 132 L 636 164 M 636 132 L 604 164" stroke="#FFFFFF" strokeWidth="8" strokeLinecap="round" />
+
+        {/* Arrow -> Smart Windows SSD */}
+        <path d="M 730 285 L 820 285 M 795 258 L 820 285 L 795 312" stroke="#FACC15" strokeWidth="9" fill="none" strokeLinecap="round" strokeLinejoin="round" />
+
+        {/* Right Hint Card: Small Windows SSD */}
+        <rect x="855" y="105" width="500" height="360" rx="22" fill="#0F172A" stroke="#38BDF8" strokeWidth="5" opacity="0.88" />
+        <text x="1105" y="175" textAnchor="middle" fill="#38BDF8" fontSize="22" fontWeight="900" fontFamily="JetBrains Mono">
+          SMARTER ALTERNATIVE →
+        </text>
+        <text x="1105" y="255" textAnchor="middle" fill="#EAE5D9" fontSize="42" fontWeight="800" fontFamily="Hind Siliguri">
           ২৫৬ / ৫১২ GB SSD
         </text>
-        <text x="110" y="304" fill="#4ADE80" fontSize="30" fontWeight="700" fontFamily="Hind Siliguri">
-          ✓ অপারেটিং সিস্টেম (Windows)
+        <text x="1105" y="315" textAnchor="middle" fill="#4ADE80" fontSize="28" fontWeight="700" fontFamily="Hind Siliguri">
+          + পুরোনো / সাশ্রয়ী HDD
         </text>
-        <text x="110" y="356" fill="#4ADE80" fontSize="30" fontWeight="700" fontFamily="Hind Siliguri">
-          ✓ জরুরি সফটওয়্যার ও ব্রাউজার
+      </svg>
+    );
+  }
+  return (
+    <svg width="1460" height="580" viewBox="0 0 1460 580">
+      {/* HDD Archive Drive Left (1st) */}
+      <g opacity={focusDrive === "ssd" ? 0.45 : 1}>
+        <rect x="65" y="80" width="600" height="410" rx="22" fill="#1E293B" stroke="#FACC15" strokeWidth={focusDrive === "hdd" ? "8" : "5"} />
+        <rect x="110" y="122" width="230" height="50" rx="6" fill="#E63B2E" />
+        <text x="225" y="155" textAnchor="middle" fill="#FFFFFF" fontSize="22" fontWeight="900" fontFamily="JetBrains Mono">
+          DRIVE D: • HDD
         </text>
-        <text x="110" y="430" fill="#38BDF8" fontSize="24" fontWeight="700" fontFamily="Hind Siliguri">
-          সুপারফাস্ট স্পিডের চাবিকাঠি!
+        <text x="110" y="236" fill="#EAE5D9" fontSize="48" fontWeight="800" fontFamily="Hind Siliguri">
+          ১ TB+ বড় HDD
+        </text>
+        <text x="110" y="304" fill="#FACC15" fontSize="30" fontWeight="700" fontFamily="Hind Siliguri">
+          ✓ মুভি, ছবি ও প্রজেক্ট ফাইল
+        </text>
+        <text x="110" y="356" fill="#FACC15" fontSize="30" fontWeight="700" fontFamily="Hind Siliguri">
+          ✓ বিশাল ডেটা ব্যাকআপ
+        </text>
+        <text x="110" y="430" fill="#94A3B8" fontSize="24" fontWeight="700" fontFamily="Hind Siliguri">
+          কম বাজেটে বেশি জায়গা!
         </text>
       </g>
 
@@ -727,24 +767,24 @@ export const SmartHybridComboSVG: React.FC<{ frame: number; focusDrive?: "both" 
       </text>
       <circle cx={680 + (pulse % 100)} cy="285" r="7" fill="#FACC15" opacity="0.7" />
 
-      {/* HDD Archive Drive Right */}
-      <g opacity={focusDrive === "ssd" ? 0.45 : 1}>
-        <rect x="795" y="80" width="600" height="410" rx="22" fill="#1E293B" stroke="#FACC15" strokeWidth={focusDrive === "hdd" ? "8" : "5"} />
-        <rect x="840" y="122" width="230" height="50" rx="6" fill="#E63B2E" />
+      {/* SSD OS Drive Right (2nd — Windows Part) */}
+      <g opacity={focusDrive === "hdd" ? 0.45 : 1}>
+        <rect x="795" y="80" width="600" height="410" rx="22" fill="#0F172A" stroke="#38BDF8" strokeWidth={focusDrive === "ssd" ? "8" : "5"} />
+        <rect x="840" y="122" width="230" height="50" rx="6" fill="#2E4AE8" />
         <text x="955" y="155" textAnchor="middle" fill="#FFFFFF" fontSize="22" fontWeight="900" fontFamily="JetBrains Mono">
-          DRIVE D: • HDD
+          DRIVE C: • SSD
         </text>
         <text x="840" y="236" fill="#EAE5D9" fontSize="48" fontWeight="800" fontFamily="Hind Siliguri">
-          ১ TB+ বড় HDD
+          ২৫৬ / ৫১২ GB SSD
         </text>
-        <text x="840" y="304" fill="#FACC15" fontSize="30" fontWeight="700" fontFamily="Hind Siliguri">
-          ✓ মুভি, ছবি ও প্রজেক্ট ফাইল
+        <text x="840" y="304" fill="#4ADE80" fontSize="30" fontWeight="700" fontFamily="Hind Siliguri">
+          ✓ অপারেটিং সিস্টেম (Windows)
         </text>
-        <text x="840" y="356" fill="#FACC15" fontSize="30" fontWeight="700" fontFamily="Hind Siliguri">
-          ✓ বিশাল ডেটা ব্যাকআপ
+        <text x="840" y="356" fill="#4ADE80" fontSize="30" fontWeight="700" fontFamily="Hind Siliguri">
+          ✓ জরুরি সফটওয়্যার ও ব্রাউজার
         </text>
-        <text x="840" y="430" fill="#94A3B8" fontSize="24" fontWeight="700" fontFamily="Hind Siliguri">
-          কম বাজেটে বেশি জায়গা!
+        <text x="840" y="430" fill="#38BDF8" fontSize="24" fontWeight="700" fontFamily="Hind Siliguri">
+          সুপারফাস্ট স্পিডের চাবিকাঠি!
         </text>
       </g>
     </svg>
