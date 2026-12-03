@@ -548,7 +548,7 @@ export const BootStopwatchDuelSVG: React.FC<{
           <div style={{ width: `${hddBar}%`, height: "100%", backgroundColor: "#E63B2E" }} />
         </div>
         <div style={{ fontFamily: "'Hind Siliguri', sans-serif", fontSize: 44, fontWeight: 700, color: "#EAE5D9", marginTop: 24 }}>
-          ৪০ থেকে ৬০+ সেকেন্ড অপেক্ষা
+          {phase === "both" ? "বুট হতে কত সময় লাগে?" : "৪০ থেকে ৬০+ সেকেন্ড অপেক্ষা"}
         </div>
       </div>
 
@@ -576,7 +576,7 @@ export const BootStopwatchDuelSVG: React.FC<{
           <div style={{ width: `${ssdBar}%`, height: "100%", backgroundColor: "#4ADE80" }} />
         </div>
         <div style={{ fontFamily: "'Hind Siliguri', sans-serif", fontSize: 44, fontWeight: 700, color: "#EAE5D9", marginTop: 24 }}>
-          মাত্র ১০ থেকে ১৫ সেকেন্ডে রেডি ✓
+          {phase === "both" ? "চোখের পলকেই রেডি?" : "মাত্র ১০ থেকে ১৫ সেকেন্ডে রেডি ✓"}
         </div>
       </div>
     </div>
