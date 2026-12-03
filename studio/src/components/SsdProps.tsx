@@ -132,35 +132,44 @@ export const PcInteriorVaultSVG: React.FC<{ frame: number; activeLayer?: 0 | 1 |
 /**
  * Storage Boot & App Open Pipeline Diagram (Full-Width Animated Bus)
  */
-export const StorageSpeedPipelineSVG: React.FC<{ frame: number; stage?: "q" | "flow" }> = ({ frame, stage = "flow" }) => {
-  const pkgX = (frame * 15) % 440;
+export const StorageSpeedPipelineSVG: React.FC<{ frame: number; stage?: "q" | "bridge" | "lock" }> = ({ frame, stage = "lock" }) => {
+  const pkgX = (frame * (stage === "lock" ? 18 : 11)) % 440;
   return (
     <svg width="1460" height="540" viewBox="0 0 1460 540">
       {/* Storage Vault Left */}
-      <rect x="55" y="110" width="340" height="300" rx="16" fill="#14171C" stroke="#E63B2E" strokeWidth="6" />
+      <rect
+        x="55"
+        y="110"
+        width="340"
+        height="300"
+        rx="16"
+        fill="#14171C"
+        stroke={stage === "lock" ? "#FACC15" : "#E63B2E"}
+        strokeWidth={stage === "lock" ? "8" : "5"}
+      />
       {[155, 228, 301].map((y, i) => (
         <g key={i}>
-          <rect x="92" y={y} width="266" height="52" rx="6" fill="#1E293B" />
-          <circle cx="122" cy={y + 26} r="9" fill={i === 0 ? "#4ADE80" : "#FACC15"} />
+          <rect x="92" y={y} width="266" height="52" rx="6" fill={stage === "lock" ? "#1E3A8A" : "#1E293B"} />
+          <circle cx="122" cy={y + 26} r="9" fill={stage === "lock" ? "#4ADE80" : "#FACC15"} />
           <rect x="150" y={y + 18} width="180" height="16" rx="3" fill="#94A3B8" />
         </g>
       ))}
-      <text x="225" y="462" textAnchor="middle" fill="#EAE5D9" fontSize="28" fontWeight="800" fontFamily="Hind Siliguri">
-        স্টোরেজ ডিভাইস
+      <text x="225" y="462" textAnchor="middle" fill={stage === "lock" ? "#FACC15" : "#EAE5D9"} fontSize="28" fontWeight="800" fontFamily="Hind Siliguri">
+        {stage === "lock" ? "স্টোরেজের গতি ✓" : "স্টোরেজ ডিভাইস"}
       </text>
 
       {/* Center Interactive Data Conduit */}
-      <rect x="415" y="226" width="540" height="58" rx="8" fill="#1E293B" stroke="#38BDF8" strokeWidth="4" />
+      <rect x="415" y="226" width="540" height="58" rx="8" fill="#1E293B" stroke={stage === "bridge" ? "#FACC15" : "#38BDF8"} strokeWidth="4" />
       {[0, 145, 290, 410].map((off, idx) => {
         const px = 428 + ((pkgX + off) % 480);
         return <rect key={idx} x={px} y="238" width="48" height="34" rx="4" fill={idx % 2 === 0 ? "#38BDF8" : "#FACC15"} />;
       })}
       <text x="685" y="196" textAnchor="middle" fill="#FACC15" fontSize="24" fontWeight="900" fontFamily="JetBrains Mono">
-        {stage === "q" ? "SYSTEM SPEED = STORAGE SPEED ?" : "DATA TRANSFER SPEED"}
+        {stage === "q" ? "পিসি কত দ্রুত চলবে?" : stage === "bridge" ? "নির্ভর করে কিসের ওপর →" : "STORAGE SPEED = PC SPEED ✓"}
       </text>
 
       {/* Monitor / Workspace Reveal Right */}
-      <rect x="975" y="85" width="420" height="310" rx="16" fill="#0F172A" stroke="#2E4AE8" strokeWidth="6" />
+      <rect x="975" y="85" width="420" height="310" rx="16" fill="#0F172A" stroke={stage === "q" ? "#FACC15" : "#2E4AE8"} strokeWidth="6" />
       <rect x="1008" y="118" width="354" height="244" rx="6" fill="#1E293B" />
       <rect x="1032" y="146" width="306" height="44" rx="4" fill="#2E4AE8" />
       <rect x="1032" y="210" width="184" height="126" rx="4" fill="#4ADE80" opacity={0.85} />
@@ -373,33 +382,57 @@ export const SataVsNvmeFormSVG: React.FC<{ frame: number; focusNvme?: boolean }>
 export const ComparisonPointGraphicSVG: React.FC<{
   mode: "durability" | "noise_heat" | "power";
   frame: number;
-}> = ({ mode, frame }) => {
+  step?: string;
+}> = ({ mode, frame, step = "loss" }) => {
   const f2 = onTwos(frame, 2);
 
   if (mode === "durability") {
-    const dropY = Math.min(28, frame * 1.4);
-    const impactShake = frame >= 18 ? Math.sin(frame * 1.9) * 8 : 0;
-    const crackOpacity = frame >= 18 ? 1 : 0.2;
+    const isIntro = step === "intro";
+    const isMoving = step === "moving";
+    const isDrop = step === "drop";
+    const isLoss = step === "loss";
+
+    const platterSpin = isMoving ? (frame * 16) % 360 : 0;
+    const dropY = isDrop ? Math.min(26, frame * 1.4) : isLoss ? 26 : 0;
+    const impactShake = isDrop && frame >= 12 ? Math.sin(frame * 2.1) * 9 : 0;
+    const crackOpacity = isLoss ? 1 : isDrop && frame >= 14 ? 0.55 : 0;
 
     return (
       <svg width="1440" height="580" viewBox="0 0 1440 580">
-        {/* Left: HDD Platter Suffers Physical Shock */}
+        {/* Left: HDD Platter Progressive Story */}
         <g transform={`translate(${impactShake}, ${dropY})`}>
-          <rect x="80" y="65" width="560" height="410" rx="22" fill="#2A1215" stroke="#E63B2E" strokeWidth="6" />
-          <circle cx="360" cy="255" r="130" fill="#94A3B8" stroke="#EAE5D9" strokeWidth="4" />
-          {/* Shock crack across platter */}
-          <path
-            d="M 275 180 L 350 250 L 325 275 L 435 335"
-            fill="none"
-            stroke="#E63B2E"
-            strokeWidth="10"
-            strokeLinecap="round"
-            opacity={crackOpacity}
-          />
-          <polygon points="180,385 335,260 350,275 205,405" fill="#EAE5D9" stroke="#14171C" strokeWidth="4" />
-          <rect x="170" y="410" width="380" height="48" rx="6" fill="#E63B2E" />
+          <rect x="80" y="65" width="560" height="410" rx="22" fill={isLoss ? "#381217" : "#2A1215"} stroke="#E63B2E" strokeWidth="6" />
+          <g transform={`rotate(${platterSpin} 360 255)`}>
+            <circle cx="360" cy="255" r="130" fill="#94A3B8" stroke="#EAE5D9" strokeWidth="4" />
+            <circle cx="360" cy="255" r="76" fill="none" stroke="#475569" strokeWidth="2.5" strokeDasharray="14 10" />
+            <circle cx="360" cy="255" r="24" fill="#14171C" />
+          </g>
+          {crackOpacity > 0 && (
+            <path
+              d="M 275 180 L 350 250 L 325 275 L 435 335"
+              fill="none"
+              stroke="#E63B2E"
+              strokeWidth="12"
+              strokeLinecap="round"
+              opacity={crackOpacity}
+            />
+          )}
+          <g transform={isMoving ? `rotate(${Math.sin(frame * 0.35) * 14} 180 385)` : undefined}>
+            <polygon points="180,385 335,260 350,275 205,405" fill="#EAE5D9" stroke="#14171C" strokeWidth="4" />
+            <circle cx="342" cy="268" r="8" fill="#E63B2E" />
+          </g>
+          {isDrop && (
+            <path d="M 360 28 L 360 60 M 342 46 L 360 62 L 378 46" stroke="#FACC15" strokeWidth="7" fill="none" strokeLinecap="round" />
+          )}
+          <rect x="150" y="410" width="420" height="48" rx="6" fill="#E63B2E" />
           <text x="360" y="443" textAnchor="middle" fill="#FFFFFF" fontSize="24" fontWeight="800" fontFamily="Hind Siliguri">
-            ধাক্কা বা পড়লেই ডিস্ক ক্র্যাশের ঝুঁকি!
+            {isIntro
+              ? "HDD • যান্ত্রিক চলমান অংশ"
+              : isMoving
+                ? "ভেতরে ঘূর্ণায়মান প্লেট ও সুই"
+                : isDrop
+                  ? "হাত থেকে পড়লে বা ধাক্কা লাগলে!"
+                  : "ডেটা হারানোর ঝুঁকি অনেক বেশি ✗"}
           </text>
         </g>
 
@@ -424,23 +457,24 @@ export const ComparisonPointGraphicSVG: React.FC<{
     const wave = (f2 % 12) / 12;
     const heatRise = (frame * 3) % 60;
     const dbBar = 42 + Math.round(Math.sin(frame * 0.45) * 6);
+    const isHeatFocus = step === "vibrate";
 
     return (
       <svg width="1440" height="580" viewBox="0 0 1440 580">
         {/* Left: Acoustic Vibration + Heat */}
-        <rect x="80" y="70" width="560" height="430" rx="22" fill="#2A1215" stroke="#E63B2E" strokeWidth="6" />
+        <rect x="80" y="70" width="560" height="430" rx="22" fill={isHeatFocus ? "#3B1316" : "#2A1215"} stroke="#E63B2E" strokeWidth="6" />
         <text x="360" y="128" textAnchor="middle" fill="#FACC15" fontSize="26" fontWeight="900" fontFamily="JetBrains Mono">
-          HDD • {dbBar} dB + HEAT
+          {isHeatFocus ? "VIBRATION + THERMAL HEAT ↑" : `HDD • ${dbBar} dB NOISE`}
         </text>
-        {/* Heat waves rising */}
-        {[220, 360, 500].map((hx, idx) => (
+        {/* Heat waves rising (intensify on vibrate/heat step) */}
+        {[190, 290, 360, 430, 520].slice(0, isHeatFocus ? 5 : 3).map((hx, idx) => (
           <path
             key={idx}
-            d={`M ${hx} ${210 - heatRise * 0.4} Q ${hx - 14} ${180 - heatRise * 0.4} ${hx} ${150 - heatRise * 0.4}`}
+            d={`M ${hx} ${210 - heatRise * 0.45} Q ${hx - 16} ${178 - heatRise * 0.45} ${hx} ${146 - heatRise * 0.45}`}
             fill="none"
-            stroke="#FB923C"
-            strokeWidth="5"
-            opacity={0.75}
+            stroke={isHeatFocus ? "#EF4444" : "#FB923C"}
+            strokeWidth={isHeatFocus ? "6" : "4.5"}
+            opacity={isHeatFocus ? 0.95 : 0.6}
             strokeLinecap="round"
           />
         ))}
@@ -453,7 +487,7 @@ export const ComparisonPointGraphicSVG: React.FC<{
         />
         <rect x="170" y="420" width="380" height="50" rx="6" fill="#E63B2E" />
         <text x="360" y="454" textAnchor="middle" fill="#FFFFFF" fontSize="25" fontWeight="800" fontFamily="Hind Siliguri">
-          শব্দ, কম্পন ও বেশি তাপ!
+          {isHeatFocus ? "কম্পন ও গরম তৈরি হয়!" : "চাকা ঘোরার কারণে হালকা শব্দ!"}
         </text>
 
         {/* Right: Calm Cool 0 dB SSD */}
@@ -655,11 +689,56 @@ export const StorageSpeedRaceChartSVG: React.FC<{ frame: number; revealStage?: 1
 /**
  * Full-Stage Evergreen Price/Cost Ratio Scale (1x Cost/GB HDD vs 2x+ Cost/GB SSD)
  */
-export const PriceRatioComparisonSVG: React.FC<{ frame: number }> = ({ frame }) => {
-  const k = Math.min(1, frame / 26);
+export const PriceRatioComparisonSVG: React.FC<{
+  frame: number;
+  step?: "question" | "hdd_crown" | "ratio";
+}> = ({ frame, step = "ratio" }) => {
+  const k = Math.min(1, frame / 24);
   const eased = 1 - Math.pow(1 - k, 3);
   const hddW = 420 * eased;
   const ssdW = 920 * eased;
+
+  if (step === "question") {
+    return (
+      <svg width="1440" height="540" viewBox="0 0 1440 540">
+        <rect x="40" y="45" width="1360" height="450" rx="20" fill="#14171C" stroke="#E2E8F0" strokeWidth="4" />
+        <text x="720" y="136" textAnchor="middle" fill="#FACC15" fontSize="30" fontWeight="900" fontFamily="JetBrains Mono">
+          SSD CHECKLIST • কোনো অসুবিধা কি আছে?
+        </text>
+        {[
+          { lbl: "স্থায়িত্ব ✓", col: "#16A34A", x: 130 },
+          { lbl: "নীরবতা ✓", col: "#16A34A", x: 435 },
+          { lbl: "সুপারফাস্ট ✓", col: "#16A34A", x: 740 },
+          { lbl: "দাম ?", col: "#E63B2E", x: 1045 },
+        ].map((box, i) => (
+          <g key={i}>
+            <rect x={box.x} y="210" width="265" height="175" rx="14" fill="#1E293B" stroke={box.col} strokeWidth="6" />
+            <text x={box.x + 132} y="310" textAnchor="middle" fill={box.col === "#E63B2E" ? "#FACC15" : "#4ADE80"} fontSize="42" fontWeight="900" fontFamily="Hind Siliguri">
+              {box.lbl}
+            </text>
+          </g>
+        ))}
+      </svg>
+    );
+  }
+
+  if (step === "hdd_crown") {
+    return (
+      <svg width="1440" height="540" viewBox="0 0 1440 540">
+        <rect x="40" y="45" width="1360" height="450" rx="20" fill="#14171C" stroke="#4ADE80" strokeWidth="5" />
+        <text x="720" y="128" textAnchor="middle" fill="#4ADE80" fontSize="28" fontWeight="900" fontFamily="JetBrains Mono">
+          WHERE HDD STILL WINS ✓
+        </text>
+        <rect x="190" y="185" width="1060" height="225" rx="16" fill="#0F172A" stroke="#4ADE80" strokeWidth="6" />
+        <text x="720" y="276" textAnchor="middle" fill="#EAE5D9" fontSize="56" fontWeight="900" fontFamily="Hind Siliguri">
+          HDD • কম খরচে বেশি স্টোরেজ ✓
+        </text>
+        <text x="720" y="346" textAnchor="middle" fill="#FACC15" fontSize="32" fontWeight="700" fontFamily="Hind Siliguri">
+          এই একটা জায়গায় এখনো হার্ডডিস্ক এগিয়ে!
+        </text>
+      </svg>
+    );
+  }
 
   return (
     <svg width="1440" height="540" viewBox="0 0 1440 540">
