@@ -1,46 +1,37 @@
 ---
 name: self-improver
-description: Autonomous Harness-AI learning module that watches new tutorial and reference videos placed in reference/, extracts actionable editing/scripting/motion/audio techniques, researches GitHub and the web for better patterns, logs external skills without creating messy duplicate folders, and immediately codifies every user correction into permanent rules.
+description: Analyze user-provided video, tutorial, or production feedback and distill relevant, reusable lessons for this repository's scripts and production guides.
 ---
 
-# Self-Improver — Autonomous Learning & Evolution Protocol
+# Self-Improver
 
-This module makes **AI-Video-Studio** improve continuously over time — just like a human editor studying tutorials, dissecting top YouTubers, auditing mistakes, and upgrading their craft permanently.
+Use this guide when the user asks to study reference material or when feedback from a production should become a reusable project lesson. Do not run a continuous watcher or treat every conversation as permission to alter reference files.
 
----
+## Analyze reference material
 
-## Trigger 1 — New Reference or Tutorial Video in `reference/`
-Whenever the user places `.mp4`, `.mov`, `.mkv`, `.mp3`, screenshots, or tutorial links in `reference/` (or passes a YouTube/Drive link):
-1. **Never skim or guess.** Run `ffprobe` for exact duration, FPS, resolution, and audio channels.
-2. **Audio Forensics:**
-   - Extract audio -> run `ffmpeg -af volumedetect` (full band AND `lowpass=f=85`) to measure voice presence vs sub-bass cleanliness.
-   - Sample/listen to hook (`0:00–0:35`), body turn, and ending CTA via audio inspection (`read_file` on sliced `.mp3` chunks) to study hook phrasing, pause rhythm, music ducking levels, and SFX restraint.
-3. **Visual Frame Inspection:**
-   - Extract contact sheets across timestamps (start, transitions, key diagrams, tutorials, ending cards) using `ffmpeg -vf "fps=1/5,scale=640:360,xstack=..."` and inspect them visually.
-   - Measure: canvas polarity swaps per minute, headline behavior (concept-locked vs subtitle-clone), subtitle position/word count/bar style, transition duration, character/stickman/diagram style, and overlay clutter vs whitespace.
-4. **Extract & Codify (`2` Steps):**
-   - Append concise structured takeaways into [`../../reference/learned_patterns.md`](../../reference/learned_patterns.md).
-   - If the video is a **Tutorial** (e.g., Remotion technique, After Effects motion rule, color grading, ElevenLabs tip, SEO trick), add actionable code/rule snippets straight into the appropriate file under [`../categories/`](../categories/), [`../scriptwriter/`](../scriptwriter/), or [`../video-producer/`](../video-producer/).
+1. Identify the specific file, link, or clip the user wants analyzed. Check what tools are available and inspect metadata first when the media format supports it.
+2. Review relevant sections of the source: for video, inspect representative scenes across the timeline; for audio, listen to relevant excerpts if audio tools are available. Be clear about what was and was not inspected.
+3. Separate direct observations from interpretation. Note the source and the context so a preference from one genre is not generalized to every video.
+4. Distill only actionable patterns that could help a future task. Prefer a short entry in [`references/learned_patterns.md`](references/learned_patterns.md) or a focused edit to the appropriate category, scriptwriter, or producer guide.
+5. Do not copy whole external repositories or large source passages. Summarize the useful idea, cite or link its source, and respect its license.
 
----
+## Use feedback carefully
 
-## Trigger 2 — External GitHub Skill / Online Research Harvesting
-Whenever a task needs new visual motion, stickman animation, SVG charts, browser asset discovery, or cinematic techniques:
-1. Search online / GitHub for battle-tested open skills & techniques (`cinematic-skill`, `explainer-video-skills`, `motion-skills`, `remotion-best-practices`, `browser-use`).
-2. **Never dump raw external repos across workspace roots.** Archive a concise distilled spec + working snippets inside `reference/external_skills/<repo-name>.md` and log it in [`../../reference/external_skills_log.md`](../../reference/external_skills_log.md).
-3. Test every imported pattern against `audit_v3.cjs` & `100%` beat visual inspection before enabling it as default. (For instance: reject jitter/zoom bloat even if an external skill suggested constant Ken Burns zooming!)
+- Fix the current deliverable when the user's feedback applies to it.
+- Record a correction as a general rule only when it is likely to help future projects. Preserve it as a preference or lesson with its scope, rather than a universal ban.
+- When a problem is caused by code, update the relevant implementation or check only if that work is part of the user's request. A note in a skill does not itself fix a code defect.
+- Avoid storing private, identifying, or one-off user information in reusable project guidance.
 
----
+## External and persistent changes
 
-## Trigger 3 — Live User Feedback & Mistake Prevention Loop
-Whenever the user corrects a flaw OR asks whether a visual/audio idea helps or hurts focus:
-1. **Verify Critically First:** Check real frames or audio spectra before agreeing blindly. If an idea would hurt readability or focus (e.g., rapid dark/light strobing, muddy BGM drones, subtitle-cloning headings), explain *why* clearly and apply the cleaner editorial solution.
-2. **Fix Current Production + Permanent Skill Together:** Never patch only `studio/src/` and forget the skill! Immediately record the failure mode + permanent rule in:
-   - [`../video-producer/lessons_learned.md`](../video-producer/lessons_learned.md)
-   - [`../../SKILL.md`](../../SKILL.md) (if it affects workflow gates or script rules)
-   - [`../../studio/scripts/audit_v3.cjs`](../../studio/scripts/audit_v3.cjs) (automate an error/warning check whenever possible!)
+- Browse or inspect external sources when the user asks for research or when current information is needed. A link supplied for review authorizes reading it for that review, not copying content or modifying the source.
+- Save repository changes locally as requested. Do not commit, push, publish, contact maintainers, or write to an external service unless the user explicitly asks for that action.
+- Before adding a new reference file, check whether an existing guide is the right place. Keep the material focused and link it from the relevant entry point.
 
----
+## Where lessons belong
 
-## Trigger 4 — Persist Improvements to GitHub (`frnirobsohel/AI-Video-Studio`)
-After completing major skill upgrades or absorbing a tutorial/reference study, stage clean markdown/component/script improvements (excluding heavy binaries per `.gitignore`), commit clearly (`skill: absorb <lesson>`), and `git push` to `origin main` so future sessions inherit every improvement from day one.
+- General patterns from a reviewed reference: [`references/learned_patterns.md`](references/learned_patterns.md).
+- Outside resources that materially informed a change: [`references/external_skills_log.md`](references/external_skills_log.md).
+- Script structure and voice: [`../scriptwriter/`](../scriptwriter/).
+- Visual and audio implementation: [`../video-producer/`](../video-producer/).
+- Genre-specific guidance: [`../categories/`](../categories/).

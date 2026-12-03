@@ -1,47 +1,40 @@
 ---
 name: video-producer
-description: Remotion + FFmpeg visual & audio production engine for 1080p@30/60fps Print-Editorial, Dark B-Roll, Tech Comparison, and Tutorial videos with speech-locked beats, 8kHz PCM RMS subtitles, speaker-safe tactile audio, 100% contact-sheet visual audits, live preview, 1280x720 thumbnails, and clean archiving.
+description: Build or revise video storyboards, Remotion scenes, motion graphics, subtitles, audio, thumbnails, and render workflows in this repository.
 ---
 
-# Video Producer Module — Remotion & Audio Craft Engine
+# Video Producer
 
-All production work executes cleanly inside the single unified [`../../studio/`](../../studio/) folder and exports final files to [`../../output/`](../../output/).
+Use this guide for implementation or production work in the repository's Remotion studio. Start by inspecting the current project: do not assume old notes, sample projects, or command recipes still match the active code.
 
----
+## Before editing
 
-## Supporting References & Assets
-- **Style Guide:** [`style_guide.md`](./style_guide.md)
-- **Print-Editorial Blueprint:** [`references/print_editorial_blueprint.md`](./references/print_editorial_blueprint.md)
-- **Master FFmpeg & Audit Cookbook:** [`references/master_cookbook.md`](./references/master_cookbook.md)
-- **15-Video Forensic Benchmark:** [`references/reference_videos_complete_audit.md`](./references/reference_videos_complete_audit.md)
-- **Permanent Failure Modes & Fixes (Lessons 1–18):** [`lessons_learned.md`](./lessons_learned.md)
-- **Unified Studio Engine:** [`../../studio/src/`](../../studio/src/) & [`../../studio/scripts/`](../../studio/scripts/)
+- Read [`../../SKILL.md`](../../SKILL.md) for repository workflow and the relevant category playbook.
+- Inspect `studio/package.json`, `studio/src/Root.tsx`, the active composition, storyboard, and any scripts or assets the change depends on.
+- Keep work in the existing `studio/` and the requested output folders. Do not create a second app folder for a new video.
+- Check uploaded narration against the approved script before timing visuals to it. If there is no narration, do not invent audio timing.
 
----
+## Production guidance
 
-## Mandatory Production Sequence
+- Build beats around the actual narration or user brief. Give each scene a clear purpose and keep on-screen copy distinct from captions where possible.
+- Keep text legible and contrast strong. A stable frame, restrained motion, and the print-editorial palette are useful defaults; use a different visual language when the subject or user calls for it.
+- Match subtitles to the source audio when timing matters. Do not describe hand-entered timestamps as waveform-verified. Check the current subtitle schema and font availability before changing them.
+- Mix narration so it remains clear. Use SFX or music only when they improve the scene, and listen/check the final mix rather than assuming a filter guarantees quality.
+- Use source footage and generated assets only when they fit the brief and licensing/attribution requirements are clear. Avoid duplicating footage unintentionally.
 
-### 1. Audio Check & Mastering (Always Run First!)
-1. Verify user's uploaded voiceover MP3/WAV word-for-word against `active_project/voiceover_script.txt` before creating visual beats. Report any skipped/altered phrases immediately.
-2. Master cleanly:
-   `ffmpeg -y -i raw_vo.mp3 -af "highpass=f=85,acompressor=threshold=-18dB:ratio=2.2:attack=15:release=140,loudnorm=I=-15.6:TP=-1.5:LRA=11" -ar 48000 -ac 2 -b:a 192k studio/public/voiceover_master.mp3`
-3. Run pause detection (`silencedetect=noise=-32dB:d=0.07`) and trim word segments against `8kHz PCM` (`RMS >= 0.012`) speech islands in your storyboard builder script.
+## Preview and export
 
-### 2. Visual & Editorial Stability Laws
-- **Point-Locked Background Canvas:** Hold `charcoal` (`#14171C`) or `cream` (`#EAE5D9`) across an entire logical topic/chapter (`6–12` theme shifts across a 4–5 min video). Use `transition="cleanCut"` inside matching theme zones, and keep Cream parchment 100% clean (zero low-opacity photo washes!).
-- **Concept-Locked Headlines:** Display concise `4–7` word visual concept headings anchored over 2–4 related beats; **never** echo/rephrase every spoken subtitle sentence at the top!
-- **Rock-Steady `1.0` Stage (`EditorialCamera`):** Zero beat-to-beat canvas zooming. Animate components *inside* the frame (`(rawFrame * 30) / fps` so `30fps` and `60fps` behave identically), progressive comparison tables (`ComparisonTableSVG`), `VoxHighlightSweep` (`behind` ink), and `onTwos()` vector illustrations.
-- **Speech-Exact Prop Sync + `<= 5.0s` Cadence:** Every beat shows the exact subject spoken in that timestamp; zero consecutive identical `type` visuals; zero duplicated `1.0x` B-roll clips.
-- **8kHz PCM Subtitles (`SubtitleOverlay.tsx`):** `<= 6` words per bar, `#111317` + `4px solid #E63B2E`, `#FACC15` keyword highlights, `opacity: spoken ? 1 : 0.7`, strictly zero bottom border lines, `Hind Siliguri` + `letterSpacing: "0px"`.
+1. Run only the checks relevant to the requested change. Inspect the current audit and preview scripts before relying on them; if a script references a missing composition, path, or asset, report or fix that mismatch as part of the authorized task.
+2. Preview representative scenes and check timing, typography, clipping, and audio sync. For a full video, inspect enough of the timeline to catch repeated or missing beats.
+3. Treat final rendering, paid asset use, uploads, and publication as separate actions. Follow the user's explicit request and repository setup; do not render or publish merely because a preview or draft was requested.
+4. Verify the exported file's dimensions, frame rate, duration, and audio presence against the brief. Save deliverables to the agreed output location and summarize what was produced.
 
-### 3. Tactile Audio & Audit Before Preview *(Never Auto-Render Final MP4!)*
-- Enforce `CLEAN_VOICE_FIRST` (`volume={0.14–0.16}`): `paper_tear.wav` (chapters), `shutter.wav` (Polaroid photos), `click.wav` (table row locks/CTAs), `stamp.wav` (final verdicts). **Strictly BANNED:** `bgm_master.mp3`, `bgm_ambient.mp3`, `marker.wav`, `scribble.wav`, `cash.wav`, and rapid `whoosh`/`pop`/`ticks` spam.
-- Run `node studio/scripts/audit_v3.cjs --max-beat-sec=5.0` -> **`0 errors, 0 warnings`**.
-- Run `node studio/scripts/verify_frames.mjs` -> inspect `65%` mid-frame contact sheets of **every beat `1..N`** + `<Still>` thumbnail preview visually.
-- Start `npx remotion studio src/index.ts --port 3110` inside `studio/`, inspect `/MainVideo` in Chrome (`0 console errors/warnings`), and **STOP for user `"render koro"` confirmation**.
+## References
 
-### 4. Final 60fps Export, Real Thumbnail, Metadata & Archive
-1. `node studio/scripts/render_resumable.mjs --fresh --out=<Slug>_Final.mp4`
-2. Verify `ffprobe` + full-band/`lowpass=f=85` `volumedetect` (`mean <= -35 dB`) + 6-frame MP4 grid visual check.
-3. Export final video, `1280x720` `.png` + `<2MB` `.jpg` thumbnail, and **YouTube + Facebook** metadata into `output/videos/`, `output/thumbnails/`, `output/metadata/`.
-4. Run `node studio/scripts/archive_project.cjs <slug>` when done so `studio/` stays spotless for the next video.
+- [`style_guide.md`](style_guide.md): typography, color, layout, motion, and sound preferences.
+- [`lessons_learned.md`](lessons_learned.md): prior production failures and their fixes; evaluate whether each lesson applies.
+- [`references/print_editorial_blueprint.md`](references/print_editorial_blueprint.md): optional print-editorial examples.
+- [`references/master_cookbook.md`](references/master_cookbook.md): FFmpeg command examples; confirm paths and options against the current environment.
+- [`../../studio/src/`](../../studio/src/) and [`../../studio/scripts/`](../../studio/scripts/): current implementation and helper scripts.
+
+Use detailed references only when their subject applies. A reference is not proof that the current code already implements the described feature.

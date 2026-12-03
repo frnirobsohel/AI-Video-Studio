@@ -1,33 +1,22 @@
-# AI-Video-Studio — Universal AI Agent Instructions
+# AI Video Studio — Agent Instructions
 
-> **Drop this repo link (`https://github.com/frnirobsohel/AI-Video-Studio`) once to any AI coding agent (Antigravity, Claude Code, Codex CLI, Gemini CLI, Cursor) and start creating.** The agent must follow this entire manual without needing repeated reminders.
+This repository contains a reusable Remotion project, category playbooks, and video-production guidance.
 
----
+## Start here
 
-## 1. Non-Negotiable Studio Laws (Never Ask the User to Repeat These)
+1. Read [SKILL.md](SKILL.md) for task routing and the repository workflow.
+2. Read only the applicable specialist guide:
+   - [Scriptwriter](skills/scriptwriter/SKILL.md)
+   - [Video producer](skills/video-producer/SKILL.md)
+   - [Self-improver](skills/self-improver/SKILL.md)
+3. Load one matching playbook from [skills/categories/](skills/categories/) when it helps.
 
-1. **Workspace Isolation:** Work ONLY inside the `AI-Video-Studio` directory. **NEVER** create video scripts, skills, or renders inside unrelated user codebases (like web/e-commerce/theme folders).
-2. **ONE Clean Studio — Zero Folder Sprawl:** Never spawn duplicate `remotion_app_2`, `remotion_app_3` folders for each video! Build inside [`studio/`](./studio/). When a video completes (or before starting a new video), archive the active project snapshot cleanly into `archive/projects/<slug>/` using `studio/scripts/archive_project.cjs <slug>` so `studio/` stays spotless.
-3. **Organized Output Layout:** Every final deliverable lives neatly under:
-   - `output/videos/` — Rendered `1920x1080` MP4 files
-   - `output/thumbnails/` — Rendered `1280x720` `.png` + `.jpg` (`< 2 MB`) thumbnail art (NEVER text-only thumbnail placeholders!)
-   - `output/metadata/` — Complete **YouTube + Facebook** Titles, SEO Descriptions, Tags, Hashtags, and exact `mm:ss` Chapters
-   - `reference/` — User-provided reference videos, tutorials, screenshots, and external GitHub skill notes
-4. **Hard Mandatory Gates (Wait for Explicit User Confirmation):**
-   - **Gate A — Script & Fact Sign-off:** Present Title Options + Section Table + **One Clean Copy-Paste Voiceover Text Block** (for ElevenLabs/TTS) + voice settings note. Do not move ahead until user confirms/uploads audio.
-   - **Gate B — Audio Integrity First:** Whenever the user uploads an `.mp3`/`.wav` voiceover, compare it word-by-word against the approved script **before writing any scene code**. Report missing/altered lines immediately.
-   - **Gate C — Preview Before Export (`NEVER` auto-render final MP4!):** Run `audit_v3.cjs` (`0 errors, 0 warnings`) + `100%` beat contact-sheet visual audit + open Remotion Studio (`npx remotion studio src/index.ts --port 31xx`) -> let user review in browser -> export MP4 ONLY when user says `"render koro"` / `"render now"`.
-5. **Harness Autonomous Improvement Loop:**
-   - Before starting any production, scan `reference/` for new videos, tutorials, or images.
-   - Whenever the user drops a **tutorial video**, **reference video**, or **GitHub skill link**, study it completely (FFmpeg frames + audio listening + web research), extract concrete techniques into [`reference/learned_patterns.md`](./reference/learned_patterns.md) and [`skills/self-improver/SKILL.md`](./skills/self-improver/SKILL.md), archive useful external patterns in `reference/external_skills/`, and update the skills + commit to GitHub.
-   - Whenever the user corrects ANY mistake in chat, fix the active video AND update [`skills/video-producer/lessons_learned.md`](./skills/video-producer/lessons_learned.md) immediately so the mistake never recurs.
-   - Independently fact-check & critically evaluate user suggestions too (`"check whether what I suggested actually helps or harms focus/quality"`), giving honest guidance before executing.
+## Repository conventions
 
----
+- Keep Remotion work in the existing [studio/](studio/) project. Use [active_project/](active_project/) for the current project's working material and [output/](output/) for agreed deliverables.
+- Inspect the actual code, scripts, assets, and dependencies before relying on a documented command or feature.
+- Treat examples, lessons, and style notes as scoped guidance. Follow the user's current brief when it differs.
+- Ask before a final render when the user has requested preview-first review. Do not upload, publish, commit, or push unless the user explicitly requests it.
+- Keep reusable lessons concise and place them in the relevant guide. Do not save private or one-off details as universal rules.
 
-## 2. Read Order on First Invocation
-1. [`SKILL.md`](./SKILL.md) — End-to-end 8-stage autonomous pipeline & category router.
-2. Category Playbook under [`skills/categories/`](./skills/categories/) matching the requested video (`documentary`, `tech-explainer`, `tutorial-howto`, `vlog-blog`, `entertainment`).
-3. [`skills/scriptwriter/SKILL.md`](./skills/scriptwriter/SKILL.md) — High-retention script + voiceover formatting + SEO package.
-4. [`skills/video-producer/SKILL.md`](./skills/video-producer/SKILL.md) & [`skills/video-producer/lessons_learned.md`](./skills/video-producer/lessons_learned.md) — Remotion visuals, acoustic sync, 8kHz RMS subtitles, speaker-safe audio, thumbnail & 60fps export.
-5. [`skills/self-improver/SKILL.md`](./skills/self-improver/SKILL.md) & [`reference/learned_patterns.md`](./reference/learned_patterns.md) — Tutorial/reference digestion & autonomous online/GitHub skill evolution.
+The user's request and applicable system instructions take precedence over this repository's defaults.

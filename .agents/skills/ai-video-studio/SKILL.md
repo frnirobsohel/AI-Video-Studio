@@ -1,15 +1,15 @@
 ---
 name: ai-video-studio
-description: Autonomous end-to-end AI Video Studio skill covering Documentary, Tech Explainer, Tutorial/How-To, Vlog/Blog, and Entertainment video workflows — research, scripts, ElevenLabs-ready narration blocks, Remotion 1080p@60fps visuals, speech-synced subtitles, tactile speaker-safe audio, live preview, thumbnails, YouTube+Facebook SEO, and autonomous self-improvement from references and tutorials.
+description: Plan or produce videos using this repository's category guides, scriptwriting workflow, and Remotion project.
 ---
 
-# AI Video Studio (Auto-Discovery Entrypoint)
+# AI Video Studio
 
-Follow the complete repository manual and 8-stage autonomous workflow defined in:
-- Root Instructions: [`../../../AGENTS.md`](../../../AGENTS.md)
-- Master Pipeline & Guardrails: [`../../../SKILL.md`](../../../SKILL.md)
-- Category Playbooks: [`../../../skills/categories/`](../../../skills/categories/)
-- Scriptwriter Engine: [`../../../skills/scriptwriter/SKILL.md`](../../../skills/scriptwriter/SKILL.md)
-- Video Producer Engine: [`../../../skills/video-producer/SKILL.md`](../../../skills/video-producer/SKILL.md)
-- Self-Improvement & Reference Learner: [`../../../skills/self-improver/SKILL.md`](../../../skills/self-improver/SKILL.md)
-- Unified Remotion Workspace: [`../../../studio/`](../../../studio/)
+Use this skill for video planning and production in the AI-Video-Studio repository. Start with the canonical [repository workflow](../../../SKILL.md), then load only the specialist guide relevant to the task:
+
+- [Scriptwriting](../../../skills/scriptwriter/SKILL.md)
+- [Video production](../../../skills/video-producer/SKILL.md)
+- [Reference analysis and reusable lessons](../../../skills/self-improver/SKILL.md)
+- [Category playbooks](../../../skills/categories/)
+
+The detailed workflow lives in the repository root to keep this discovery entrypoint from drifting into a second copy. Follow the user's current request and authorization when applying repository defaults.

@@ -1,11 +1,12 @@
-# CLAUDE.md
+# Claude Code Entry Point
 
-Read and strictly follow [`AGENTS.md`](./AGENTS.md) and [`SKILL.md`](./SKILL.md) in this repository root before performing any video scripting, research, Remotion scene coding, previewing, exporting, or skill self-updating tasks.
+Read [AGENTS.md](AGENTS.md) for repository conventions and [SKILL.md](SKILL.md) to route the task.
 
-Key entrypoints:
-- Master Skill Router: [`SKILL.md`](./SKILL.md)
-- Scriptwriter Module: [`skills/scriptwriter/SKILL.md`](./skills/scriptwriter/SKILL.md)
-- Video Producer Module: [`skills/video-producer/SKILL.md`](./skills/video-producer/SKILL.md)
-- Autonomous Learning & Reference Digestor: [`skills/self-improver/SKILL.md`](./skills/self-improver/SKILL.md)
-- Category Playbooks: [`skills/categories/`](./skills/categories/)
-- Single Unified Remotion Engine: [`studio/`](./studio/)
+Load the relevant specialist guide only when needed:
+
+- [Scriptwriter](skills/scriptwriter/SKILL.md)
+- [Video producer](skills/video-producer/SKILL.md)
+- [Self-improver](skills/self-improver/SKILL.md)
+- [Category playbooks](skills/categories/)
+
+The existing Remotion project is in [studio/](studio/). Inspect its current setup before using a command or assuming a feature is implemented.
