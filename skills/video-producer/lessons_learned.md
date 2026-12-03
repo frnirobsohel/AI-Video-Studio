@@ -59,3 +59,11 @@ Documented real-world failure modes and permanent studio fixes across all produc
 
 ## 18. Hard Mandatory Preview-First Gate & Workspace Isolation
 - **Permanent Fix:** NEVER export MP4 automatically before browser preview (`http://localhost:3110/MainVideo`) and user `"render koro"` approval; NEVER scatter files outside `AI-Video-Studio/` or spawn duplicate `remotion_app_*` folders.
+
+## 19. Visual-First Full Stage vs Subtitle-Cloning Titles ("sereen er title subtitle er moto change hawa")
+- **Failure Mode:** Placing a persistent left-column 2–3 line Bangla sentence headline + `subline` explanation paragraph next to small right-side boxes on almost every scene — and swapping it dozens of times — creates a giant rotating second subtitle fighting the bottom caption strip, while compressing animated visuals into small static corners.
+- **Permanent Fix:** Inspect reference frames (`Sohag360`, `Vox`, `Kurzgesagt`, `remotion_app_boot`) directly:
+  1. **Zero `subline` Explanatory Sentences Next to Diagrams:** Keep body scenes purely visual-first across `1360–1520px` full-stage (or `100%` 50/50 split) animated diagrams, Polaroid reveals, cutaway mechanisms, progressive comparison tables, and interactive cursor actions.
+  2. **Compact `2–4` Word Anchor Tags Only:** Use crisp non-intrusive `tag` pills or `1–4` word labels *inside* the artwork (`1956 • IBM`, `7,200 RPM`, `M.2 NVMe`, `10s vs 60s`), holding persistent section context cleanly instead of swapping sentence headings every 5 seconds.
+  3. **Bespoke Kinetic Action on Every Sub-Point:** Never hold identical static UI rectangles motionless across 3–5 consecutive beats — animate drop cracks, thermal ripples + `dB` waves, battery drain percentages, sequential table row locks, and moving CTA cursors.
+
