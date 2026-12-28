@@ -1,7 +1,10 @@
-# Reference & Tutorial Drop Folder
+# Reference material
 
-Put anything you want the AI Video Studio to study or match inside this folder:
-- **Reference Videos (`.mp4`):** Channels/videos whose pacing, subtitles, hooks, color palette, comparison tables, or camera discipline you want the AI to dissect and match.
-- **Tutorial Videos (`tutorials/`):** Editing, Remotion animation, AI voiceover, thumbnail psychology, or motion-graphics tutorials. The AI extracts lessons directly into `learned_patterns.md` & `skills/`.
-- **Images / Screenshots / Audio Samples:** Inspiration frames, color palettes, clean CC0 background music `.mp3`, or typography benchmarks.
-- **`external_skills/`:** Archived distilled insights from helpful GitHub repos (so zero raw clutter clones fill your disk).
+Use this folder as a drop zone for source material relevant to a current project.
+
+- Put user-provided video/audio in the root when it belongs to the active project.
+- Put tutorial recordings in [`tutorials/`](tutorials/).
+- Put distilled notes about outside resources in [`external_skills/`](external_skills/), not full repository copies.
+- Keep reusable patterns and the source log in [`skills/self-improver/references/`](../skills/self-improver/references/).
+
+The agent should inspect only material relevant to the current request and should say which parts it reviewed. This folder is not a watched directory; adding a file does not by itself authorize research, edits, or publication.

@@ -1,34 +1,34 @@
 ---
 name: scriptwriter
-description: Write high-retention scripts, hooks, titles, ElevenLabs-ready single-block voiceovers, and YouTube+Facebook SEO metadata across Documentary, Tech Explainer, Tutorial, Vlog, and Entertainment categories in Bengali, English, or Hinglish.
+description: Write or revise video scripts, hooks, titles, narration blocks, outlines, and release copy for Bengali, English, or Hinglish videos.
 ---
 
-# Scriptwriter Module — High-Retention Scripting, Voice Block & Metadata
+# Scriptwriter
 
-Produces voice-ready scripts engineered directly from forensic audio analysis of top documentary, tech, tutorial, vlog, and entertainment channels.
+Use this guide when the user asks for video writing or when a production task needs a script. Follow the user's requested length, language, audience, and deliverable; the options below are defaults, not a required bundle.
 
----
+## Workflow
 
-## Supporting Files
-- **Personas & Rhythm:** [`references/script_dna_and_personas.md`](./references/script_dna_and_personas.md)
-- **Hook, Transition, Local Analogy & CTA Bank:** [`references/hook_transition_cta_bank.md`](./references/hook_transition_cta_bank.md)
-- **Output Blueprint Template:** [`templates/script_blueprint.md`](./templates/script_blueprint.md)
-- **Category Adaptations:** [`../categories/`](../categories/) (`documentary`, `tech-explainer`, `tutorial-howto`, `vlog-blog`, `entertainment`)
+1. Identify the audience, purpose, platform, language, topic, and requested format. Use reasonable defaults for missing details; ask only when a missing fact materially changes the script.
+2. Choose the closest playbook in [`../categories/`](../categories/). Read it when it offers useful guidance for this topic.
+3. Research facts that may have changed or are disputed. Prefer primary sources for technical, legal, medical, financial, or other consequential claims. Mark unresolved claims with `[VERIFY]` rather than filling gaps with guesses.
+4. Build a clear story or explanation around the viewer's question. Use a concrete opening, understandable transitions, examples that fit the audience, and an ending that resolves the main promise.
+5. Deliver the requested material. When it helps, separate the narration-ready text from production notes so the narration can be copied without stage directions.
 
----
+## Writing guidance
 
-## Non-Negotiable Scripting Standards
+- Use a conversational voice that fits the selected topic. Avoid generic welcomes and filler when a direct opening is stronger.
+- Vary sentence length and leave room for natural pauses. Treat the reference pacing of roughly 135–155 words per minute as an estimate, not a quota.
+- Explain technical terms with a plain-language definition or analogy, then use the precise term where it matters.
+- Keep standalone videos understandable on their own. Add episode labels only when the user wants a series.
+- For evergreen comparisons, consider relative differences instead of unsourced, fast-changing prices. For promotions, verify the exact offer, location, and dates.
+- Use calls to action only when they suit the creator and platform. Do not promise engagement or algorithmic results.
+- In a TTS block, put visual cues, citations, and `[PAUSE]` notes outside the block unless the user wants them read aloud. Spell numbers in the requested spoken language when useful.
 
-1. **Zero Warm-Up Fluff:** Never open with *"আজকের ভিডিওতে স্বাগতম"* or generic filler like *"টেকনোলজি দিন দিন আরও ছোট হচ্ছে"*. Start directly inside tension, a date/scene, a visual paradox, or an urgent user question (`0:00–0:20`).
-2. **Standalone Video Clarity:** Never insert *"পর্ব ১ / Part 1"* unless explicitly building a multi-part serialized sequel.
-3. **Evergreen vs Fixed-Price Rule:**
-   - For evergreen tech/explainer comparisons (`HDD vs SSD`, `RAM`, `GPU`), express cost differences as timeless ratios (`"অর্ধেক দাম"`, `"দ্বিগুণ বা তিনগুণ খরচ"`) rather than volatile local currency figures.
-   - For intentional local business/shop promos (`Chowgacha Computer` -> `৳১৫০`), lock verified prices & street landmarks explicitly and flag unverified details with `[VERIFY]`.
-4. **Friendly Everyday Vocabulary:** Never force unnatural words like `"মেশিন"` when addressing everyday consumers; say `"কম্পিউটার বা ল্যাপটপ"`.
-5. **Short Breath Rhythm (`6–14` words, mixed with `2–5` word drops):** Keep spoken cadence around `135–155 WPM` with natural `[PAUSE 0.3–0.4s]` after dense numbers so downstream Remotion beats cut cleanly every `3–5s`.
-6. **Mandatory Deliverables on Every Script Request:**
-   - **3–4 Title Options** (CTR-tested for both YouTube Search & Suggested Feed)
-   - **Section-by-Section Production Table** (`Timecode | Spoken Text | On-Screen Concept Heading / Prop | Audio Cue`)
-   - **`[VERIFY]` Fact Audit Summary**
-   - **ONE Clean Unbroken Copy-Paste Voiceover Block** (`active_project/voiceover_script.txt`) — ZERO chapter tags/visual brackets inside the block, all numbers spelled out in spoken Bengali words (`"২৫৬ গিগাবাইট"`, `"১৯৫৬ সালে"`, `"১ লাখ ১১ হাজার টাকা"`), ready to paste straight into ElevenLabs + recommended settings (`Multilingual v2`, `Stability ~45–55%`, `Similarity ~75–80%`, `Style 0–15%`).
-   - **Draft YouTube + Facebook Description, Tags & Hashtags** (finalized with exact `mm:ss` chapters once storyboard builds).
+## Useful references
+
+- [`references/script_dna_and_personas.md`](references/script_dna_and_personas.md): voice profiles and observed pacing patterns.
+- [`references/hook_transition_cta_bank.md`](references/hook_transition_cta_bank.md): optional examples for openings, bridges, and endings.
+- [`templates/script_blueprint.md`](templates/script_blueprint.md): a fill-in outline for users who need a complete script package.
+
+Use these as idea banks. Do not copy an example mechanically or force every output into the full template.

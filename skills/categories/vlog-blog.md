@@ -1,10 +1,13 @@
-# Category Playbook: Vlog / Blog (Commentary, Review, Opinion, Storytelling)
+# Vlog / Blog
 
-- **Use Cases:** Creator commentary, personal reviews, productivity blogs, top-tip listicles, opinion essays.
-- **Default Style Preset:** Warm Editorial Scrapbook (`#EAE5D9` Cream + Polaroid photo cutouts with masking tape + clean modern typography + warm subtle charcoal sections for counter-points).
-- **Script Persona:** Conversational First-Person (`STORYTELLER_MIRROR`, `~140–155 WPM`).
-- **Story Structure:**
-  1. **Relatable Opening Confessions / Observation (`0:00–0:20`):** Conversational hook without stiff announcer tone.
-  2. **Story Beats with Kinetic Pull-Quotes:** Show short 3–5 word punchy quotes, Polaroid snapshots, pros/cons split sheets, and rating badges rather than dense walls of text.
-  3. **Authentic Takeaway + Community Question Ending:** Invite genuine viewer experiences in comments rather than robotic spam CTAs.
-- **Visual & Audio Mood:** Relaxed `2.5–4.9s` cuts, steady `1.0` framing (minimal parallax, zero zoom dizziness), crisp `shutter.wav` on Polaroid photo drops, soft warm lo-fi ambient bed optional (`-25 dB` ducked, `>120Hz` clean).
+Use for personal commentary, reviews, opinions, listicles, and creator-led stories. Apply the [scriptwriter](../scriptwriter/SKILL.md) guide for writing and [video-producer](../video-producer/SKILL.md) for production.
+
+## Story
+
+- Use a personal observation, real experience, or clear point of view as the entry.
+- Separate firsthand experience from broader claims and disclose relevant uncertainty or sponsorship context when applicable.
+- Organize the middle around a few distinct ideas, examples, or pros and cons. End with a takeaway or a genuine question if it suits the creator.
+
+## Visual direction
+
+Use on-camera footage, product details, pull quotes, photos, or a scrapbook treatment when they support the voice. Keep the visual style natural to the creator; avoid adding forced audience prompts or ratings.
