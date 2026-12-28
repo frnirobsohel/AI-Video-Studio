@@ -1,0 +1,322 @@
+[
+  {
+    "id": 1,
+    "type": "p9_question_hook",
+    "key": "p9_question_hook",
+    "label": "পর্ব ০৯ • সেলফ-টক",
+    "title": "একটা প্রশ্ন করি",
+    "sfx": "pluck_hint.wav",
+    "from": 0,
+    "to": 96
+  },
+  {
+    "id": 2,
+    "type": "p9_defeating_self",
+    "key": "p9_defeating_self",
+    "label": "পর্ব ০৯ • সেলফ-টক",
+    "title": "নিজের মনেই হার মানা",
+    "sfx": "impact.wav",
+    "from": 96,
+    "to": 219
+  },
+  {
+    "id": 3,
+    "type": "p9_neg_talk_1",
+    "key": "p9_neg_talk_1",
+    "label": "পর্ব ০৯ • নেতিবাচক ভাবনা",
+    "title": "“আমার দ্বারা হবে না”",
+    "sfx": null,
+    "from": 219,
+    "to": 352
+  },
+  {
+    "id": 4,
+    "type": "p9_neg_talk_2",
+    "key": "p9_neg_talk_2",
+    "label": "পর্ব ০৯ • নেতিবাচক ভাবনা",
+    "title": "“ভাগ্য ও টাকা নেই”",
+    "sfx": null,
+    "from": 352,
+    "to": 467
+  },
+  {
+    "id": 5,
+    "type": "p9_before_others",
+    "key": "p9_before_others",
+    "label": "পর্ব ০৯ • নেতিবাচক ভাবনা",
+    "title": "অন্যের আগেই হার মানা?",
+    "sfx": "stamp.wav",
+    "from": 467,
+    "to": 605
+  },
+  {
+    "id": 6,
+    "type": "p9_how_move_forward",
+    "key": "p9_how_move_forward",
+    "label": "পর্ব ০৯ • নেতিবাচক ভাবনা",
+    "title": "সামনে এগোবে কীভাবে?",
+    "sfx": null,
+    "from": 605,
+    "to": 734
+  },
+  {
+    "id": 7,
+    "type": "p9_inner_voice_power",
+    "key": "p9_inner_voice_power",
+    "label": "পর্ব ০৯ • কথার ধরন বদলাও",
+    "title": "চিন্তা ও সিদ্ধান্তে প্রভাব",
+    "sfx": "click.wav",
+    "from": 734,
+    "to": 901
+  },
+  {
+    "id": 8,
+    "type": "p9_affects_actions",
+    "key": "p9_affects_actions",
+    "label": "পর্ব ০৯ • কথার ধরন বদলাও",
+    "title": "কাজের ওপর প্রভাব ফেলে",
+    "sfx": null,
+    "from": 901,
+    "to": 968
+  },
+  {
+    "id": 9,
+    "type": "p9_change_tone",
+    "key": "p9_change_tone",
+    "label": "পর্ব ০৯ • কথার ধরন বদলাও",
+    "title": "কথা বলার ধরন বদলাও",
+    "sfx": "shimmer.wav",
+    "from": 968,
+    "to": 1054
+  },
+  {
+    "id": 10,
+    "type": "p9_can_learn_still",
+    "key": "p9_can_learn_still",
+    "label": "পর্ব ০৯ • ইতিবাচক সেলফ-টক",
+    "title": "জানি না, কিন্তু শিখতে পারি",
+    "sfx": null,
+    "from": 1054,
+    "to": 1197
+  },
+  {
+    "id": 11,
+    "type": "p9_start_with_what_have",
+    "key": "p9_start_with_what_have",
+    "label": "পর্ব ০৯ • ইতিবাচক সেলফ-টক",
+    "title": "যতটুকু পারি তা দিয়েই শুরু",
+    "sfx": "click.wav",
+    "from": 1197,
+    "to": 1301
+  },
+  {
+    "id": 12,
+    "type": "p9_learn_from_mistake",
+    "key": "p9_learn_from_mistake",
+    "label": "পর্ব ০৯ • ইতিবাচক সেলফ-টক",
+    "title": "ভুল থেকে শিক্ষা নেব",
+    "sfx": "soft_chime.wav",
+    "from": 1301,
+    "to": 1454
+  },
+  {
+    "id": 13,
+    "type": "p9_psychology_selftalk",
+    "key": "p9_psychology_selftalk",
+    "label": "পর্ব ০৯ • ইতিবাচক সেলফ-টক",
+    "title": "মনোবিজ্ঞানে: সেলফ-টক",
+    "sfx": "pluck_hint.wav",
+    "from": 1454,
+    "to": 1624
+  },
+  {
+    "id": 14,
+    "type": "p9_clear_truth_warn",
+    "key": "p9_clear_truth_warn",
+    "label": "পর্ব ০৯ • বিশ্বাস ও কাজ",
+    "title": "একটা বিষয় পরিষ্কার বোঝো",
+    "sfx": "pluck_hint.wav",
+    "from": 1624,
+    "to": 1703
+  },
+  {
+    "id": 15,
+    "type": "p9_nice_words_alone_no",
+    "key": "p9_nice_words_alone_no",
+    "label": "পর্ব ০৯ • বিশ্বাস ও কাজ",
+    "title": "শুধু ভালো কথায় সাফল্য নয়",
+    "sfx": "stamp.wav",
+    "from": 1703,
+    "to": 1828
+  },
+  {
+    "id": 16,
+    "type": "p9_belief_action_match",
+    "key": "p9_belief_action_match",
+    "label": "পর্ব ০৯ • বিশ্বাস ও কাজ",
+    "title": "বিশ্বাস ও কাজের মিল",
+    "sfx": null,
+    "from": 1828,
+    "to": 1927
+  },
+  {
+    "id": 17,
+    "type": "p9_say_skilled",
+    "key": "p9_say_skilled",
+    "label": "পর্ব ০৯ • বিশ্বাস ও কাজ",
+    "title": "দক্ষ হতে চাইলে...",
+    "sfx": null,
+    "from": 1927,
+    "to": 2027
+  },
+  {
+    "id": 18,
+    "type": "p9_give_daily_time",
+    "key": "p9_give_daily_time",
+    "label": "পর্ব ০৯ • বিশ্বাস ও কাজ",
+    "title": "প্রতিদিন শেখার সময় দাও",
+    "sfx": "keys.wav",
+    "from": 2027,
+    "to": 2123
+  },
+  {
+    "id": 19,
+    "type": "p9_say_change_life",
+    "key": "p9_say_change_life",
+    "label": "পর্ব ০৯ • বিশ্বাস ও কাজ",
+    "title": "জীবন বদলাতে চাইলে...",
+    "sfx": null,
+    "from": 2123,
+    "to": 2205
+  },
+  {
+    "id": 20,
+    "type": "p9_take_bold_decisions",
+    "key": "p9_take_bold_decisions",
+    "label": "পর্ব ০৯ • বিশ্বাস ও কাজ",
+    "title": "প্রয়োজনীয় সিদ্ধান্ত নাও",
+    "sfx": "click.wav",
+    "from": 2205,
+    "to": 2325
+  },
+  {
+    "id": 21,
+    "type": "p9_dont_wait_praise",
+    "key": "p9_dont_wait_praise",
+    "label": "পর্ব ০৯ • আত্মবিশ্বাস",
+    "title": "প্রশংসার অপেক্ষায় নয়",
+    "sfx": "stamp.wav",
+    "from": 2325,
+    "to": 2448
+  },
+  {
+    "id": 22,
+    "type": "p9_accept_and_believe",
+    "key": "p9_accept_and_believe",
+    "label": "পর্ব ০৯ • আত্মবিশ্বাস",
+    "title": "দুর্বলতা মানো, সামর্থ্য বিশ্বাস",
+    "sfx": null,
+    "from": 2448,
+    "to": 2581
+  },
+  {
+    "id": 23,
+    "type": "p9_improve_bit_by_bit",
+    "key": "p9_improve_bit_by_bit",
+    "label": "পর্ব ০৯ • আত্মবিশ্বাস",
+    "title": "প্রতিদিন একটু একটু উন্নতি",
+    "sfx": "sparkle_cascade.wav",
+    "from": 2581,
+    "to": 2720
+  },
+  {
+    "id": 24,
+    "type": "p9_thoughts_uncontrolled",
+    "key": "p9_thoughts_uncontrolled",
+    "label": "পর্ব ০৯ • নীরবতার শক্তি",
+    "title": "মনে রেখো — চিন্তার নিয়ন্ত্রণ",
+    "sfx": null,
+    "from": 2720,
+    "to": 2870
+  },
+  {
+    "id": 25,
+    "type": "p9_choose_your_response",
+    "key": "p9_choose_your_response",
+    "label": "পর্ব ০৯ • নীরবতার শক্তি",
+    "title": "তুমি কীভাবে কাজ করবে",
+    "sfx": "soft_chime.wav",
+    "from": 2870,
+    "to": 3035
+  },
+  {
+    "id": 26,
+    "type": "p9_mind_power_plus",
+    "key": "p9_mind_power_plus",
+    "label": "পর্ব ০৯ • নীরবতার শক্তি",
+    "title": "মনের শক্তির পাশাপাশি...",
+    "sfx": null,
+    "from": 3035,
+    "to": 3135
+  },
+  {
+    "id": 27,
+    "type": "p9_silence_advantage",
+    "key": "p9_silence_advantage",
+    "label": "পর্ব ০৯ • নীরবতার শক্তি",
+    "title": "নীরব থাকার বড় সুবিধা",
+    "sfx": "shimmer.wav",
+    "from": 3135,
+    "to": 3226
+  },
+  {
+    "id": 28,
+    "type": "p9_away_from_pressure",
+    "key": "p9_away_from_pressure",
+    "label": "পর্ব ০৯ • নীরবতার শক্তি",
+    "title": "প্রত্যাশা ও চাপ থেকে দূরে",
+    "sfx": null,
+    "from": 3226,
+    "to": 3364
+  },
+  {
+    "id": 29,
+    "type": "p9_deep_focus_work",
+    "key": "p9_deep_focus_work",
+    "label": "পর্ব ০৯ • নীরবতার শক্তি",
+    "title": "নিজের কাজে গভীর মনোযোগ",
+    "sfx": null,
+    "from": 3364,
+    "to": 3445
+  },
+  {
+    "id": 30,
+    "type": "p9_how_silence_helps",
+    "key": "p9_how_silence_helps",
+    "label": "পর্ব ০৯ • নীরবতার শক্তি",
+    "title": "নীরবতা কীভাবে এগিয়ে নেয়?",
+    "sfx": "pluck_hint.wav",
+    "from": 3445,
+    "to": 3536
+  },
+  {
+    "id": 31,
+    "type": "p9_part10_teaser",
+    "key": "p9_part10_teaser",
+    "label": "পরবর্তী পর্ব",
+    "title": "পর্ব ১০ আসছে",
+    "sfx": "riser.wav",
+    "from": 3536,
+    "to": 3588
+  },
+  {
+    "id": 32,
+    "type": "p9_follow_outro",
+    "key": "p9_follow_outro",
+    "label": "Kotha-কথা",
+    "title": "যুক্ত থাকুন প্রতিদিন",
+    "sfx": "soft_chime.wav",
+    "from": 3588,
+    "to": 3698
+  }
+]

@@ -42,5 +42,5 @@ Whenever the user corrects a flaw OR asks whether a visual/audio idea helps or h
 
 ---
 
-## Trigger 4 — Persist Improvements to GitHub (`frnirobsohel/AI-Video-Studio`)
-After completing major skill upgrades or absorbing a tutorial/reference study, stage clean markdown/component/script improvements (excluding heavy binaries per `.gitignore`), commit clearly (`skill: absorb <lesson>`), and `git push` to `origin main` so future sessions inherit every improvement from day one.
+## Trigger 4 — Persist Improvements to GitHub (`frnirobsohel/AI-Video-Studio`) *(Explicit Permission Required!)*
+After completing major skill upgrades or absorbing a tutorial/reference study, update the markdown/component/script improvements cleanly locally (excluding heavy binaries per `.gitignore`), **and ALWAYS ask the user for explicit approval before running `git push` to GitHub (`frnirobsohel/AI-Video-Studio`)**. Never auto-push unprompted!

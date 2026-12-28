@@ -1,0 +1,252 @@
+[
+  {
+    "id": 1,
+    "type": "p10_unseen_growth_hook",
+    "key": "p10_unseen_growth_hook",
+    "label": "পর্ব ১০ • নীরব অগ্রগতি",
+    "title": "নীরব অগ্রগতি",
+    "sfx": "pluck_hint.wav",
+    "from": 0,
+    "to": 116
+  },
+  {
+    "id": 2,
+    "type": "p10_no_one_sees",
+    "key": "p10_no_one_sees",
+    "label": "পর্ব ১০ • নীরব অগ্রগতি",
+    "title": "কেউ দেখতে পায় না",
+    "sfx": null,
+    "from": 116,
+    "to": 234
+  },
+  {
+    "id": 3,
+    "type": "p10_seed_underground",
+    "key": "p10_seed_underground",
+    "label": "পর্ব ১০ • বীজের শিক্ষা",
+    "title": "মাটির নিচের বীজ",
+    "sfx": "water_pour.wav",
+    "from": 234,
+    "to": 447
+  },
+  {
+    "id": 4,
+    "type": "p10_roots_build_below",
+    "key": "p10_roots_build_below",
+    "label": "পর্ব ১০ • বীজের শিক্ষা",
+    "title": "শিকড় গড়ে ভেতরে",
+    "sfx": "shimmer.wav",
+    "from": 447,
+    "to": 532
+  },
+  {
+    "id": 5,
+    "type": "p10_gather_strength",
+    "key": "p10_gather_strength",
+    "label": "পর্ব ১০ • বীজের শিক্ষা",
+    "title": "শক্তি সঞ্চয় করে",
+    "sfx": null,
+    "from": 532,
+    "to": 636
+  },
+  {
+    "id": 6,
+    "type": "p10_breaks_the_soil",
+    "key": "p10_breaks_the_soil",
+    "label": "পর্ব ১০ • বীজের শিক্ষা",
+    "title": "মাটি ভেদ করে ওঠে",
+    "sfx": "sparkle_cascade.wav",
+    "from": 636,
+    "to": 733
+  },
+  {
+    "id": 7,
+    "type": "p10_human_life_too",
+    "key": "p10_human_life_too",
+    "label": "পর্ব ১০ • নিজের জীবন",
+    "title": "মানুষের জীবনেও তাই",
+    "sfx": "click.wav",
+    "from": 733,
+    "to": 808
+  },
+  {
+    "id": 8,
+    "type": "p10_learning_skills",
+    "key": "p10_learning_skills",
+    "label": "পর্ব ১০ • নিজের জীবন",
+    "title": "দক্ষতা ও প্রস্তুতি",
+    "sfx": "keys.wav",
+    "from": 808,
+    "to": 948
+  },
+  {
+    "id": 9,
+    "type": "p10_rising_from_hardship",
+    "key": "p10_rising_from_hardship",
+    "label": "পর্ব ১০ • নিজের জীবন",
+    "title": "কঠিন সময় পেরিয়ে",
+    "sfx": null,
+    "from": 948,
+    "to": 1088
+  },
+  {
+    "id": 10,
+    "type": "p10_invisible_to_others",
+    "key": "p10_invisible_to_others",
+    "label": "পর্ব ১০ • নিজের জীবন",
+    "title": "বাইরে থেকে অদৃশ্য",
+    "sfx": "tension_hit.wav",
+    "from": 1088,
+    "to": 1199
+  },
+  {
+    "id": 11,
+    "type": "p10_urge_to_announce",
+    "key": "p10_urge_to_announce",
+    "label": "পর্ব ১০ • সময়ের অপচয়",
+    "title": "জানানোর তাড়না",
+    "sfx": null,
+    "from": 1199,
+    "to": 1323
+  },
+  {
+    "id": 12,
+    "type": "p10_brag_progress",
+    "key": "p10_brag_progress",
+    "label": "পর্ব ১০ • সময়ের অপচয়",
+    "title": "ভবিষ্যতের গল্প বলা",
+    "sfx": "shutter.wav",
+    "from": 1323,
+    "to": 1445
+  },
+  {
+    "id": 13,
+    "type": "p10_story_steals_time",
+    "key": "p10_story_steals_time",
+    "label": "পর্ব ১০ • সময়ের অপচয়",
+    "title": "কাজের চেয়ে গল্প বেশি?",
+    "sfx": "paper_tear.wav",
+    "from": 1445,
+    "to": 1584
+  },
+  {
+    "id": 14,
+    "type": "p10_when_will_you_grow",
+    "key": "p10_when_will_you_grow",
+    "label": "পর্ব ১০ • সময়ের অপচয়",
+    "title": "উন্নতি করবে কখন?",
+    "sfx": "stamp.wav",
+    "from": 1584,
+    "to": 1683
+  },
+  {
+    "id": 15,
+    "type": "p10_stop_pleasing_crowd",
+    "key": "p10_stop_pleasing_crowd",
+    "label": "পর্ব ১০ • শান্ত পরিবেশ",
+    "title": "প্রত্যাশার চাপ বাদ",
+    "sfx": null,
+    "from": 1683,
+    "to": 1826
+  },
+  {
+    "id": 16,
+    "type": "p10_calm_workspace",
+    "key": "p10_calm_workspace",
+    "label": "পর্ব ১০ • শান্ত পরিবেশ",
+    "title": "শান্ত পরিবেশ গড়ো",
+    "sfx": "soft_chime.wav",
+    "from": 1826,
+    "to": 1975
+  },
+  {
+    "id": 17,
+    "type": "p10_learn_practice_fix",
+    "key": "p10_learn_practice_fix",
+    "label": "পর্ব ১০ • শান্ত পরিবেশ",
+    "title": "শেখা ও সংশোধন",
+    "sfx": "keys.wav",
+    "from": 1975,
+    "to": 2122
+  },
+  {
+    "id": 18,
+    "type": "p10_silence_not_alone",
+    "key": "p10_silence_not_alone",
+    "label": "পর্ব ১০ • সঠিক নীরবতা",
+    "title": "একা থাকা নয়",
+    "sfx": "pluck_hint.wav",
+    "from": 2122,
+    "to": 2293
+  },
+  {
+    "id": 19,
+    "type": "p10_trusted_advice",
+    "key": "p10_trusted_advice",
+    "label": "পর্ব ১০ • সঠিক নীরবতা",
+    "title": "বিশ্বস্ত পরামর্শ",
+    "sfx": "soft_chime.wav",
+    "from": 2293,
+    "to": 2425
+  },
+  {
+    "id": 20,
+    "type": "p10_focus_on_goal",
+    "key": "p10_focus_on_goal",
+    "label": "পর্ব ১০ • সঠিক নীরবতা",
+    "title": "মনোযোগ নিজ লক্ষ্যে",
+    "sfx": "click.wav",
+    "from": 2425,
+    "to": 2588
+  },
+  {
+    "id": 21,
+    "type": "p10_silence_with_work",
+    "key": "p10_silence_with_work",
+    "label": "পর্ব ১০ • নীরবতার শক্তি",
+    "title": "ভেতরে নিরলস কাজ",
+    "sfx": "sparkle_cascade.wav",
+    "from": 2588,
+    "to": 2801
+  },
+  {
+    "id": 22,
+    "type": "p10_not_all_understand",
+    "key": "p10_not_all_understand",
+    "label": "পর্ব ১০ • বাস্তব সত্য",
+    "title": "সবাই বুঝবে না",
+    "sfx": "tension_hit.wav",
+    "from": 2801,
+    "to": 2990
+  },
+  {
+    "id": 23,
+    "type": "p10_doubt_and_criticism",
+    "key": "p10_doubt_and_criticism",
+    "label": "পর্ব ১০ • বাস্তব সত্য",
+    "title": "প্রশ্ন ও সমালোচনা",
+    "sfx": "stamp.wav",
+    "from": 2990,
+    "to": 3128
+  },
+  {
+    "id": 24,
+    "type": "p10_part11_teaser",
+    "key": "p10_part11_teaser",
+    "label": "পরবর্তী পর্ব",
+    "title": "জানবে পর্ব ১১-তে!",
+    "sfx": "riser.wav",
+    "from": 3128,
+    "to": 3274
+  },
+  {
+    "id": 25,
+    "type": "p10_follow_outro",
+    "key": "p10_follow_outro",
+    "label": "Kotha-কথা",
+    "title": "যুক্ত থাকুন প্রতিদিন",
+    "sfx": "soft_chime.wav",
+    "from": 3274,
+    "to": 3386
+  }
+]

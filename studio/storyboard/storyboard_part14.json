@@ -1,0 +1,252 @@
+[
+  {
+    "id": 1,
+    "type": "p14_summit_question_hook",
+    "key": "p14_summit_question_hook",
+    "label": "পর্ব ১৪ • শেষ পর্ব",
+    "title": "কীভাবে এতদূর এলে?",
+    "sfx": "shimmer.wav",
+    "from": 0,
+    "to": 179
+  },
+  {
+    "id": 2,
+    "type": "p14_no_story_needed",
+    "key": "p14_no_story_needed",
+    "label": "পর্ব ১৪ • শেষ পর্ব",
+    "title": "গল্প বলতে হবে না",
+    "sfx": null,
+    "from": 179,
+    "to": 290
+  },
+  {
+    "id": 3,
+    "type": "p14_work_speaks_loud",
+    "key": "p14_work_speaks_loud",
+    "label": "পর্ব ১৪ • শেষ পর্ব",
+    "title": "কাজই কথা বলবে!",
+    "sfx": "applause_clap.wav",
+    "from": 290,
+    "to": 372
+  },
+  {
+    "id": 4,
+    "type": "p14_not_hiding_in_fear",
+    "key": "p14_not_hiding_in_fear",
+    "label": "পর্ব ১৪ • আসল অর্থ",
+    "title": "ভয়ে লুকানো নয়",
+    "sfx": "stamp.wav",
+    "from": 372,
+    "to": 503
+  },
+  {
+    "id": 5,
+    "type": "p14_protect_time_focus",
+    "key": "p14_protect_time_focus",
+    "label": "পর্ব ১৪ • আসল অর্থ",
+    "title": "সময় ও মনোযোগ রক্ষা",
+    "sfx": "click.wav",
+    "from": 503,
+    "to": 698
+  },
+  {
+    "id": 6,
+    "type": "p14_no_need_tell_all",
+    "key": "p14_no_need_tell_all",
+    "label": "পর্ব ১৪ • স্পষ্টতা",
+    "title": "সবাইকে জানানো নয়",
+    "sfx": null,
+    "from": 698,
+    "to": 819
+  },
+  {
+    "id": 7,
+    "type": "p14_clear_to_yourself",
+    "key": "p14_clear_to_yourself",
+    "label": "পর্ব ১৪ • স্পষ্টতা",
+    "title": "নিজের কাছে পরিষ্কার",
+    "sfx": "soft_chime.wav",
+    "from": 819,
+    "to": 949
+  },
+  {
+    "id": 8,
+    "type": "p14_make_vows_today",
+    "key": "p14_make_vows_today",
+    "label": "পর্ব ১৪ • ৬টি প্রতিজ্ঞা",
+    "title": "আজই প্রতিজ্ঞা করো",
+    "sfx": "pluck_hint.wav",
+    "from": 949,
+    "to": 1037
+  },
+  {
+    "id": 9,
+    "type": "p14_vow_write_less_talk",
+    "key": "p14_vow_write_less_talk",
+    "label": "পর্ব ১৪ • ৬টি প্রতিজ্ঞা",
+    "title": "লেখা ও ঘোষণা কমানো",
+    "sfx": "paper_tear.wav",
+    "from": 1037,
+    "to": 1161
+  },
+  {
+    "id": 10,
+    "type": "p14_vow_learn_and_skill",
+    "key": "p14_vow_learn_and_skill",
+    "label": "পর্ব ১৪ • ৬টি প্রতিজ্ঞা",
+    "title": "প্রতিদিন শেখা ও দক্ষতা",
+    "sfx": "keys.wav",
+    "from": 1161,
+    "to": 1280
+  },
+  {
+    "id": 11,
+    "type": "p14_vow_fix_and_mentor",
+    "key": "p14_vow_fix_and_mentor",
+    "label": "পর্ব ১৪ • ৬টি প্রতিজ্ঞা",
+    "title": "ভুল শোধরানো ও সাহায্য",
+    "sfx": "soft_chime.wav",
+    "from": 1280,
+    "to": 1438
+  },
+  {
+    "id": 12,
+    "type": "p14_work_no_praise",
+    "key": "p14_work_no_praise",
+    "label": "পর্ব ১৪ • অবিচল পথচলা",
+    "title": "প্রশংসা ছাড়াই কাজ",
+    "sfx": null,
+    "from": 1438,
+    "to": 1523
+  },
+  {
+    "id": 13,
+    "type": "p14_verify_and_advance",
+    "key": "p14_verify_and_advance",
+    "label": "পর্ব ১৪ • অবিচল পথচলা",
+    "title": "বাস্তবতায় এগিয়ে যাওয়া",
+    "sfx": "sparkle_cascade.wav",
+    "from": 1523,
+    "to": 1711
+  },
+  {
+    "id": 14,
+    "type": "p14_silence_not_idleness",
+    "key": "p14_silence_not_idleness",
+    "label": "পর্ব ১৪ • বড় সতর্কতা",
+    "title": "কাজ বন্ধ কোরো না!",
+    "sfx": "impact.wav",
+    "from": 1711,
+    "to": 1869
+  },
+  {
+    "id": 15,
+    "type": "p14_execute_your_dream",
+    "key": "p14_execute_your_dream",
+    "label": "পর্ব ১৪ • বড় সতর্কতা",
+    "title": "বাস্তবায়নের দায়িত্ব নাও",
+    "sfx": null,
+    "from": 1869,
+    "to": 2009
+  },
+  {
+    "id": 16,
+    "type": "p14_missing_resources_ok",
+    "key": "p14_missing_resources_ok",
+    "label": "পর্ব ১৪ • শূন্য থেকে শুরু",
+    "title": "টাকা বা সুযোগ নেই?",
+    "sfx": "tension_hit.wav",
+    "from": 2009,
+    "to": 2222
+  },
+  {
+    "id": 17,
+    "type": "p14_start_learning_now",
+    "key": "p14_start_learning_now",
+    "label": "পর্ব ১৪ • শূন্য থেকে শুরু",
+    "title": "আজই শেখা ও সময়ের ব্যবহার",
+    "sfx": "click.wav",
+    "from": 2222,
+    "to": 2372
+  },
+  {
+    "id": 18,
+    "type": "p14_small_steps_future",
+    "key": "p14_small_steps_future",
+    "label": "পর্ব ১৪ • শূন্য থেকে শুরু",
+    "title": "ছোট পদক্ষেপে ভবিষ্যৎ",
+    "sfx": "sparkle_cascade.wav",
+    "from": 2372,
+    "to": 2479
+  },
+  {
+    "id": 19,
+    "type": "p14_grand_oath_1",
+    "key": "p14_grand_oath_1",
+    "label": "পর্ব ১৪ • চূড়ান্ত অঙ্গীকার",
+    "title": "কথা নয়, কাজ করব",
+    "sfx": "pluck_hint.wav",
+    "from": 2479,
+    "to": 2658
+  },
+  {
+    "id": 20,
+    "type": "p14_grand_oath_2",
+    "key": "p14_grand_oath_2",
+    "label": "পর্ব ১৪ • চূড়ান্ত অঙ্গীকার",
+    "title": "ভবিষ্যৎ গড়ার কাজ",
+    "sfx": null,
+    "from": 2658,
+    "to": 2775
+  },
+  {
+    "id": 21,
+    "type": "p14_grand_oath_3",
+    "key": "p14_grand_oath_3",
+    "label": "পর্ব ১৪ • চূড়ান্ত অঙ্গীকার",
+    "title": "নীরবে নিজেকে গড়ব",
+    "sfx": "soft_chime.wav",
+    "from": 2775,
+    "to": 2897
+  },
+  {
+    "id": 22,
+    "type": "p14_learn_fail_retry",
+    "key": "p14_learn_fail_retry",
+    "label": "পর্ব ১৪ • চূড়ান্ত অঙ্গীকার",
+    "title": "শিখব, ভুল করব, লড়ব",
+    "sfx": "click.wav",
+    "from": 2897,
+    "to": 3020
+  },
+  {
+    "id": 23,
+    "type": "p14_achievement_speaks",
+    "key": "p14_achievement_speaks",
+    "label": "পর্ব ১৪ • গ্র্যান্ড ফিনালে",
+    "title": "অর্জনই কথা বলবে!",
+    "sfx": "sparkle_cascade.wav",
+    "from": 3020,
+    "to": 3134
+  },
+  {
+    "id": 24,
+    "type": "p14_final_crown_proof",
+    "key": "p14_final_crown_proof",
+    "label": "পর্ব ১৪ • গ্র্যান্ড ফিনালে",
+    "title": "জীবনই সাফল্যের প্রমাণ!",
+    "sfx": "riser.wav",
+    "from": 3134,
+    "to": 3354
+  },
+  {
+    "id": 25,
+    "type": "p14_follow_outro",
+    "key": "p14_follow_outro",
+    "label": "Kotha-কথা • সমাপ্তি",
+    "title": "যুক্ত থাকুন প্রতিদিন",
+    "sfx": "shimmer.wav",
+    "from": 3354,
+    "to": 3463
+  }
+]

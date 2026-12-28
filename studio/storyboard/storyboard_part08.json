@@ -1,0 +1,302 @@
+[
+  {
+    "id": 1,
+    "type": "p8_dream_fades_hook",
+    "key": "p8_dream_fades_hook",
+    "label": "পর্ব ০৮ • লক্ষ্য লেখার শক্তি",
+    "title": "বড় স্বপ্নও হারিয়ে যায়!",
+    "sfx": "tension_hit.wav",
+    "from": 0,
+    "to": 126
+  },
+  {
+    "id": 2,
+    "type": "p8_daily_remember_act",
+    "key": "p8_daily_remember_act",
+    "label": "পর্ব ০৮ • লক্ষ্য লেখার শক্তি",
+    "title": "মনে রাখা ও বাস্তবায়ন",
+    "sfx": null,
+    "from": 126,
+    "to": 281
+  },
+  {
+    "id": 3,
+    "type": "p8_big_promises",
+    "key": "p8_big_promises",
+    "label": "পর্ব ০৮ • হারিয়ে যাওয়া লক্ষ্য",
+    "title": "বড় কিছু করার কথা",
+    "sfx": "click.wav",
+    "from": 281,
+    "to": 383
+  },
+  {
+    "id": 4,
+    "type": "p8_biz_freedom",
+    "key": "p8_biz_freedom",
+    "label": "পর্ব ০৮ • হারিয়ে যাওয়া লক্ষ্য",
+    "title": "ব্যবসা ও আর্থিক স্বাধীনতা",
+    "sfx": "coin_tick.wav",
+    "from": 383,
+    "to": 488
+  },
+  {
+    "id": 5,
+    "type": "p8_life_upgrade",
+    "key": "p8_life_upgrade",
+    "label": "পর্ব ০৮ • হারিয়ে যাওয়া লক্ষ্য",
+    "title": "জীবনে বড় পরিবর্তন",
+    "sfx": null,
+    "from": 488,
+    "to": 575
+  },
+  {
+    "id": 6,
+    "type": "p8_forgotten_dream",
+    "key": "p8_forgotten_dream",
+    "label": "পর্ব ০৮ • হারিয়ে যাওয়া লক্ষ্য",
+    "title": "কয়েকদিন পর মনেই থাকে না",
+    "sfx": "paper_tear.wav",
+    "from": 575,
+    "to": 722
+  },
+  {
+    "id": 7,
+    "type": "p8_daily_noise_buries",
+    "key": "p8_daily_noise_buries",
+    "label": "পর্ব ০৮ • হারিয়ে যাওয়া লক্ষ্য",
+    "title": "ব্যস্ততা ও অপ্রয়োজনীয় কাজ",
+    "sfx": null,
+    "from": 722,
+    "to": 920
+  },
+  {
+    "id": 8,
+    "type": "p8_lost_true_goal",
+    "key": "p8_lost_true_goal",
+    "label": "পর্ব ০৮ • হারিয়ে যাওয়া লক্ষ্য",
+    "title": "হারিয়ে যায় আসল লক্ষ্য",
+    "sfx": "tension_hit.wav",
+    "from": 920,
+    "to": 976
+  },
+  {
+    "id": 9,
+    "type": "p8_small_habit_today",
+    "key": "p8_small_habit_today",
+    "label": "পর্ব ০৮ • সকালের অভ্যাস",
+    "title": "আজই ছোট অভ্যাস গড়ো",
+    "sfx": "pluck_hint.wav",
+    "from": 976,
+    "to": 1073
+  },
+  {
+    "id": 10,
+    "type": "p8_morning_write_diary",
+    "key": "p8_morning_write_diary",
+    "label": "পর্ব ০৮ • সকালের অভ্যাস",
+    "title": "সকালে লক্ষ্য লিখে রাখো",
+    "sfx": "shimmer.wav",
+    "from": 1073,
+    "to": 1174
+  },
+  {
+    "id": 11,
+    "type": "p8_future_vision_q",
+    "key": "p8_future_vision_q",
+    "label": "পর্ব ০৮ • সকালের অভ্যাস",
+    "title": "কী হতে ও অর্জন করতে চাও?",
+    "sfx": null,
+    "from": 1174,
+    "to": 1333
+  },
+  {
+    "id": 12,
+    "type": "p8_today_action_q",
+    "key": "p8_today_action_q",
+    "label": "পর্ব ০৮ • সকালের অভ্যাস",
+    "title": "আজ তোমাকে কী করতে হবে?",
+    "sfx": "alarm.wav",
+    "from": 1333,
+    "to": 1469
+  },
+  {
+    "id": 13,
+    "type": "p8_write_clearly",
+    "key": "p8_write_clearly",
+    "label": "পর্ব ০৮ • সকালের অভ্যাস",
+    "title": "পরিষ্কারভাবে লেখো",
+    "sfx": null,
+    "from": 1469,
+    "to": 1535
+  },
+  {
+    "id": 14,
+    "type": "p8_not_just_big_dream",
+    "key": "p8_not_just_big_dream",
+    "label": "পর্ব ০৮ • বাস্তব উদাহরণ",
+    "title": "শুধু বড় স্বপ্ন নয়",
+    "sfx": "impact.wav",
+    "from": 1535,
+    "to": 1617
+  },
+  {
+    "id": 15,
+    "type": "p8_one_small_task",
+    "key": "p8_one_small_task",
+    "label": "পর্ব ০৮ • বাস্তব উদাহরণ",
+    "title": "আজকের একটি ছোট কাজ",
+    "sfx": null,
+    "from": 1617,
+    "to": 1726
+  },
+  {
+    "id": 16,
+    "type": "p8_web_dev_example",
+    "key": "p8_web_dev_example",
+    "label": "পর্ব ০৮ • বাস্তব উদাহরণ",
+    "title": "উদাহরণ: ওয়েব ডেভেলপার",
+    "sfx": "keys.wav",
+    "from": 1726,
+    "to": 1853
+  },
+  {
+    "id": 17,
+    "type": "p8_topic_and_practice",
+    "key": "p8_topic_and_practice",
+    "label": "পর্ব ০৮ • বাস্তব উদাহরণ",
+    "title": "কী শিখবে, কতক্ষণ চর্চা?",
+    "sfx": null,
+    "from": 1853,
+    "to": 1962
+  },
+  {
+    "id": 18,
+    "type": "p8_problem_to_solve",
+    "key": "p8_problem_to_solve",
+    "label": "পর্ব ০৮ • বাস্তব উদাহরণ",
+    "title": "কোন সমস্যার সমাধান?",
+    "sfx": "click.wav",
+    "from": 1962,
+    "to": 2057
+  },
+  {
+    "id": 19,
+    "type": "p8_night_review",
+    "key": "p8_night_review",
+    "label": "পর্ব ০৮ • দিনশেষে মূল্যায়ন",
+    "title": "দিনশেষে পর্যালোচনা করো",
+    "sfx": "soft_chime.wav",
+    "from": 2057,
+    "to": 2144
+  },
+  {
+    "id": 20,
+    "type": "p8_wins_and_gaps",
+    "key": "p8_wins_and_gaps",
+    "label": "পর্ব ০৮ • দিনশেষে মূল্যায়ন",
+    "title": "কী পারলে, কোথায় পিছিয়ে?",
+    "sfx": null,
+    "from": 2144,
+    "to": 2270
+  },
+  {
+    "id": 21,
+    "type": "p8_tomorrow_better",
+    "key": "p8_tomorrow_better",
+    "label": "পর্ব ০৮ • দিনশেষে মূল্যায়ন",
+    "title": "আগামীকাল আরও ভালো করো",
+    "sfx": "sparkle_cascade.wav",
+    "from": 2270,
+    "to": 2405
+  },
+  {
+    "id": 22,
+    "type": "p8_purpose_not_dream",
+    "key": "p8_purpose_not_dream",
+    "label": "পর্ব ০৮ • কাজের সমন্বয়",
+    "title": "মনে রেখো — শুধু স্বপ্ন নয়",
+    "sfx": null,
+    "from": 2405,
+    "to": 2548
+  },
+  {
+    "id": 23,
+    "type": "p8_align_work_dream",
+    "key": "p8_align_work_dream",
+    "label": "পর্ব ০৮ • কাজের সমন্বয়",
+    "title": "কাজকে স্বপ্নের সাথে মেলানো",
+    "sfx": "click.wav",
+    "from": 2548,
+    "to": 2706
+  },
+  {
+    "id": 24,
+    "type": "p8_three_pillars_diary",
+    "key": "p8_three_pillars_diary",
+    "label": "পর্ব ০৮ • কাজের সমন্বয়",
+    "title": "ডায়েরি • পরিকল্পনা • কাজ",
+    "sfx": "sparkle_cascade.wav",
+    "from": 2706,
+    "to": 2884
+  },
+  {
+    "id": 25,
+    "type": "p8_small_steps_base",
+    "key": "p8_small_steps_base",
+    "label": "পর্ব ০৮ • কাজের সমন্বয়",
+    "title": "ছোট পদক্ষেপে বড় ভিত্তি",
+    "sfx": null,
+    "from": 2884,
+    "to": 3046
+  },
+  {
+    "id": 26,
+    "type": "p8_writing_not_enough",
+    "key": "p8_writing_not_enough",
+    "label": "পর্ব ০৮ • পরবর্তী সূত্র",
+    "title": "শুধু লিখে রাখলেই হবে না",
+    "sfx": "pluck_hint.wav",
+    "from": 3046,
+    "to": 3159
+  },
+  {
+    "id": 27,
+    "type": "p8_inner_mind_talk",
+    "key": "p8_inner_mind_talk",
+    "label": "পর্ব ০৮ • পরবর্তী সূত্র",
+    "title": "নিজের মনের সাথে কথা",
+    "sfx": null,
+    "from": 3159,
+    "to": 3271
+  },
+  {
+    "id": 28,
+    "type": "p8_confidence_effect",
+    "key": "p8_confidence_effect",
+    "label": "পর্ব ০৮ • পরবর্তী সূত্র",
+    "title": "আত্মবিশ্বাসে এর প্রভাব",
+    "sfx": null,
+    "from": 3271,
+    "to": 3398
+  },
+  {
+    "id": 29,
+    "type": "p8_part9_teaser",
+    "key": "p8_part9_teaser",
+    "label": "পরবর্তী পর্ব",
+    "title": "পর্ব ০৯ আসছে",
+    "sfx": "riser.wav",
+    "from": 3398,
+    "to": 3453
+  },
+  {
+    "id": 30,
+    "type": "p8_follow_outro",
+    "key": "p8_follow_outro",
+    "label": "Kotha-কথা",
+    "title": "যুক্ত থাকুন প্রতিদিন",
+    "sfx": "soft_chime.wav",
+    "from": 3453,
+    "to": 3562
+  }
+]

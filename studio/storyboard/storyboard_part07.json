@@ -1,0 +1,302 @@
+[
+  {
+    "id": 1,
+    "type": "p7_baby_in_storm",
+    "key": "p7_baby_in_storm",
+    "label": "পর্ব ০৭ • স্বপ্নের সুরক্ষা",
+    "title": "ঝড়ের মধ্যে একা?",
+    "sfx": "storm_gust.wav",
+    "from": 0,
+    "to": 154
+  },
+  {
+    "id": 2,
+    "type": "p7_never_stamp",
+    "key": "p7_never_stamp",
+    "label": "পর্ব ০৭ • স্বপ্নের সুরক্ষা",
+    "title": "অবশ্যই না!",
+    "sfx": "stamp.wav",
+    "from": 154,
+    "to": 195
+  },
+  {
+    "id": 3,
+    "type": "p7_cant_protect_self",
+    "key": "p7_cant_protect_self",
+    "label": "পর্ব ০৭ • স্বপ্নের সুরক্ষা",
+    "title": "নিজে সুরক্ষা করতে পারে না",
+    "sfx": null,
+    "from": 195,
+    "to": 339
+  },
+  {
+    "id": 4,
+    "type": "p7_care_safe_space",
+    "key": "p7_care_safe_space",
+    "label": "পর্ব ০৭ • স্বপ্নের সুরক্ষা",
+    "title": "যত্ন ও নিরাপদ পরিবেশ",
+    "sfx": "soft_chime.wav",
+    "from": 339,
+    "to": 446
+  },
+  {
+    "id": 5,
+    "type": "p7_time_to_grow",
+    "key": "p7_time_to_grow",
+    "label": "পর্ব ০৭ • স্বপ্নের সুরক্ষা",
+    "title": "বড় হওয়ার সময় দাও",
+    "sfx": null,
+    "from": 446,
+    "to": 526
+  },
+  {
+    "id": 6,
+    "type": "p7_dream_same_state",
+    "key": "p7_dream_same_state",
+    "label": "পর্ব ০৭ • প্রাথমিক ধাপ",
+    "title": "নতুন স্বপ্নও ঠিক তেমন",
+    "sfx": "pluck_hint.wav",
+    "from": 526,
+    "to": 623
+  },
+  {
+    "id": 7,
+    "type": "p7_starting_new",
+    "key": "p7_starting_new",
+    "label": "পর্ব ০৭ • প্রাথমিক ধাপ",
+    "title": "নতুন কিছু শুরু করলে",
+    "sfx": null,
+    "from": 623,
+    "to": 707
+  },
+  {
+    "id": 8,
+    "type": "p7_early_stage_seed",
+    "key": "p7_early_stage_seed",
+    "label": "পর্ব ০৭ • প্রাথমিক ধাপ",
+    "title": "একেবারে প্রাথমিক পর্যায়",
+    "sfx": "click.wav",
+    "from": 707,
+    "to": 830
+  },
+  {
+    "id": 9,
+    "type": "p7_dont_know_start",
+    "key": "p7_dont_know_start",
+    "label": "পর্ব ০৭ • প্রাথমিক ধাপ",
+    "title": "কীভাবে শুরু করবে?",
+    "sfx": null,
+    "from": 830,
+    "to": 923
+  },
+  {
+    "id": 10,
+    "type": "p7_unknown_obstacles",
+    "key": "p7_unknown_obstacles",
+    "label": "পর্ব ০৭ • প্রাথমিক ধাপ",
+    "title": "কোন পথে কী বাধা?",
+    "sfx": null,
+    "from": 923,
+    "to": 1041
+  },
+  {
+    "id": 11,
+    "type": "p7_telling_everyone_early",
+    "key": "p7_telling_everyone_early",
+    "label": "পর্ব ০৭ • অকাল প্রচারের বিপদ",
+    "title": "শুরুতেই সবাইকে বললে",
+    "sfx": "alarm.wav",
+    "from": 1041,
+    "to": 1187
+  },
+  {
+    "id": 12,
+    "type": "p7_three_noise_attacks",
+    "key": "p7_three_noise_attacks",
+    "label": "পর্ব ০৭ • অকাল প্রচারের বিপদ",
+    "title": "প্রশ্ন, মন্তব্য ও প্রত্যাশা",
+    "sfx": null,
+    "from": 1187,
+    "to": 1345
+  },
+  {
+    "id": 13,
+    "type": "p7_confused_lost",
+    "key": "p7_confused_lost",
+    "label": "পর্ব ০৭ • অকাল প্রচারের বিপদ",
+    "title": "বিভ্রান্ত হয়ে পড়বে",
+    "sfx": "paper_tear.wav",
+    "from": 1345,
+    "to": 1401
+  },
+  {
+    "id": 14,
+    "type": "p7_instead_of_building",
+    "key": "p7_instead_of_building",
+    "label": "পর্ব ০৭ • অকাল প্রচারের বিপদ",
+    "title": "বাস্তবায়নের বদলে...",
+    "sfx": null,
+    "from": 1401,
+    "to": 1489
+  },
+  {
+    "id": 15,
+    "type": "p7_busy_explaining",
+    "key": "p7_busy_explaining",
+    "label": "পর্ব ০৭ • অকাল প্রচারের বিপদ",
+    "title": "ব্যাখ্যা দিতেই ব্যস্ত",
+    "sfx": null,
+    "from": 1489,
+    "to": 1598
+  },
+  {
+    "id": 16,
+    "type": "p7_keep_quiet_start",
+    "key": "p7_keep_quiet_start",
+    "label": "পর্ব ০৭ • শক্ত ভিত্তি",
+    "title": "শুরুতেই প্রকাশ নয়",
+    "sfx": "click.wav",
+    "from": 1598,
+    "to": 1698
+  },
+  {
+    "id": 17,
+    "type": "p7_prepare_and_skill",
+    "key": "p7_prepare_and_skill",
+    "label": "পর্ব ০৭ • শক্ত ভিত্তি",
+    "title": "নিজেকে প্রস্তুত ও দক্ষ করো",
+    "sfx": null,
+    "from": 1698,
+    "to": 1824
+  },
+  {
+    "id": 18,
+    "type": "p7_small_steps_fix",
+    "key": "p7_small_steps_fix",
+    "label": "পর্ব ০৭ • শক্ত ভিত্তি",
+    "title": "ছোট পদক্ষেপ ও সংশোধন",
+    "sfx": "keys.wav",
+    "from": 1824,
+    "to": 1964
+  },
+  {
+    "id": 19,
+    "type": "p7_solid_foundation",
+    "key": "p7_solid_foundation",
+    "label": "পর্ব ০৭ • শক্ত ভিত্তি",
+    "title": "শক্ত ভিত্তির ওপর দাঁড় করাও",
+    "sfx": null,
+    "from": 1964,
+    "to": 2099
+  },
+  {
+    "id": 20,
+    "type": "p7_share_at_right_time",
+    "key": "p7_share_at_right_time",
+    "label": "পর্ব ০৭ • সঠিক সহযোগিতা",
+    "title": "সঠিক সময়ে সঠিক মানুষের সাথে",
+    "sfx": "soft_chime.wav",
+    "from": 2099,
+    "to": 2296
+  },
+  {
+    "id": 21,
+    "type": "p7_protect_not_alone",
+    "key": "p7_protect_not_alone",
+    "label": "পর্ব ০৭ • সঠিক সহযোগিতা",
+    "title": "সুরক্ষা মানে একা হওয়া নয়",
+    "sfx": "pluck_hint.wav",
+    "from": 2296,
+    "to": 2463
+  },
+  {
+    "id": 22,
+    "type": "p7_ask_mentor_help",
+    "key": "p7_ask_mentor_help",
+    "label": "পর্ব ০৭ • সঠিক সহযোগিতা",
+    "title": "অভিজ্ঞের পরামর্শ ও সাহায্য",
+    "sfx": null,
+    "from": 2463,
+    "to": 2595
+  },
+  {
+    "id": 23,
+    "type": "p7_right_support_speed",
+    "key": "p7_right_support_speed",
+    "label": "পর্ব ০৭ • সঠিক সহযোগিতা",
+    "title": "সঠিক সহযোগিতার গতি",
+    "sfx": "sparkle_cascade.wav",
+    "from": 2595,
+    "to": 2759
+  },
+  {
+    "id": 24,
+    "type": "p7_give_dream_time",
+    "key": "p7_give_dream_time",
+    "label": "পর্ব ০৭ • দৈনিক অভ্যাস",
+    "title": "স্বপ্নকে সময় দাও",
+    "sfx": null,
+    "from": 2759,
+    "to": 2818
+  },
+  {
+    "id": 25,
+    "type": "p7_big_starts_small",
+    "key": "p7_big_starts_small",
+    "label": "পর্ব ০৭ • দৈনিক অভ্যাস",
+    "title": "প্রতিটি বড় শুরু ছোট ছিল",
+    "sfx": null,
+    "from": 2818,
+    "to": 2954
+  },
+  {
+    "id": 26,
+    "type": "p7_simple_daily_habit",
+    "key": "p7_simple_daily_habit",
+    "label": "পর্ব ০৭ • দৈনিক অভ্যাস",
+    "title": "ছোট স্বপ্ন বড় করার অভ্যাস",
+    "sfx": "pluck_hint.wav",
+    "from": 2954,
+    "to": 3137
+  },
+  {
+    "id": 27,
+    "type": "p7_write_goals_diary",
+    "key": "p7_write_goals_diary",
+    "label": "পর্ব ০৭ • দৈনিক অভ্যাস",
+    "title": "প্রতিদিন লক্ষ্য লিখে রাখা",
+    "sfx": "shimmer.wav",
+    "from": 3137,
+    "to": 3228
+  },
+  {
+    "id": 28,
+    "type": "p7_habit_changes_life",
+    "key": "p7_habit_changes_life",
+    "label": "পর্ব ০৭ • দৈনিক অভ্যাস",
+    "title": "জীবনের দিক বদলে দেবে",
+    "sfx": null,
+    "from": 3228,
+    "to": 3352
+  },
+  {
+    "id": 29,
+    "type": "p7_part8_teaser",
+    "key": "p7_part8_teaser",
+    "label": "পর্ব ০৭ • সমাপ্তি",
+    "title": "নতুন অধ্যায়ের পথে",
+    "sfx": "riser.wav",
+    "from": 3352,
+    "to": 3404
+  },
+  {
+    "id": 30,
+    "type": "p7_follow_outro",
+    "key": "p7_follow_outro",
+    "label": "Kotha-কথা",
+    "title": "যুক্ত থাকুন প্রতিদিন",
+    "sfx": "soft_chime.wav",
+    "from": 3404,
+    "to": 3516
+  }
+]

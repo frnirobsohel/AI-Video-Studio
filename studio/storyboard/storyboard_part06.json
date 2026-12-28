@@ -1,0 +1,292 @@
+[
+  {
+    "id": 1,
+    "type": "p6_no_eyes_no_praise",
+    "key": "p6_no_eyes_no_praise",
+    "label": "পর্ব ০৬ • নীরব শৃঙ্খলা",
+    "title": "কেউ দেখছে না?",
+    "sfx": "pluck_hint.wav",
+    "from": 0,
+    "to": 113
+  },
+  {
+    "id": 2,
+    "type": "p6_alone_no_cheer",
+    "key": "p6_alone_no_cheer",
+    "label": "পর্ব ০৬ • নীরব শৃঙ্খলা",
+    "title": "পাশে কেউ নেই",
+    "sfx": null,
+    "from": 113,
+    "to": 218
+  },
+  {
+    "id": 3,
+    "type": "p6_daily_goal_work",
+    "key": "p6_daily_goal_work",
+    "label": "পর্ব ০৬ • নীরব শৃঙ্খলা",
+    "title": "তবুও কি কাজ করছ?",
+    "sfx": "click.wav",
+    "from": 218,
+    "to": 327
+  },
+  {
+    "id": 4,
+    "type": "p6_lost_drive_praise",
+    "key": "p6_lost_drive_praise",
+    "label": "পর্ব ০৬ • নীরব শৃঙ্খলা",
+    "title": "প্রশংসা ছাড়া আগ্রহ হারানো",
+    "sfx": "tension_hit.wav",
+    "from": 327,
+    "to": 468
+  },
+  {
+    "id": 5,
+    "type": "p6_ask_yourself",
+    "key": "p6_ask_yourself",
+    "label": "পর্ব ০৬ • আত্মজিজ্ঞাসা",
+    "title": "নিজেকে প্রশ্ন করো",
+    "sfx": null,
+    "from": 468,
+    "to": 531
+  },
+  {
+    "id": 6,
+    "type": "p6_real_dream_goal",
+    "key": "p6_real_dream_goal",
+    "label": "পর্ব ০৬ • আত্মজিজ্ঞাসা",
+    "title": "সত্যিই স্বপ্ন পূরণ?",
+    "sfx": "soft_chime.wav",
+    "from": 531,
+    "to": 617
+  },
+  {
+    "id": 7,
+    "type": "p6_showoff_plan",
+    "key": "p6_showoff_plan",
+    "label": "পর্ব ০৬ • আত্মজিজ্ঞাসা",
+    "title": "নাকি শুধুই দেখানো?",
+    "sfx": null,
+    "from": 617,
+    "to": 762
+  },
+  {
+    "id": 8,
+    "type": "p6_huge_difference",
+    "key": "p6_huge_difference",
+    "label": "পর্ব ০৬ • আত্মজিজ্ঞাসা",
+    "title": "পার্থক্যটা অনেক বড়",
+    "sfx": "stamp.wav",
+    "from": 762,
+    "to": 827
+  },
+  {
+    "id": 9,
+    "type": "p6_social_announce",
+    "key": "p6_social_announce",
+    "label": "পর্ব ০৬ • ভুয়া প্রচার",
+    "title": "শুরুর আগেই ঘোষণা",
+    "sfx": "shutter.wav",
+    "from": 827,
+    "to": 969
+  },
+  {
+    "id": 10,
+    "type": "p6_posts_and_talk",
+    "key": "p6_posts_and_talk",
+    "label": "পর্ব ০৬ • ভুয়া প্রচার",
+    "title": "পোস্ট আর বড় কথা",
+    "sfx": "applause_clap.wav",
+    "from": 969,
+    "to": 1105
+  },
+  {
+    "id": 11,
+    "type": "p6_hype_fades",
+    "key": "p6_hype_fades",
+    "label": "পর্ব ০৬ • ভুয়া প্রচার",
+    "title": "উৎসাহ হারিয়ে যায়",
+    "sfx": "tension_hit.wav",
+    "from": 1105,
+    "to": 1202
+  },
+  {
+    "id": 12,
+    "type": "p6_plan_stuck_spot",
+    "key": "p6_plan_stuck_spot",
+    "label": "পর্ব ০৬ • ভুয়া প্রচার",
+    "title": "পরিকল্পনা একই জায়গায়",
+    "sfx": null,
+    "from": 1202,
+    "to": 1283
+  },
+  {
+    "id": 13,
+    "type": "p6_silent_builders",
+    "key": "p6_silent_builders",
+    "label": "পর্ব ০৬ • নীরব প্রস্তুতি",
+    "title": "নীরবে নিজেকে গড়া",
+    "sfx": "sparkle_cascade.wav",
+    "from": 1283,
+    "to": 1407
+  },
+  {
+    "id": 14,
+    "type": "p6_learn_daily",
+    "key": "p6_learn_daily",
+    "label": "পর্ব ০৬ • নীরব প্রস্তুতি",
+    "title": "প্রতিদিন নতুন শেখা",
+    "sfx": null,
+    "from": 1407,
+    "to": 1479
+  },
+  {
+    "id": 15,
+    "type": "p6_fix_and_time",
+    "key": "p6_fix_and_time",
+    "label": "পর্ব ০৬ • নীরব প্রস্তুতি",
+    "title": "ভুল শুধরানো ও সময়",
+    "sfx": "keys.wav",
+    "from": 1479,
+    "to": 1600
+  },
+  {
+    "id": 16,
+    "type": "p6_grow_skills",
+    "key": "p6_grow_skills",
+    "label": "পর্ব ০৬ • নীরব প্রস্তুতি",
+    "title": "ধীরে দক্ষতা বৃদ্ধি",
+    "sfx": null,
+    "from": 1600,
+    "to": 1696
+  },
+  {
+    "id": 17,
+    "type": "p6_no_audience_needed",
+    "key": "p6_no_audience_needed",
+    "label": "পর্ব ০৬ • নীরব প্রস্তুতি",
+    "title": "হাততালির প্রয়োজন নেই",
+    "sfx": "soft_chime.wav",
+    "from": 1696,
+    "to": 1835
+  },
+  {
+    "id": 18,
+    "type": "p6_true_discipline_unseen",
+    "key": "p6_true_discipline_unseen",
+    "label": "পর্ব ০৬ • আসল দায়িত্ব",
+    "title": "মনে রেখো — প্রকৃত শৃঙ্খলা",
+    "sfx": "shimmer.wav",
+    "from": 1835,
+    "to": 2008
+  },
+  {
+    "id": 19,
+    "type": "p6_own_duty_done",
+    "key": "p6_own_duty_done",
+    "label": "পর্ব ০৬ • আসল দায়িত্ব",
+    "title": "তবুও দায়িত্ব পালন",
+    "sfx": null,
+    "from": 2008,
+    "to": 2081
+  },
+  {
+    "id": 20,
+    "type": "p6_accountability_need",
+    "key": "p6_accountability_need",
+    "label": "পর্ব ০৬ • আসল দায়িত্ব",
+    "title": "সঠিক জবাবদিহি",
+    "sfx": "pluck_hint.wav",
+    "from": 2081,
+    "to": 2190
+  },
+  {
+    "id": 21,
+    "type": "p6_trusted_mentor",
+    "key": "p6_trusted_mentor",
+    "label": "পর্ব ০৬ • আসল দায়িত্ব",
+    "title": "ভালো মেন্টরের কাছে",
+    "sfx": null,
+    "from": 2190,
+    "to": 2355
+  },
+  {
+    "id": 22,
+    "type": "p6_dont_work_for_eyes",
+    "key": "p6_dont_work_for_eyes",
+    "label": "পর্ব ০৬ • আসল দায়িত্ব",
+    "title": "দেখানোর জন্য কাজ নয়",
+    "sfx": "stamp.wav",
+    "from": 2355,
+    "to": 2442
+  },
+  {
+    "id": 23,
+    "type": "p6_own_future_shoulder",
+    "key": "p6_own_future_shoulder",
+    "label": "পর্ব ০৬ • আসল দায়িত্ব",
+    "title": "ভবিষ্যতের দায়িত্ব নাও",
+    "sfx": null,
+    "from": 2442,
+    "to": 2537
+  },
+  {
+    "id": 24,
+    "type": "p6_crowd_gone_stop",
+    "key": "p6_crowd_gone_stop",
+    "label": "পর্ব ০৬ • আসল দায়িত্ব",
+    "title": "মানুষ না থাকলে থেমে যাবে",
+    "sfx": "tension_hit.wav",
+    "from": 2537,
+    "to": 2696
+  },
+  {
+    "id": 25,
+    "type": "p6_goal_driven_climb",
+    "key": "p6_goal_driven_climb",
+    "label": "পর্ব ০৬ • আসল দায়িত্ব",
+    "title": "কেউ না দেখলেও এগিয়ে যাবে",
+    "sfx": "sparkle_cascade.wav",
+    "from": 2696,
+    "to": 2865
+  },
+  {
+    "id": 26,
+    "type": "p6_how_protect_dream",
+    "key": "p6_how_protect_dream",
+    "label": "পর্ব ০৬ • পরবর্তী সূত্র",
+    "title": "স্বপ্ন রক্ষা করবে কীভাবে?",
+    "sfx": "pluck_hint.wav",
+    "from": 2865,
+    "to": 2945
+  },
+  {
+    "id": 27,
+    "type": "p6_fragile_tiny_dream",
+    "key": "p6_fragile_tiny_dream",
+    "label": "পর্ব ০৬ • পরবর্তী সূত্র",
+    "title": "ছোট ও দুর্বল অবস্থায়",
+    "sfx": null,
+    "from": 2945,
+    "to": 3071
+  },
+  {
+    "id": 28,
+    "type": "p6_part7_teaser",
+    "key": "p6_part7_teaser",
+    "label": "পরবর্তী পর্ব",
+    "title": "পর্ব ০৭ আসছে",
+    "sfx": "riser.wav",
+    "from": 3071,
+    "to": 3129
+  },
+  {
+    "id": 29,
+    "type": "p6_follow_outro",
+    "key": "p6_follow_outro",
+    "label": "Kotha-কথা",
+    "title": "যুক্ত থাকুন প্রতিদিন",
+    "sfx": "soft_chime.wav",
+    "from": 3129,
+    "to": 3237
+  }
+]

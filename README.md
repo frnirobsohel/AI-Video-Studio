@@ -8,11 +8,12 @@ Point any AI agent at `https://github.com/frnirobsohel/AI-Video-Studio` **once**
 
 ## ✨ Key Capabilities
 
-- **Multi-Category Built-In Mastery:** Dedicated playbooks for **Documentary**, **Tech Explainer**, **Tutorial / How-To**, **Vlog / Blog**, and **Entertainment**.
-- **One Clean Studio Architecture (Zero Messy Duplicate Folders):** Uses a single [`studio/`](./studio/) Remotion engine plus an automated archive workflow (`archive_project.cjs`) so every completed video's deliverables stay cleanly organized inside `output/` and `archive/`.
-- **Print-Editorial & Cinema Craft:** Point-locked `#EAE5D9` Cream / `#14171C` Charcoal stages, concept-locked headings, progressive animated SVG comparison tables, interactive newsprint clippings, `1.0x` B-roll discipline, and `8kHz PCM RMS` speech-synced Bengali/English subtitles.
-- **Speaker-Safe Clean Audio:** Automatic `85Hz` highpass mastering, `CLEAN_VOICE_FIRST` restrained tactile foley (`paper_tear`, `shutter`, `click`, `stamp`), zero muddy bass drones, and zero repetitive `whoosh`/`pop` spam.
-- **Self-Improving Harness AI Engine:** Watches tutorials and reference videos in `reference/`, runs online & GitHub research, learns directly from your corrections, and commits upgrades back into `skills/`.
+- **Multi-Category & Voice-to-Video Auto-Router (8 Genres):** Dedicated playbooks for **2D Cartoon Character Series**, **2D Flat Explainer**, **3D (`@remotion/three`)**, **Documentary**, **Tech Explainer**, **Tutorial / How-To**, **Vlog / Blog**, **Entertainment**, and **Shorts & Reels (`9:16`)**.
+- **One Clean Studio Architecture (Zero Messy Duplicate Folders):** Uses a single [`studio/`](./studio/) Remotion engine (`Character2DRig`, `SeriesEpisodePlayer`, `PureIcons2D`, `ScenePrimitives`, `ThumbnailV3`) plus automated archiving (`archive_project.cjs`).
+- **Orphan-Free Balanced Bangla Subtitles (`SubtitleOverlay.tsx`):** Zero-straddle `8kHz PCM RMS` timing, straight clipped accent bar, deterministic `splitBalancedLines()` (`0` single-word orphans), crisp conjunct-safe active highlight, and mobile-safe Reels/Shorts zones.
+- **Speaker-Safe Broadcast Mastering & Seamless Long BGM:** `highpass=f=85`, `loudnorm -14.2 LUFS`, `<85Hz <= -32.8 dB`, `218s` seamlessly crossfaded looping BGM (`+0.50s` outro tail), and `CLEAN_VOICE_FIRST` tactile foley.
+- **Blind 10/10 QA Loop + Strict Preview-First Lock:** Independent frame-by-frame Start/Mid/End QA critic, anti-theft watermark support, `100%` standalone episodes, and **hard NO-MP4-render lock** until explicit `"render koro"` approval.
+- **Real Data-Backed Launch Checklist (Lessons #1–#38):** YouTube Bangla/Education defaults, series playlist architecture, Meta DraftJS synthetic-paste reliability, and `45–75s` story/metaphor Reel hook guidance.
 
 ---
 

@@ -20,6 +20,8 @@ When the user gives a short topic prompt (or drops materials in `reference/`), c
 | **Tutorial / How-To** | Step-by-step guide, repair/service explainer, software walkthrough, local shop promo | [`skills/categories/tutorial-howto.md`](./skills/categories/tutorial-howto.md) |
 | **Vlog / Blog** | Personal commentary, opinion piece, product review, listicle, story-driven reflection | [`skills/categories/vlog-blog.md`](./skills/categories/vlog-blog.md) |
 | **Entertainment** | Gaming lore/secrets, pop-culture breakdowns, top countdowns, dramatic storytelling | [`skills/categories/entertainment.md`](./skills/categories/entertainment.md) |
+| **Shorts & Reels (`9:16`)** | 20–60s vertical TikTok / YouTube Shorts / FB Reels + long-form funnel clips | [`skills/categories/shorts-reels.md`](./skills/categories/shorts-reels.md) |
+| **Voice-to-Video Auto-Router (ALL 8 Genres)** | **User drops ANY 1 or more voiceover MP3/WAV files** (2D Cartoon Character, 2D Flat Explainer, 3D `@remotion/three`, Data Motion Graphics, Whiteboard/Stickman, Emotional Story, Kinetic Typography, Ad/Promo) | [`skills/video-producer/references/voice_to_video_master_router.md`](./skills/video-producer/references/voice_to_video_master_router.md) |
 
 ---
 
@@ -36,14 +38,17 @@ When the user gives a short topic prompt (or drops materials in `reference/`), c
    - Avoid volatile market currency numbers (`৳৪,৫০০` / `৳১৫,০০০` for hardware) unless time-bound or requested (local fixed-price shop promos excepted); use evergreen ratios (`"অর্ধেক দাম"`, `"দ্বিগুণ গতি"`).
    - Use natural human Bangla vocabulary (e.g., `"কম্পিউটার বা ল্যাপটপ"`, **NEVER** `"মেশিন"` for everyday viewers).
    - Provide the final voiceover script in **ONE unbroken copy-paste block** (zero stage directions/brackets inside the voice block; numbers spelled out in spoken Bangla words) + ElevenLabs voice settings recommendation.
-4. **Point-Locked Visual Calm & Full-Stage Visual-First Hierarchy (Zero Subtitle-Clone Text & Zero Strobe!):**
-   - Keep outer Print-Editorial stages rock-steady at **`scale: 1.0`** (`EditorialCamera`: crisp `dissolve`, `28px` slide, `wipe`, or `cleanCut`). Never apply continuous beat-to-beat canvas zooming.
-   - Lock background theme (`charcoal` `#14171C` vs `cream` `#EAE5D9`) across an entire logical point/chapter (`6–12` theme shifts across a 4–5 min film, NOT every 3 seconds!). Use `cleanCut` between same-theme beats and never place faded background photos (`opacity < 1`) over Cream parchment.
-   - **Visual-First Full Stage (`1360–1520px`) & ZERO Subtitle-Clone Headings:** Follow `Vox` / `Kurzgesagt` / `Sohag360` visual hierarchy — eliminate explanatory `subline` paragraphs and repetitive left-side sentence titles! Use only compact `2–4` word concept anchor pills (`renderStagePill`) or full-screen `ChapterCircleView` openers so the animated diagrams, Polaroids, progressive tables, and split comparisons own the screen cleanly alongside bottom subtitles.
-   - Match **every beat graphic strictly to the spoken word** at that exact timestamp (`3–5s` cadence, bespoke kinetic motion per beat — drop shock cracks, thermal/acoustic waves, battery drain counters, progressive comparison tables, sequentially moving outro cursors, zero static recycled boxes).
-5. **Precision Subtitles & Speaker-Safe Tactile Audio:**
-   - Trim word-level subtitle segments against `8kHz PCM RMS >= 0.012` speech islands (`<= 6` words per bar, `#111317` + `4px solid #E63B2E` left bar, `#FACC15` keyword emphasis, `opacity: spoken ? 1 : 0.7`, zero bottom borders, `Hind Siliguri` + `letterSpacing: "0px"`).
-   - **Audio Hygiene:** Master narration with `highpass=f=85,acompressor,loudnorm=I=-15.6`. Strictly **NO** `bgm_master.mp3` / `bgm_ambient.mp3` muddy drones, **NO** `marker.wav`/`scribble.wav` scrapes, **NO** cartoonish `cash.wav`, and **NO** rapid-cut `whoosh`/`pop`/`ticks` spam. Default to restrained tactile foley (`paper_tear.wav`, `shutter.wav`, `click.wav`, `stamp.wav` at `volume={0.14–0.16}`). Optional BGM must be verified melodic/ambient (`>120Hz` highpass, `-22` to `-26 dB` ducked under voice).
+4. **Point-Locked Visual Calm, Idea-Grouped Pacing & Full-Stage Visual-First Hierarchy (Zero Subtitle-Clone Text & Zero Strobe!):**
+   - Keep outer stages rock-steady at **`scale: 1.0`** (crisp `dissolve`, `28px` slide, `wipe`, or `cleanCut`). Never apply continuous beat-to-beat canvas zooming or slow scale drift.
+   - Lock background theme across an entire logical point/chapter (`6–12` theme shifts across a 4–5 min film, NOT every 3 seconds!). Use `cleanCut` between same-theme beats and never place faded background photos (`opacity < 1`) over Cream parchment.
+   - **Idea-Grouped Pacing & Exact Word-Sync:** Group cues into scenes by **idea**, NOT one scene per line (`2–6s` per scene with a new visual event every `1–2s` *inside* longer beats). Eliminate unnecessary `<1.8s` flash cuts and `0.00s`-gap mid-sentence jump-cuts unless bounded by clear dramatic silence (e.g., a crisp `"একদমই না!"` punch). Never spoil the second half of a contrast before the narrator speaks it — stage a 2-phase reveal or split cleanly at the phrase boundary so every prop/badge pops with its spoken word (or `2–4` frames before).
+   - **Visual-First Full Stage, Volumetric Lighting & ZERO-REDUNDANCY HIERARCHY (Lesson #33):** Use smooth multi-stop SVG `<radialGradient>` halos + grounded elliptical contact shadows + glassmorphic `StoryBubble` (`<= 4` words, enforced by `audit_v3.cjs`) + `0` filler `GlowOrb` + silky 6-frame cubic `entryY` scene lifts + karaoke word-pop subtitles inside Reels/Shorts safe zones (`bottom: 242px`, symmetric `padding: "0 64px"`, `FLOOR_Y = 1480`). **Never stack redundant text elements:** if a top headline (`StoryBubble`) + pure visual/character is enough, omit duplicate mid-screen text boxes/badges; if mid-screen cards/checklists carry the message, omit the redundant top `StoryBubble`; show both ONLY when each adds distinct non-overlapping meaning (`Character2DRig.tsx` design & lip-sync LOCKED; `Hind Siliguri`, `lineHeight >= 1.35`, `letterSpacing: "0px"`, never split Bangla into individual characters).
+   - **Audio-Only Auto-Propose & Multi-Episode Batch Routing:** When the user drops 1 or more voiceovers without instructions, transcribe/inspect chronological order first, classify automatically via [`voice_to_video_master_router.md`](./skills/video-producer/references/voice_to_video_master_router.md) across all 8 genres (2D Cartoon Character / 2D Flat Explainer / 3D `@remotion/three` / Data Motion Graphics / Whiteboard-Stickman / Emotional Story / Kinetic Type / Commercial Ad), register multi-part batches serially in `Root.tsx` (`SeriesEpisodePlayer.tsx`), and propose type + style + reason cleanly.
+5. **Orphan-Free Balanced Subtitles, Seamless Long BGM & Speaker-Safe Broadcast Audio (Lessons #36–#37):**
+   - Trim word-level subtitle segments against `8kHz PCM RMS >= 0.012` speech islands (`0` word straddles across cuts). Use **`SubtitleOverlay.tsx`** with `overflow: "hidden"`, uniform `1px` border + inner straight `5px` `#E63B2E` accent strip (never uneven `borderLeft` + `borderRadius`!), **`splitBalancedLines()`** (`<= 40` chars = 1 crisp line; longer = 2 balanced lines at natural `,`/`—` pauses, `0` single-word orphans!), `width: "fit-content"`, `maxWidth: 944`, `#FACC15` keyword emphasis, crisp conjunct-safe active lift (`scale(1.02)`, subtle shadow — NO blurry white bloom!), unspoken `#CBD5E1` `opacity: 0.88`, `bottom: 242px`, `Hind Siliguri` + `letterSpacing: "0px"`.
+   - **Icons & Lists Hygiene:** Draw multi-hand icons with separated outlines/thumbs, keep paired hook medallions matched in scale/opacity/border luminance, draw open-top curved laurel branches with bottom bow ties, and left-align bullet lists on shared X-axes.
+   - **Seamless Long BGM & `+0.50s` Outro Tail:** Always add **`+0.50s` (`+15f`)** hold tail on the final beat so final syllables never clip. Always use seamless crossfaded **`bgm_cinema_pad_long.mp3` (`218s` + `loop`)** (fade `0..20f` → `0.11` → last `45f` fade-out) so 2–3+ min videos NEVER lose BGM before ending!
+   - **Audio Hygiene & Broadcast Loudness:** Prep voiceovers with `highpass=f=175:poles=2` (4th-order) + compressor + `-1.5dB` limiter, and mux final MP4s with `highpass=f=85,acompressor,loudnorm=I=-14.2:TP=-1.0:LRA=7,alimiter=limit=0.95` → verified **`-13.8 to -14.2 LUFS`** and **`<85Hz <= -32.8 dB`** (zero speaker rattle). Strictly **NO** `bgm_master.mp3` / `bgm_ambient.mp3` muddy drones, **NO** `marker.wav`/`scribble.wav`/`cash.wav`, and **NO** rapid-cut `whoosh`/`pop`/`ticks` spam. Match tactile story foley (`storm_gust.wav`, `coin_tick.wav`, `keys.wav`, `soft_chime.wav`, `sparkle_cascade.wav`, `paper_tear.wav`, `shutter.wav`, `click.wav`, `stamp.wav` at `volume={0.13–0.17}`).
 6. **Preview-First & Dual-Platform Launch Output:**
    - **NEVER** render final MP4 before the user reviews Remotion Studio browser preview (`http://localhost:31xx/MainVideo`) and explicitly says `"render koro"`.
    - Support **60fps** (`fps=60`) final MP4 + `1280x720` real rendered `.png` + `.jpg` (`<2MB`) thumbnail (bottom-right safe zone clear) + full **YouTube & Facebook** metadata pack.
@@ -52,10 +57,11 @@ When the user gives a short topic prompt (or drops materials in `reference/`), c
 
 ## Mandatory 8-Stage Autonomous Pipeline
 
-### Stage 0 — Studio Bootstrap & Reference Check
-1. Check `reference/` for any new videos, tutorial recordings, audio files, or images -> run [`skills/self-improver/SKILL.md`](./skills/self-improver/SKILL.md) first if unprocessed material exists!
-2. If switching topics after a finished project, archive cleanly via `node studio/scripts/archive_project.cjs <old_slug>`.
-3. Verify `studio/node_modules` exists (`npm install` inside `studio/` if newly cloned).
+### Stage 0 — Studio Bootstrap, Environment & Reference Check
+1. Verify toolchain once per machine via `python studio/tools/check_env.py` (`node`, `npm`, `ffmpeg`, `ffprobe`, `python`, `faster-whisper`).
+2. Check `reference/` for any new videos, tutorial recordings, audio files, or images -> run `python studio/tools/analyze_reference.py <ref.mp4> --out reference` (generates `report.json` + 2fps contact sheets) + [`skills/self-improver/SKILL.md`](./skills/self-improver/SKILL.md) to write `reference/style.md` (Hook, Pacing, Grid, Palette, Motion, Transitions, Captions, Take/Adapt/Skip).
+3. If switching topics after a finished project, archive cleanly via `node studio/scripts/archive_project.cjs <old_slug>`.
+4. Verify `studio/node_modules` exists (`npm install` inside `studio/` if newly cloned).
 
 ### Stage 1 — Online Research & External Skill Harvesting
 1. Search live web/YouTube/official sources for verified facts, stats, dates, and trending viewer angles.
@@ -71,23 +77,25 @@ When user uploads narration `.mp3`/`.wav` (or uses TTS):
 2. Master into `studio/public/voiceover_master.mp3` with `highpass=f=85,acompressor,loudnorm=I=-15.6`.
 3. Detect speech pauses (`ffmpeg silencedetect=noise=-32dB:d=0.07`) + `8kHz PCM` word timing (`build_storyboard.cjs`).
 
-### Stage 4 — Visual Assets, Stock B-Roll & Scene Construction
-1. Fetch clean non-watermarked B-roll (`1.0x`, letterbox-cropped, zero duplicate clip IDs) or generate strictly textless 16:9 editorial photography (`studio/public/media/`) + custom React/SVG animated props, progressive comparison tables (`ComparisonTableSVG`), stickman/vector motion, maps, newsprint clippings.
-2. Keep backgrounds point-locked and headings concept-locked (`43` concept headers instead of `88` subtitle clones!).
+### Stage 4 — Style Frames Gate, Visual Assets & Scene Construction
+1. **Style Frames Gate (for new visual directions):** Render `2–3` key stills (`out/stills/`) and confirm phone readability, safe zones, and Bangla glyph integrity with the user BEFORE animating all 25–40 scenes (skip only when reusing an already-approved series look such as `Kotha-কথা` Dark Cinematic + Gold `Character2DRig`).
+2. Build pure 2D React/SVG components (`Character2DRig.tsx`, concrete story props, `evolvePath` from `@remotion/paths`, `<Sequence premountFor={30}>`), clean editorial media, or 3D (`@remotion/three` driven strictly by `useCurrentFrame()` with HTML Bangla text above canvas, `--gl=angle`) strictly matched to the audio's purpose.
+3. Keep backgrounds point-locked, camera rock-steady (`1.0`), and all randomness deterministic via `random("seed")`.
 
-### Stage 5 — 100% Audit, Full-Beat Contact Sheets & Browser Preview *(STOP & WAIT for User `"render koro"`)*
-1. Run `node studio/scripts/audit_v3.cjs --max-beat-sec=5.0` (add domain `--ban-words=...`). Must pass **`0 errors, 0 warnings`**.
-2. Run `node studio/scripts/verify_frames.mjs` to generate `65%` mid-frame `xstack` contact sheets of **100% of beats (`1..N`)** + thumbnail preview, and inspect every frame visually via image reading to verify spoken-word sync, contrast, typography, and zero overlaps.
-3. Launch `npx remotion studio src/index.ts --port 3110` inside `studio/`, open `/MainVideo` cleanly in Chrome with zero console errors/warnings, and hand off preview to the user.
+### Stage 5 — Stage-End Self-Check Gate, 10/10 Independent QA & Browser Preview *(ABSOLUTE LOCK: NEVER Render MP4 Until User Explicitly Commands It)*
+1. Run `node studio/scripts/audit_v3.cjs --max-beat-sec=6.0` (plus `python studio/tools/check_storyboard.py` when using SRT) and verify word-level pacing (zero unnecessary `<1.8s` flashes, zero early spoilers). Must pass **`0 errors, 0 warnings`**.
+2. **10/10 Quality Bar + Independent Blind QA Critic (Lesson #34):** Render ALL beats + Start/Mid/End transition frames + thumbnail and have an independent QA critic score all 8 criteria out of 10 (**Hook, Readability, Layout, Sync, Smoothness, Consistency, Story Flow, Visual Variety**). Do NOT stop at 8/10 — push EVERY criterion toward **10/10** with zero overlaps, zero empty voids, standalone episode integrity (**NEVER include next-episode scenes/spoilers inside a standalone episode**), and crisp anti-theft **`• Kotha-কথা`** watermark on every frame.
+3. Launch `npx remotion studio src/index.ts --port 3110` inside `studio/` and **STOP HERE**. **NEVER render any `.mp4` (not even a draft or final MP4) without the user's explicit permission (`"render koro"`).** Ask the user to watch live preview with sound and wait for explicit render command.
 
 ### Stage 6 — Resumable Speaker-Safe Export (After User `"render koro"`)
 1. Export final `1920x1080` MP4 (`30fps` or `60fps` as selected) via `node studio/scripts/render_resumable.mjs --fresh --out=<Slug>_Final.mp4`.
 2. Verify final MP4 streams (`ffprobe`), full-band + `<85Hz` `volumedetect` (`lowpass=f=85 mean <= -35 dB`), extract 6-frame MP4 spot-check grid, and visually confirm playback integrity.
 3. Copy verified video to `output/videos/<Slug>.mp4`.
 
-### Stage 7 — Real Thumbnail Render & Dual YouTube + Facebook Metadata Package
+### Stage 7 — Real Thumbnail Render & Dual YouTube + Facebook Metadata Package (Lesson #38)
 1. Render `<Still id="VideoThumbnail" width={1280} height={720} />` -> `output/thumbnails/<Slug>_Thumbnail.png` + `< 2MB` `.jpg`, inspect visually (bottom-right duration-pill safe zone unobstructed).
 2. Save full SEO launch file to `output/metadata/<Slug>_YouTube_FB_Metadata.md` (YouTube Titles, SEO Description, `mm:ss` Chapters matching `storyboard.json`, comma-separated Tags, Hashtags + Facebook Post Copy, Caption Hook & Reels/Feed tags).
+3. **Platform Publishing Checklist:** Set YouTube Upload Defaults (`Video language = Bangla`, `Category = Education`, concise description + 3–4 focused hashtags); organize `1 Series = 1 Playlist` + `1 Common Playlist` for standalone stories; fill cross-platform Bio/Links (`YT ↔ FB`), pin top Reel; target `45–75s` story/metaphor hooks for future Reels (`<= 90s` Meta guidance); keep auto-generated captions OFF when burned-in subtitles exist; and on Meta Business Suite DraftJS Bengali caption editors use synthetic `ClipboardEvent('paste')` (never `fill()`) and verify after reload.
 
 ### Stage 8 — Autonomous Skill Evolution & Clean Archive
 1. Log any newly solved problem, visual prop, or user preference into [`skills/video-producer/lessons_learned.md`](./skills/video-producer/lessons_learned.md) and [`reference/learned_patterns.md`](./reference/learned_patterns.md), and push clean skill improvements to `frnirobsohel/AI-Video-Studio` when ready.

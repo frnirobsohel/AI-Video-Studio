@@ -1,0 +1,212 @@
+[
+  {
+    "id": 1,
+    "type": "p13_change_vs_praise_hook",
+    "key": "p13_change_vs_praise_hook",
+    "label": "পর্ব ১৩ • আসল অঙ্গীকার",
+    "title": "পরিবর্তন নাকি প্রশংসা?",
+    "sfx": "pluck_hint.wav",
+    "from": 0,
+    "to": 188
+  },
+  {
+    "id": 2,
+    "type": "p13_honest_mirror_answer",
+    "key": "p13_honest_mirror_answer",
+    "label": "পর্ব ১৩ • আসল অঙ্গীকার",
+    "title": "নিজের কাছে সৎ উত্তর",
+    "sfx": null,
+    "from": 188,
+    "to": 353
+  },
+  {
+    "id": 3,
+    "type": "p13_plan_becomes_oath",
+    "key": "p13_plan_becomes_oath",
+    "label": "পর্ব ১৩ • আসল অঙ্গীকার",
+    "title": "মূল্যবান হলে অঙ্গীকার",
+    "sfx": "shimmer.wav",
+    "from": 353,
+    "to": 551
+  },
+  {
+    "id": 4,
+    "type": "p13_oath_scroll_seal",
+    "key": "p13_oath_scroll_seal",
+    "label": "পর্ব ১৩ • আসল অঙ্গীকার",
+    "title": "নিজের সাথে অঙ্গীকার",
+    "sfx": "stamp.wav",
+    "from": 551,
+    "to": 662
+  },
+  {
+    "id": 5,
+    "type": "p13_biz_family_freedom",
+    "key": "p13_biz_family_freedom",
+    "label": "পর্ব ১৩ • জীবনের লক্ষ্য",
+    "title": "ব্যবসা, পরিবার, স্বাধীনতা",
+    "sfx": "coin_tick.wav",
+    "from": 662,
+    "to": 844
+  },
+  {
+    "id": 6,
+    "type": "p13_bright_future_craft",
+    "key": "p13_bright_future_craft",
+    "label": "পর্ব ১৩ • জীবনের লক্ষ্য",
+    "title": "নিজের যোগ্যতায় ভবিষ্যৎ",
+    "sfx": null,
+    "from": 844,
+    "to": 966
+  },
+  {
+    "id": 7,
+    "type": "p13_not_just_words",
+    "key": "p13_not_just_words",
+    "label": "পর্ব ১৩ • কাজের প্রমাণ",
+    "title": "মুখে বলার বিষয় নয়",
+    "sfx": "stamp.wav",
+    "from": 966,
+    "to": 1051
+  },
+  {
+    "id": 8,
+    "type": "p13_three_core_gears",
+    "key": "p13_three_core_gears",
+    "label": "পর্ব ১৩ • কাজের প্রমাণ",
+    "title": "আন্তরিকতা, দায়িত্ব, কাজ",
+    "sfx": "keys.wav",
+    "from": 1051,
+    "to": 1220
+  },
+  {
+    "id": 9,
+    "type": "p13_prayer_and_diary",
+    "key": "p13_prayer_and_diary",
+    "label": "পর্ব ১৩ • সঠিক আশ্রয়",
+    "title": "প্রার্থনা ও ডায়েরি",
+    "sfx": "soft_chime.wav",
+    "from": 1220,
+    "to": 1435
+  },
+  {
+    "id": 10,
+    "type": "p13_wise_mentor_guide",
+    "key": "p13_wise_mentor_guide",
+    "label": "পর্ব ১৩ • সঠিক আশ্রয়",
+    "title": "অভিজ্ঞ মানুষের সাথে",
+    "sfx": null,
+    "from": 1435,
+    "to": 1634
+  },
+  {
+    "id": 11,
+    "type": "p13_no_praise_showing",
+    "key": "p13_no_praise_showing",
+    "label": "পর্ব ১৩ • সতর্কতা",
+    "title": "প্রশংসার জন্য নয়!",
+    "sfx": "applause_clap.wav",
+    "from": 1634,
+    "to": 1787
+  },
+  {
+    "id": 12,
+    "type": "p13_belief_gives_power",
+    "key": "p13_belief_gives_power",
+    "label": "পর্ব ১৩ • বাস্তবায়নের সূত্র",
+    "title": "বিশ্বাস মানসিক শক্তি",
+    "sfx": "pluck_hint.wav",
+    "from": 1787,
+    "to": 1906
+  },
+  {
+    "id": 13,
+    "type": "p13_four_action_pillars",
+    "key": "p13_four_action_pillars",
+    "label": "পর্ব ১৩ • বাস্তবায়নের সূত্র",
+    "title": "পরিকল্পনা, দক্ষতা, পরিশ্রম",
+    "sfx": "sparkle_cascade.wav",
+    "from": 1906,
+    "to": 2152
+  },
+  {
+    "id": 14,
+    "type": "p13_promise_to_self",
+    "key": "p13_promise_to_self",
+    "label": "পর্ব ১৩ • নিজের প্রতিশ্রুতি",
+    "title": "নিজেকে প্রতিশ্রুতি দাও",
+    "sfx": "click.wav",
+    "from": 2152,
+    "to": 2322
+  },
+  {
+    "id": 15,
+    "type": "p13_no_quit_learn",
+    "key": "p13_no_quit_learn",
+    "label": "পর্ব ১৩ • নিজের প্রতিশ্রুতি",
+    "title": "হাল ছাড়ব না, শিখব",
+    "sfx": null,
+    "from": 2322,
+    "to": 2450
+  },
+  {
+    "id": 16,
+    "type": "p13_adapt_never_stop",
+    "key": "p13_adapt_never_stop",
+    "label": "পর্ব ১৩ • নিজের প্রতিশ্রুতি",
+    "title": "উন্নতির চেষ্টা অবিরাম",
+    "sfx": "sparkle_cascade.wav",
+    "from": 2450,
+    "to": 2623
+  },
+  {
+    "id": 17,
+    "type": "p13_your_own_duty",
+    "key": "p13_your_own_duty",
+    "label": "পর্ব ১৩ • নিজের দায়িত্ব",
+    "title": "দায়িত্ব শুধু তোমারই",
+    "sfx": "impact.wav",
+    "from": 2623,
+    "to": 2757
+  },
+  {
+    "id": 18,
+    "type": "p13_no_need_explain",
+    "key": "p13_no_need_explain",
+    "label": "পর্ব ১৩ • কাজের পরিচয়",
+    "title": "বোঝানোর প্রয়োজন নেই",
+    "sfx": "soft_chime.wav",
+    "from": 2757,
+    "to": 3008
+  },
+  {
+    "id": 19,
+    "type": "p13_work_speaks_for_you",
+    "key": "p13_work_speaks_for_you",
+    "label": "পর্ব ১৩ • কাজের পরিচয়",
+    "title": "কাজই কথা বলবে!",
+    "sfx": "sparkle_cascade.wav",
+    "from": 3008,
+    "to": 3089
+  },
+  {
+    "id": 20,
+    "type": "p13_finale_teaser",
+    "key": "p13_finale_teaser",
+    "label": "গ্র্যান্ড ফিনালে",
+    "title": "জানবে শেষ পর্বে!",
+    "sfx": "riser.wav",
+    "from": 3089,
+    "to": 3297
+  },
+  {
+    "id": 21,
+    "type": "p13_follow_outro",
+    "key": "p13_follow_outro",
+    "label": "Kotha-কথা",
+    "title": "যুক্ত থাকুন প্রতিদিন",
+    "sfx": "soft_chime.wav",
+    "from": 3297,
+    "to": 3406
+  }
+]

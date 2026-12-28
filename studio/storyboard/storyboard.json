@@ -1,15 +1,272 @@
 [
   {
     "id": 1,
+    "type": "p5_inventions_hook",
+    "key": "p5_inventions_hook",
+    "label": "অধ্যায় ১ • নীরব আবিষ্কার",
+    "title": "পৃথিবী বদলে দেওয়া আবিষ্কার",
+    "sfx": "pluck_hint.wav",
     "from": 0,
-    "to": 180,
-    "key": "studio_ready",
-    "chapter": "০১ | স্টুডিও",
-    "type": "hero_stage",
-    "theme": "charcoal",
-    "transition": "dissolve",
-    "headline": "AI Video Studio",
+    "to": 125
+  },
+  {
+    "id": 2,
+    "type": "p5_years_silent_work",
+    "key": "p5_years_silent_work",
+    "label": "অধ্যায় ১ • নীরব আবিষ্কার",
+    "title": "বছরের পর বছর নীরব কাজ",
+    "sfx": null,
+    "from": 125,
+    "to": 230
+  },
+  {
+    "id": 3,
+    "type": "p5_edison_portrait",
+    "key": "p5_edison_portrait",
+    "label": "অধ্যায় ১ • নীরব আবিষ্কার",
+    "title": "থমাস এডিসন",
+    "sfx": "soft_chime.wav",
+    "from": 230,
+    "to": 309
+  },
+  {
+    "id": 4,
+    "type": "p5_lightbulb_evolution",
+    "key": "p5_lightbulb_evolution",
+    "label": "অধ্যায় ১ • নীরব আবিষ্কার",
+    "title": "বৈদ্যুতিক বাতির গল্প",
+    "sfx": "sparkle_cascade.wav",
+    "from": 309,
+    "to": 413
+  },
+  {
+    "id": 5,
+    "type": "p5_important_lesson",
+    "key": "p5_important_lesson",
+    "label": "অধ্যায় ১ • নীরব আবিষ্কার",
+    "title": "গুরুত্বপূর্ণ শিক্ষা",
+    "sfx": null,
+    "from": 413,
+    "to": 504
+  },
+  {
+    "id": 6,
+    "type": "p5_not_just_dream",
+    "key": "p5_not_just_dream",
+    "label": "অধ্যায় ১ • নীরব আবিষ্কার",
+    "title": "শুধু স্বপ্ন দেখলে হয় না",
+    "sfx": "stamp.wav",
+    "from": 504,
+    "to": 603
+  },
+  {
+    "id": 7,
+    "type": "p5_stick_to_dream",
+    "key": "p5_stick_to_dream",
+    "label": "অধ্যায় ১ • নীরব আবিষ্কার",
+    "title": "স্বপ্নের পেছনে লেগে থাকো",
     "sfx": "click.wav",
-    "spoken": "AI Video Studio ready for new project."
+    "from": 603,
+    "to": 689
+  },
+  {
+    "id": 8,
+    "type": "p5_look_own_life",
+    "key": "p5_look_own_life",
+    "label": "অধ্যায় ২ • সময়ের অপচয়",
+    "title": "নিজের জীবনের দিকে তাকাও",
+    "sfx": null,
+    "from": 689,
+    "to": 765
+  },
+  {
+    "id": 9,
+    "type": "p5_biz_and_skill",
+    "key": "p5_biz_and_skill",
+    "label": "অধ্যায় ২ • সময়ের অপচয়",
+    "title": "ব্যবসা ও নতুন দক্ষতা",
+    "sfx": "click.wav",
+    "from": 765,
+    "to": 894
+  },
+  {
+    "id": 10,
+    "type": "p5_big_life_change",
+    "key": "p5_big_life_change",
+    "label": "অধ্যায় ২ • সময়ের অপচয়",
+    "title": "জীবনে বড় পরিবর্তন",
+    "sfx": null,
+    "from": 894,
+    "to": 988
+  },
+  {
+    "id": 11,
+    "type": "p5_talk_overload",
+    "key": "p5_talk_overload",
+    "label": "অধ্যায় ২ • সময়ের অপচয়",
+    "title": "শুধু আলোচনায় ব্যস্ত?",
+    "sfx": "tension_hit.wav",
+    "from": 988,
+    "to": 1162
+  },
+  {
+    "id": 12,
+    "type": "p5_no_time_to_act",
+    "key": "p5_no_time_to_act",
+    "label": "অধ্যায় ২ • সময়ের অপচয়",
+    "title": "বাস্তবায়নের সময় কখন?",
+    "sfx": null,
+    "from": 1162,
+    "to": 1265
+  },
+  {
+    "id": 13,
+    "type": "p5_three_opinions",
+    "key": "p5_three_opinions",
+    "label": "অধ্যায় ২ • সময়ের অপচয়",
+    "title": "অন্যের মতামত নিয়ে চিন্তা?",
+    "sfx": "pluck_hint.wav",
+    "from": 1265,
+    "to": 1435
+  },
+  {
+    "id": 14,
+    "type": "p5_time_slipping",
+    "key": "p5_time_slipping",
+    "label": "অধ্যায় ২ • সময়ের অপচয়",
+    "title": "মূল্যবান সময় চলে যাচ্ছে!",
+    "sfx": "tension_hit.wav",
+    "from": 1435,
+    "to": 1553
+  },
+  {
+    "id": 15,
+    "type": "p5_not_your_job_prove",
+    "key": "p5_not_your_job_prove",
+    "label": "অধ্যায় ৩ • আসল দায়িত্ব",
+    "title": "বোঝানো তোমার দায়িত্ব নয়",
+    "sfx": "stamp.wav",
+    "from": 1553,
+    "to": 1721
+  },
+  {
+    "id": 16,
+    "type": "p5_daily_action_streak",
+    "key": "p5_daily_action_streak",
+    "label": "অধ্যায় ৩ • আসল দায়িত্ব",
+    "title": "প্রতিদিনের নিরলস কাজ",
+    "sfx": "keys.wav",
+    "from": 1721,
+    "to": 1893
+  },
+  {
+    "id": 17,
+    "type": "p5_no_big_chance_yet",
+    "key": "p5_no_big_chance_yet",
+    "label": "অধ্যায় ৩ • আসল দায়িত্ব",
+    "title": "আজ বড় সুযোগ নেই?",
+    "sfx": null,
+    "from": 1893,
+    "to": 1972
+  },
+  {
+    "id": 18,
+    "type": "p5_missing_resources",
+    "key": "p5_missing_resources",
+    "label": "অধ্যায় ৩ • আসল দায়িত্ব",
+    "title": "টাকা, পরিচিতি বা অভিজ্ঞতা নেই",
+    "sfx": null,
+    "from": 1972,
+    "to": 2103
+  },
+  {
+    "id": 19,
+    "type": "p5_start_learning_today",
+    "key": "p5_start_learning_today",
+    "label": "অধ্যায় ৩ • আসল দায়িত্ব",
+    "title": "আজ থেকেই শেখা শুরু করো",
+    "sfx": "sparkle_cascade.wav",
+    "from": 2103,
+    "to": 2252
+  },
+  {
+    "id": 20,
+    "type": "p5_foundation_bricks",
+    "key": "p5_foundation_bricks",
+    "label": "অধ্যায় ৩ • আসল দায়িত্ব",
+    "title": "ভবিষ্যতের মজবুত ভিত্তি",
+    "sfx": "click.wav",
+    "from": 2252,
+    "to": 2371
+  },
+  {
+    "id": 21,
+    "type": "p5_no_announcement_grow",
+    "key": "p5_no_announcement_grow",
+    "label": "অধ্যায় ৪ • প্রকৃত শৃঙ্খলা",
+    "title": "ঘোষণায় বড় হওয়া যায় না",
+    "sfx": "stamp.wav",
+    "from": 2371,
+    "to": 2469
+  },
+  {
+    "id": 22,
+    "type": "p5_do_great_work",
+    "key": "p5_do_great_work",
+    "label": "অধ্যায় ৪ • প্রকৃত শৃঙ্খলা",
+    "title": "বড় হওয়ার মতো কাজ করো",
+    "sfx": "soft_chime.wav",
+    "from": 2469,
+    "to": 2547
+  },
+  {
+    "id": 23,
+    "type": "p5_work_when_alone",
+    "key": "p5_work_when_alone",
+    "label": "অধ্যায় ৪ • প্রকৃত শৃঙ্খলা",
+    "title": "কেউ পাশে না থাকলেও?",
+    "sfx": "pluck_hint.wav",
+    "from": 2547,
+    "to": 2684
+  },
+  {
+    "id": 24,
+    "type": "p5_no_praise_keep_going",
+    "key": "p5_no_praise_keep_going",
+    "label": "অধ্যায় ৪ • প্রকৃত শৃঙ্খলা",
+    "title": "তবুও কি পরিশ্রম করে যাবে?",
+    "sfx": null,
+    "from": 2684,
+    "to": 2832
+  },
+  {
+    "id": 25,
+    "type": "p5_true_discipline_shield",
+    "key": "p5_true_discipline_shield",
+    "label": "অধ্যায় ৪ • প্রকৃত শৃঙ্খলা",
+    "title": "প্রকৃত শৃঙ্খলার পরিচয়",
+    "sfx": "sparkle_cascade.wav",
+    "from": 2832,
+    "to": 2951
+  },
+  {
+    "id": 26,
+    "type": "p5_part6_teaser",
+    "key": "p5_part6_teaser",
+    "label": "পরবর্তী পর্ব",
+    "title": "পর্ব ০৬ আসছে",
+    "sfx": "riser.wav",
+    "from": 2951,
+    "to": 3009
+  },
+  {
+    "id": 27,
+    "type": "p5_follow_outro",
+    "key": "p5_follow_outro",
+    "label": "Kotha-কথা",
+    "title": "যুক্ত থাকুন প্রতিদিন",
+    "sfx": "click.wav",
+    "from": 3009,
+    "to": 3102
   }
 ]

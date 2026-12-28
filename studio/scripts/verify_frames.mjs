@@ -61,13 +61,13 @@ for (let sheetIdx = 0; sheetIdx < Math.ceil(rendered.length / 6); sheetIdx++) {
   console.log(`Contact sheet written: ${grid}`);
 }
 
-// Also render SsdThumbnail <Still> preview right now!
+// Also render VideoThumbnail <Still> preview right now!
 const thumbComp = await selectComposition({
   serveUrl,
-  id: "SsdThumbnail",
+  id: "VideoThumbnail",
   browserExecutable: "C:/Program Files/Google/Chrome/Application/chrome.exe",
 });
-const thumbOut = path.join(ROOT, "out", "SSD_vs_HDD_Thumbnail_Preview.png");
+const thumbOut = path.join(ROOT, "out", "Story_Thumbnail_Preview.png");
 await renderStill({
   composition: thumbComp,
   serveUrl,

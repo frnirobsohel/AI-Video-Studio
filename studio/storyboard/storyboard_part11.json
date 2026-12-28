@@ -1,0 +1,252 @@
+[
+  {
+    "id": 1,
+    "type": "p11_approval_wait_hook",
+    "key": "p11_approval_wait_hook",
+    "label": "পর্ব ১১ • স্বীকৃতির ফাঁদ",
+    "title": "স্বীকৃতির অপেক্ষা?",
+    "sfx": "pluck_hint.wav",
+    "from": 0,
+    "to": 139
+  },
+  {
+    "id": 2,
+    "type": "p11_not_everyone_gets_it",
+    "key": "p11_not_everyone_gets_it",
+    "label": "পর্ব ১১ • স্বীকৃতির ফাঁদ",
+    "title": "সবাই বুঝবে না",
+    "sfx": null,
+    "from": 139,
+    "to": 299
+  },
+  {
+    "id": 3,
+    "type": "p11_never_possible",
+    "key": "p11_never_possible",
+    "label": "পর্ব ১১ • স্বীকৃতির ফাঁদ",
+    "title": "কখনোই সম্ভব নয়",
+    "sfx": "impact.wav",
+    "from": 299,
+    "to": 359
+  },
+  {
+    "id": 4,
+    "type": "p11_business_risk_voice",
+    "key": "p11_business_risk_voice",
+    "label": "পর্ব ১১ • মানুষের মন্তব্য",
+    "title": "ঝুঁকির ভয় দেখাবে",
+    "sfx": "tension_hit.wav",
+    "from": 359,
+    "to": 499
+  },
+  {
+    "id": 5,
+    "type": "p11_why_work_so_hard",
+    "key": "p11_why_work_so_hard",
+    "label": "পর্ব ১১ • মানুষের মন্তব্য",
+    "title": "পরিশ্রমে উপহাস",
+    "sfx": null,
+    "from": 499,
+    "to": 672
+  },
+  {
+    "id": 6,
+    "type": "p11_laugh_at_plan",
+    "key": "p11_laugh_at_plan",
+    "label": "পর্ব ১১ • মানুষের মন্তব্য",
+    "title": "পরিকল্পনা নিয়ে হাসি",
+    "sfx": "applause_clap.wav",
+    "from": 672,
+    "to": 758
+  },
+  {
+    "id": 7,
+    "type": "p11_changing_decisions",
+    "key": "p11_changing_decisions",
+    "label": "পর্ব ১১ • মানুষের মন্তব্য",
+    "title": "সিদ্ধান্ত বদলাবে?",
+    "sfx": "tension_hit.wav",
+    "from": 758,
+    "to": 927
+  },
+  {
+    "id": 8,
+    "type": "p11_not_all_enemies",
+    "key": "p11_not_all_enemies",
+    "label": "পর্ব ১১ • সমালোচনার ফিল্টার",
+    "title": "সবাই শত্রু নয়",
+    "sfx": "soft_chime.wav",
+    "from": 927,
+    "to": 1090
+  },
+  {
+    "id": 9,
+    "type": "p11_listen_mistakes",
+    "key": "p11_listen_mistakes",
+    "label": "পর্ব ১১ • সমালোচনার ফিল্টার",
+    "title": "ভুল ধরিয়ে দিলে শোনো",
+    "sfx": null,
+    "from": 1090,
+    "to": 1205
+  },
+  {
+    "id": 10,
+    "type": "p11_verify_risk_advice",
+    "key": "p11_verify_risk_advice",
+    "label": "পর্ব ১১ • সমালোচনার ফিল্টার",
+    "title": "অভিজ্ঞতার পরামর্শ যাচাই",
+    "sfx": "click.wav",
+    "from": 1205,
+    "to": 1342
+  },
+  {
+    "id": 11,
+    "type": "p11_hard_truth_saves",
+    "key": "p11_hard_truth_saves",
+    "label": "পর্ব ১১ • সমালোচনার ফিল্টার",
+    "title": "কঠিন সত্য বাঁচায়",
+    "sfx": "sparkle_cascade.wav",
+    "from": 1342,
+    "to": 1505
+  },
+  {
+    "id": 12,
+    "type": "p11_mockery_and_fear",
+    "key": "p11_mockery_and_fear",
+    "label": "পর্ব ১১ • সীমাবদ্ধতা নয়",
+    "title": "উপহাস ও ভয়ের দেয়াল",
+    "sfx": "tension_hit.wav",
+    "from": 1505,
+    "to": 1709
+  },
+  {
+    "id": 13,
+    "type": "p11_not_your_decision",
+    "key": "p11_not_your_decision",
+    "label": "পর্ব ১১ • সীমাবদ্ধতা নয়",
+    "title": "তাদের কথায় সিদ্ধান্ত নয়",
+    "sfx": "stamp.wav",
+    "from": 1709,
+    "to": 1815
+  },
+  {
+    "id": 14,
+    "type": "p11_accept_vs_ignore",
+    "key": "p11_accept_vs_ignore",
+    "label": "পর্ব ১১ • সঠিক বাছাই",
+    "title": "গ্রহণ বনাম উপেক্ষা",
+    "sfx": "click.wav",
+    "from": 1815,
+    "to": 2016
+  },
+  {
+    "id": 15,
+    "type": "p11_dont_explain_all",
+    "key": "p11_dont_explain_all",
+    "label": "পর্ব ১১ • সময় বাঁচাও",
+    "title": "সবার কাছে ব্যাখ্যা নয়",
+    "sfx": "stamp.wav",
+    "from": 2016,
+    "to": 2183
+  },
+  {
+    "id": 16,
+    "type": "p11_debate_steals_work",
+    "key": "p11_debate_steals_work",
+    "label": "পর্ব ১১ • সময় বাঁচাও",
+    "title": "বিতর্কে সময় নষ্ট",
+    "sfx": "paper_tear.wav",
+    "from": 2183,
+    "to": 2369
+  },
+  {
+    "id": 17,
+    "type": "p11_not_job_to_please",
+    "key": "p11_not_job_to_please",
+    "label": "পর্ব ১১ • আসল দায়িত্ব",
+    "title": "সবাইকে খুশি নয়",
+    "sfx": null,
+    "from": 2369,
+    "to": 2456
+  },
+  {
+    "id": 18,
+    "type": "p11_reality_check_grow",
+    "key": "p11_reality_check_grow",
+    "label": "পর্ব ১১ • আসল দায়িত্ব",
+    "title": "বাস্তবতা যাচাই ও এগোনো",
+    "sfx": "sparkle_cascade.wav",
+    "from": 2456,
+    "to": 2710
+  },
+  {
+    "id": 19,
+    "type": "p11_doubt_not_destiny",
+    "key": "p11_doubt_not_destiny",
+    "label": "পর্ব ১১ • ভারসাম্য",
+    "title": "সন্দেহে ভবিষ্যৎ নয়",
+    "sfx": "pluck_hint.wav",
+    "from": 2710,
+    "to": 2840
+  },
+  {
+    "id": 20,
+    "type": "p11_dont_ignore_real_gaps",
+    "key": "p11_dont_ignore_real_gaps",
+    "label": "পর্ব ১১ • ভারসাম্য",
+    "title": "বাস্তব সমস্যা উপেক্ষা নয়",
+    "sfx": null,
+    "from": 2840,
+    "to": 2980
+  },
+  {
+    "id": 21,
+    "type": "p11_value_preparation",
+    "key": "p11_value_preparation",
+    "label": "পর্ব ১১ • নীরব প্রস্তুতি",
+    "title": "প্রস্তুতিকে গুরুত্ব দাও",
+    "sfx": "soft_chime.wav",
+    "from": 2980,
+    "to": 3101
+  },
+  {
+    "id": 22,
+    "type": "p11_hidden_breakthrough",
+    "key": "p11_hidden_breakthrough",
+    "label": "পর্ব ১১ • নীরব প্রস্তুতি",
+    "title": "আড়ালের আসল অগ্রগতি",
+    "sfx": "shimmer.wav",
+    "from": 3101,
+    "to": 3361
+  },
+  {
+    "id": 23,
+    "type": "p11_behind_or_preparing",
+    "key": "p11_behind_or_preparing",
+    "label": "পর্ব ১১ • পরবর্তী প্রশ্ন",
+    "title": "পিছিয়ে নাকি প্রস্তুতি?",
+    "sfx": "pluck_hint.wav",
+    "from": 3361,
+    "to": 3517
+  },
+  {
+    "id": 24,
+    "type": "p11_part12_teaser",
+    "key": "p11_part12_teaser",
+    "label": "পরবর্তী পর্ব",
+    "title": "জানবে পর্ব ১২-তে!",
+    "sfx": "riser.wav",
+    "from": 3517,
+    "to": 3595
+  },
+  {
+    "id": 25,
+    "type": "p11_follow_outro",
+    "key": "p11_follow_outro",
+    "label": "Kotha-কথা",
+    "title": "যুক্ত থাকুন প্রতিদিন",
+    "sfx": "soft_chime.wav",
+    "from": 3595,
+    "to": 3706
+  }
+]

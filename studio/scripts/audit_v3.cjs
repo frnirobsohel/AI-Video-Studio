@@ -171,11 +171,25 @@ if (sceneFiles.length > 0) {
   const allCases = new Set();
   for (const sf of sceneFiles) {
     const txt = fs.readFileSync(sf, "utf8");
+    const relSf = path.relative(ROOT, sf);
     for (const m of txt.matchAll(/case\s+"([^"]+)":/g)) allCases.add(m[1]);
     const tb = txt.match(/totalBeats=\{\s*(\d+)\s*\}/);
     if (tb && parseInt(tb[1], 10) !== beats.length) {
-      console.error(`[ERROR] ${path.relative(ROOT, sf)} passes totalBeats={${tb[1]}} but storyboard.json has ${beats.length} beats`);
+      console.error(`[ERROR] ${relSf} passes totalBeats={${tb[1]}} but storyboard.json has ${beats.length} beats`);
       errors++;
+    }
+    // Lesson #30 Anti-Repetition & Anti-Subtitle-Clone Guardrails
+    const glowCount = (txt.match(/<GlowOrb\b/g) || []).length;
+    if (glowCount > 1) {
+      console.error(`[ERROR] ${relSf} uses generic filler <GlowOrb> ${glowCount} times (max 1). Replace with bespoke story props!`);
+      errors++;
+    }
+    for (const bm of txt.matchAll(/<StoryBubble[^>]*text="([^"]+)"/g)) {
+      const words = bm[1].trim().split(/\s+/).filter(Boolean);
+      if (words.length > 4) {
+        console.warn(`[WARN] ${relSf} has ${words.length}-word StoryBubble "${bm[1]}" (keep <= 4 words so top pill never duplicates bottom subtitles)`);
+        warnings++;
+      }
     }
   }
   for (const b of beats) {

@@ -1,7 +1,10 @@
 # Category Playbook: Tech Explainer (VS Comparisons, How X Works, Hardware & AI)
 
-- **Reference Inspiration:** Sohag360, Branch Education, Fireship/Vox Hardware Breakdowns.
-- **Default Style Preset:** `PRINT_EDITORIAL` (Charcoal `#14171C` + Cream `#EAE5D9`, point-locked per engineering concept).
+- **Reference Inspiration:** Sohag360, SOCKET-X, Naem Azam SaaS Motion, Branch Education, Fireship/Vox Hardware Breakdowns.
+- **Supported Style Presets:**
+  - `PRINT_EDITORIAL`: Charcoal `#14171C` + Cream `#EAE5D9` (editorial print explainers).
+  - `SAAS_BENTO`: Warm Pastel Aura `#FFFFFF/#F6F8FF` + Elevated White/Dark macOS cards (`references/saas_bento_blueprint.md`).
+  - `SOCKETX_TECH`: Cool Ice Silver `#EEF2F7` + Deep Midnight Sapphire `#070B14` studio spotlights, floor-reflected product PNGs, neon `schematic` diagrams, top-center segmented dot stepper pill `[01..13]`, bare pill tracks & fanned playing cards (`references/socketx_tech_documentary_blueprint.md`).
 - **Script Persona:** `TECH_AUTOPSY` (`~140–155 WPM`).
 - **Mandatory Story Discipline:**
   - **Direct Cold Open:** Skip *"আজকের ভিডিওতে আমরা কথা বলব..."* intros! Start directly inside the mystery, comparison tension, or everyday pain point (`"পাওয়ার বাটন চাপার পর..."`, `"দুটো দেখতে একই, কিন্তু ভেতরের পৃথিবী উল্টো"`).

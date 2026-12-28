@@ -58,7 +58,7 @@ for (const ch of CHUNKS) {
     composition: comp,
     serveUrl,
     codec: "h264",
-    crf: 18,
+    crf: 16,
     pixelFormat: "yuv420p",
     muted: true,
     concurrency: 4,
@@ -119,11 +119,11 @@ execFileSync(
     "-c:v",
     "copy",
     "-af",
-    "highpass=f=85,acompressor=threshold=-18dB:ratio=2.2:attack=15:release=140,alimiter=limit=0.95",
+    "highpass=f=85,acompressor=threshold=-18dB:ratio=2.2:attack=15:release=140,loudnorm=I=-14.2:TP=-1.0:LRA=7,alimiter=limit=0.95",
     "-c:a",
     "aac",
     "-b:a",
-    "192k",
+    "256k",
     "-ar",
     "48000",
     "-movflags",
@@ -154,8 +154,11 @@ console.log("FINAL_FFPROBE:\n" + probe);
 for (const [label, af] of [
   ["FULL_BAND_AUDIO", "volumedetect"],
   ["SUB_85HZ_RUMBLE", "lowpass=f=85,volumedetect"],
+  ["EBU_R128_LUFS", "ebur128=framelog=quiet"],
 ]) {
   const res = spawnSync("ffmpeg", ["-hide_banner", "-i", finalOut, "-vn", "-af", af, "-f", "null", "-"], { encoding: "utf8" });
-  const lines = (res.stderr || "").split(/\r?\n/).filter((l) => /mean_volume|max_volume/.test(l));
+  const lines = (res.stderr || "")
+    .split(/\r?\n/)
+    .filter((l) => /mean_volume|max_volume|\bI:\s*-|\bLRA:\s*/.test(l));
   console.log(`${label}:`, lines.join(" | "));
 }

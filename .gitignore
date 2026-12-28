@@ -13,6 +13,9 @@ studio/public/media/*.mp4
 studio/public/voiceover*.mp3
 studio/public/voiceover*.wav
 studio/public/raw_vo.*
+studio/public/audio/
+studio/public/vo_8k.pcm
+studio/public/bgm_cinema_pad.mp3
 output/videos/*.mp4
 reference/**/*.mp4
 reference/**/*.mov
@@ -21,7 +24,9 @@ reference/**/*.mp3
 reference/**/*.wav
 !studio/public/sfx/*.wav
 
-# OS junk
+# OS junk & Python cache
+__pycache__/
+*.pyc
 .DS_Store
 Thumbs.db
 desktop.ini

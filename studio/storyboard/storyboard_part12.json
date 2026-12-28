@@ -1,0 +1,242 @@
+[
+  {
+    "id": 1,
+    "type": "p12_race_left_behind_hook",
+    "key": "p12_race_left_behind_hook",
+    "label": "পর্ব ১২ • তুলনার ফাঁদ",
+    "title": "সবাই এগিয়ে যাচ্ছে?",
+    "sfx": "tension_hit.wav",
+    "from": 0,
+    "to": 184
+  },
+  {
+    "id": 2,
+    "type": "p12_others_milestones",
+    "key": "p12_others_milestones",
+    "label": "পর্ব ১২ • তুলনার ফাঁদ",
+    "title": "ব্যবসা, বাড়ি, বিদেশ",
+    "sfx": "coin_tick.wav",
+    "from": 184,
+    "to": 367
+  },
+  {
+    "id": 3,
+    "type": "p12_social_highlight_reel",
+    "key": "p12_social_highlight_reel",
+    "label": "পর্ব ১২ • তুলনার ফাঁদ",
+    "title": "সোশ্যাল মিডিয়ার সাফল্য",
+    "sfx": "shutter.wav",
+    "from": 367,
+    "to": 499
+  },
+  {
+    "id": 4,
+    "type": "p12_your_quiet_building",
+    "key": "p12_your_quiet_building",
+    "label": "পর্ব ১২ • তোমার প্রস্তুতি",
+    "title": "তুমি এখনো গড়ছ",
+    "sfx": "soft_chime.wav",
+    "from": 499,
+    "to": 636
+  },
+  {
+    "id": 5,
+    "type": "p12_learn_save_fix",
+    "key": "p12_learn_save_fix",
+    "label": "পর্ব ১২ • তোমার প্রস্তুতি",
+    "title": "শেখা, সঞ্চয় ও সংশোধন",
+    "sfx": "keys.wav",
+    "from": 636,
+    "to": 793
+  },
+  {
+    "id": 6,
+    "type": "p12_feeling_behind",
+    "key": "p12_feeling_behind",
+    "label": "পর্ব ১২ • তোমার প্রস্তুতি",
+    "title": "পিছিয়ে পড়েছ মনে হয়?",
+    "sfx": null,
+    "from": 793,
+    "to": 888
+  },
+  {
+    "id": 7,
+    "type": "p12_iceberg_comparison",
+    "key": "p12_iceberg_comparison",
+    "label": "পর্ব ১২ • অদৃশ্য বাস্তবতা",
+    "title": "দৃশ্যমান বনাম অদৃশ্য",
+    "sfx": "water_pour.wav",
+    "from": 888,
+    "to": 1121
+  },
+  {
+    "id": 8,
+    "type": "p12_years_of_hidden_pain",
+    "key": "p12_years_of_hidden_pain",
+    "label": "পর্ব ১২ • অদৃশ্য বাস্তবতা",
+    "title": "অদৃশ্য ব্যর্থতা ও শ্রম",
+    "sfx": null,
+    "from": 1121,
+    "to": 1343
+  },
+  {
+    "id": 9,
+    "type": "p12_why_feel_failed",
+    "key": "p12_why_feel_failed",
+    "label": "পর্ব ১২ • অদৃশ্য বাস্তবতা",
+    "title": "নিজেকে ব্যর্থ ভাবছ কেন?",
+    "sfx": "tension_hit.wav",
+    "from": 1343,
+    "to": 1472
+  },
+  {
+    "id": 10,
+    "type": "p12_champion_not_one_day",
+    "key": "p12_champion_not_one_day",
+    "label": "পর্ব ১২ • চ্যাম্পিয়নের সূত্র",
+    "title": "একদিনে চ্যাম্পিয়ন নয়",
+    "sfx": "pluck_hint.wav",
+    "from": 1472,
+    "to": 1573
+  },
+  {
+    "id": 11,
+    "type": "p12_countless_practice",
+    "key": "p12_countless_practice",
+    "label": "পর্ব ১২ • চ্যাম্পিয়নের সূত্র",
+    "title": "অসংখ্য অনুশীলন ও গড়া",
+    "sfx": "sparkle_cascade.wav",
+    "from": 1573,
+    "to": 1798
+  },
+  {
+    "id": 12,
+    "type": "p12_your_prep_season",
+    "key": "p12_your_prep_season",
+    "label": "পর্ব ১২ • তোমার সময়",
+    "title": "তোমারও প্রস্তুতির সময়",
+    "sfx": "soft_chime.wav",
+    "from": 1798,
+    "to": 1904
+  },
+  {
+    "id": 13,
+    "type": "p12_not_started_yet",
+    "key": "p12_not_started_yet",
+    "label": "পর্ব ১২ • তোমার সময়",
+    "title": "আয় বা ব্যবসা এখনো নয়",
+    "sfx": null,
+    "from": 1904,
+    "to": 2072
+  },
+  {
+    "id": 14,
+    "type": "p12_more_to_learn_ok",
+    "key": "p12_more_to_learn_ok",
+    "label": "পর্ব ১২ • তোমার সময়",
+    "title": "শেখার বাকি? তাতে কী!",
+    "sfx": "click.wav",
+    "from": 2072,
+    "to": 2213
+  },
+  {
+    "id": 15,
+    "type": "p12_time_becomes_gold",
+    "key": "p12_time_becomes_gold",
+    "label": "পর্ব ১২ • তোমার সময়",
+    "title": "প্রতিদিনের কাজই মূল্যবান",
+    "sfx": "shimmer.wav",
+    "from": 2213,
+    "to": 2451
+  },
+  {
+    "id": 16,
+    "type": "p12_stop_matching_pace",
+    "key": "p12_stop_matching_pace",
+    "label": "পর্ব ১২ • নিজস্ব গতি",
+    "title": "অন্যের গতিতে নয়!",
+    "sfx": "impact.wav",
+    "from": 2451,
+    "to": 2575
+  },
+  {
+    "id": 17,
+    "type": "p12_learned_more_today",
+    "key": "p12_learned_more_today",
+    "label": "পর্ব ১২ • ৩টি প্রশ্ন",
+    "title": "গতকালের চেয়ে বেশি?",
+    "sfx": "pluck_hint.wav",
+    "from": 2575,
+    "to": 2726
+  },
+  {
+    "id": 18,
+    "type": "p12_better_step_today",
+    "key": "p12_better_step_today",
+    "label": "পর্ব ১২ • ৩টি প্রশ্ন",
+    "title": "ভালো সিদ্ধান্ত ও পদক্ষেপ?",
+    "sfx": "click.wav",
+    "from": 2726,
+    "to": 2897
+  },
+  {
+    "id": 19,
+    "type": "p12_not_stopped_badge",
+    "key": "p12_not_stopped_badge",
+    "label": "পর্ব ১২ • ৩টি প্রশ্ন",
+    "title": "তুমি থেমে নেই!",
+    "sfx": "sparkle_cascade.wav",
+    "from": 2897,
+    "to": 2985
+  },
+  {
+    "id": 20,
+    "type": "p12_own_timeline_path",
+    "key": "p12_own_timeline_path",
+    "label": "পর্ব ১২ • নিজস্ব সময়সূচি",
+    "title": "তোমার পথ তোমারই",
+    "sfx": "soft_chime.wav",
+    "from": 2985,
+    "to": 3169
+  },
+  {
+    "id": 21,
+    "type": "p12_keep_belief_strong",
+    "key": "p12_keep_belief_strong",
+    "label": "পর্ব ১২ • নিজস্ব সময়সূচি",
+    "title": "বিশ্বাস ও উদ্দেশ্য",
+    "sfx": null,
+    "from": 3169,
+    "to": 3384
+  },
+  {
+    "id": 22,
+    "type": "p12_personal_oath_preview",
+    "key": "p12_personal_oath_preview",
+    "label": "পর্ব ১২ • ব্যক্তিগত অঙ্গীকার",
+    "title": "নিজের সাথে অঙ্গীকার",
+    "sfx": "sparkle_cascade.wav",
+    "from": 3384,
+    "to": 3611
+  },
+  {
+    "id": 23,
+    "type": "p12_part13_teaser",
+    "key": "p12_part13_teaser",
+    "label": "পরবর্তী পর্ব",
+    "title": "জানবে পর্ব ১৩-তে!",
+    "sfx": "riser.wav",
+    "from": 3611,
+    "to": 3669
+  },
+  {
+    "id": 24,
+    "type": "p12_follow_outro",
+    "key": "p12_follow_outro",
+    "label": "Kotha-কথা",
+    "title": "যুক্ত থাকুন প্রতিদিন",
+    "sfx": "soft_chime.wav",
+    "from": 3669,
+    "to": 3777
+  }
+]

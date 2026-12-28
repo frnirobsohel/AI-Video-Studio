@@ -58,3 +58,19 @@ Never drop `$3.79 Billion`, `$1.5 Billion`, or `500 km` raw without giving a phy
 
 ### Pattern 2 — Targeted Friend-Tag / Share Trigger + Action Hope
 > "আর যে বন্ধু এখনো [ভুল ধারণা / পুরোনো অপশন] নিয়ে বসে আছে, তাকে এই ভিডিওটা শেয়ার করে দিন। ভিডিওটি ভালো লাগলে চ্যানেলটি সাবস্ক্রাইব করে সাথেই থাকুন—দেখা হচ্ছে পরের গল্পে!"
+
+---
+
+## 5. Socket-X High-CTR Hardware Title & Cold-Open Formulas (52-Video Study)
+
+### Top-Performing Title Templates (Proven `177K–655K` Views)
+1. **Complete Buyer Matrix:** `"Every [Category/Brand/Part] Explained ([Year]). Which One Should You Buy?"` / বাংলা: `"[বছর] সালের সব [পার্টস/ব্র্যান্ড]-এর আসল পার্থক্য—কোনটা কিনবেন, কোনটা এড়িয়ে যাবেন?"`
+2. **Same-Core Brand Expose:** `"Every [Year] [Part] Brand Explained: What's the Real Difference?"` (`655K`, `556K`, `218K`) / বাংলা: `"ভেতরের চিপ তো একই—তবু ব্র্যান্ড ভেদে এত দামের পার্থক্য কেন?"`
+3. **Mistake Prevention:** `"Every [Part] Buying Mistake ([Year]): Watch Before You Buy"` / বাংলা: `"[পার্টস] কেনার আগে যে [৫টি] ভুল প্রায় সবাই করে"`
+4. **Empirical Ranking:** `"Every [Category] Ranked by [Real Metric / How Long It Actually Lasts]"` / বাংলা: `"কোন ব্র্যান্ডের [জিনিস] আসলেই বেশি দিন টেকে? বাস্তব ডেটায় পুরো র‍্যাঙ্কিং"`
+5. **Urgent Gatekeeper:** `"Stop Buying [Part] Until You Watch This ([Year] Guide)"` / বাংলা: `"[জিনিস] কেনার আগে এই ভিডিওটা না দেখলে ঠকবেন!"`
+
+### Dual-Metric Cold-Open Formulas (`0:00–0:28` Zero-Intro Style)
+- **Same Inside / Different Price Hook (`47_namWLTrbA1A` — `655K`):** `"ভেতরে তো একই চিপ—তবু একটা কার্ডের দাম ৫০ থেকে ১০০ ডলার বেশি কেন? শুধু লোগোর জন্য, নাকি ভেতরে সত্যিই বড় কোনো পার্থক্য আছে?"`
+- **Shocking Failure Stat Hook (`8aVZ38S30Is`):** `"[সংখ্যা]% ডিভাইস মাত্র এক বছরেই নষ্ট হয়ে গেছে! দামি লোগো দেখে কিনলেও এই ভুলটা কেন হয়?"`
+- **End-Payoff Loop (`0:25`):** `"...আর শেষের দিকে দেখাব একটা ফ্রি চেক / নির্দিষ্ট মডেল, যেটা কোনো সেল পেজে দেখলেও আমি কখনো কিনতাম না।"`
