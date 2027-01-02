@@ -24,3 +24,8 @@ category: documentary
 - [ ] প্রথম ৪০ অক্ষরে কৌতূহল তৈরি
 - [ ] দাবি যাচাই-করা, ভিডিওতে প্রমাণ আছে
 - [ ] সার্চ কীওয়ার্ড আছে (বাংলা+ইংরেজি)
+
+## ভাইরাল-অ্যালগরিদম আপডেট (2027-01-02)
+- প্রমাণিত সূত্র: [জেলা/উপজেলা] + [অদ্ভুত জীবিকা/কৌশল] অথবা [superlative জায়গা] + [জেলা]; global: [threshold crossed] + Now What?
+- Title+thumbnail জুটি CTR test: দুটো একই কথা বলবে না; thumbnail কৌতূহল, title প্রতিশ্রুতি। High CTR + low AVD = clickbait signal (YouTube)।
+- প্রমাণ: `references/viral-examples.md`। Shared: `skills/shared/algorithm-playbook.md`।

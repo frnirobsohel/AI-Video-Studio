@@ -24,3 +24,8 @@ updated: <YYYY-MM-DD>
 
 ## আউটপুট
 প্রতিবার ৩–৪টি title option + সুপারিশ; চূড়ান্ত পছন্দ owner-এর।
+
+## ভাইরাল-অ্যালগরিদম আপডেট (2027-01-02)
+- রেফারেন্স: শুধু viral outlier (3x+ median); প্রমাণ `references/viral-examples.md`-এ সূত্র+তারিখসহ।
+- তিন প্রশ্নে যাচাই: থামবে? শেষ করবে? পাঠাবে/সেভ করবে? নিয়ম: `skills/shared/algorithm-playbook.md`।
+- Title+thumbnail জুটি CTR test; hook 0–3s; hashtag FB/IG 3–5, YT ≤3, Shorts 2–3, TikTok 2–4; engagement bait নিষেধ।

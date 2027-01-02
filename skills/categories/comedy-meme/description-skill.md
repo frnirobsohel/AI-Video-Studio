@@ -28,3 +28,8 @@ category: comedy-meme
 - [ ] প্রথম লাইনে হুক, পাঞ্চলাইন ফাঁস নয়
 - [ ] মন্তব্যের প্রশ্ন আছে
 - [ ] অডিও/AI স্বচ্ছতা ঠিক আছে
+
+## ভাইরাল-অ্যালগরিদম আপডেট (2027-01-02)
+- চরিত্রের নাম + Part; comment trigger = দল/চরিত্র পক্ষ নেওয়া
+- Hashtag: FB/IG 3–5, YouTube কার্যকর ≤3, Shorts 2–3, TikTok 2–4 specific। Keyword প্রথম লাইনে, stuffing নয়। Chapters 00:00 থেকে ≥3টি ≥10s (long-form)।
+- প্রমাণ: `references/viral-examples.md`।

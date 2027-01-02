@@ -17,3 +17,6 @@
 - বিভ্রান্তিকর clickbait (ভিডিওতে নেই এমন জিনিস/ফলাফল), অন্যের thumbnail কপি, কারো মুখ অনুমতি ছাড়া।
 - ছোট ছোট অনেক লেখা, লোগোর ভিড়, watermark-ঢাকা ছবি।
 - বানানোর উপায়: কোডে (PIL/HTML/Remotion) বা image AI + টেক্সট আলাদা বসানো (AI টেক্সট ভুল করে)।
+
+## ভাইরাল-অ্যালগরিদম আপডেট (2027-01-02)
+বিস্তারিত: `skills/shared/algorithm-playbook.md`। সার: থামবে? শেষ করবে? পাঠাবে/সেভ করবে? — FB completion+share, YT CTR+satisfaction, IG sends/reach, TikTok finish vs skip। অপ্রমাণিত weight/threshold ব্যবহার নিষেধ।

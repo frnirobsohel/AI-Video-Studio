@@ -34,3 +34,8 @@ category: comedy-meme
 - [ ] মোড় ২৫–৩৫%-এর মধ্যে; সেটআপ টানা নয়
 - [ ] প্রতিটা সংলাপ লাইনের SRT টাইমস্ট্যাম্প আছে
 - [ ] শেষ দৃশ্য এক ফ্রেমে বোঝা যায় (freeze/থাম্বনেইল হিসেবেও)
+
+## ভাইরাল-অ্যালগরিদম আপডেট (2027-01-02)
+- serial চরিত্র + instant visual comedy; আগের পর্ব না দেখলেও বোঝা যাবে
+- Hook: 0–1s বিষয়+মোশন, 1–3s প্রতিশ্রুতি/দ্বন্দ্ব, 3–10s proof/প্রথম পয়েন্ট। Completion ও skip-ই FB/TikTok/IG-র মূল পরীক্ষা; generic "share/comment করুন" CTA নিষেধ।
+- প্রমাণ: `references/viral-examples.md`।

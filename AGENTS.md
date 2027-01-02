@@ -39,3 +39,8 @@
 - Any AI: start at this file + `SKILL.md`; pointers `CLAUDE.md`, `GEMINI.md`, `.cursor/rules/`, `.github/muse-instructions.md`, `CONVENTIONS.md`, `.agents/skills/` must stay thin, no duplicated rules.
 - Token saving: load entry + one category + applicable shared rules only. Each category skill names its program/tool per job.
 - All gates above unchanged, including NEVER push without explicit user permission.
+
+## 4. Viral-Only + Algorithm-First (2027-01-02)
+- Reference study = viral outliers only (views ÷ median of last 10–30 same-format uploads; 3x+ study, 5x+ replicate, 10x+ full teardown). Normal videos are not evidence.
+- Think like the algorithms: stop? finish? send/save? Platform table in `skills/shared/algorithm-playbook.md`; per-category proof in `skills/categories/<category>/references/viral-examples.md`.
+- No invented algorithm weights/thresholds; metrics only with source + snapshot date; paid views ≠ organic viral.

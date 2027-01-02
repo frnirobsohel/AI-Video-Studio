@@ -18,3 +18,6 @@
 
 ## Title+Thumbnail জুটি যাচাই (adopted)
 টাইটেল আর থাম্বনেইল একসঙ্গে লিন্ট করো: একই কথা দুই জায়গায় নয়, থাম্বনেইল কৌতূহল + টাইটেল প্রতিশ্রুতি। প্রকাশের আগে হুক স্কোর দাও (হিউরিস্টিক, গ্যারান্টি নয়)। সংখ্যা বানাবে না।
+
+## ভাইরাল-অ্যালগরিদম আপডেট (2027-01-02)
+বিস্তারিত: `skills/shared/algorithm-playbook.md`। সার: থামবে? শেষ করবে? পাঠাবে/সেভ করবে? — FB completion+share, YT CTR+satisfaction, IG sends/reach, TikTok finish vs skip। অপ্রমাণিত weight/threshold ব্যবহার নিষেধ।

@@ -1,7 +1,7 @@
 ---
 name: video-skill-agent
 description: Facebook/YouTube ভিডিও দেখে ক্যাটাগরি অনুযায়ী পুনঃব্যবহারযোগ্য skill file তৈরি/আপডেট করে — video, script, thumbnail, title, description skill সহ।
-version: 1.0.0
+version: 2.0.0
 updated: 2027-01-02
 ---
 
@@ -70,3 +70,16 @@ skills/categories/<category>/
 - **No push without permission:** GitHub-এ push/commit owner-এর স্পষ্ট অনুমতি ছাড়া নয়; আগে diff/সারসংক্ষেপ দেখাও।
 - স্ক্রিপ্ট sign-off, audio integrity check, preview-before-render — এই gate-গুলো মূল pipeline-এর; skill ফাইলে এগুলো দুর্বল করা যাবে না।
 - ডাউনলোড করা ভিডিও/অডিও, কুকি বা লগইন তথ্য repo-তে নয়।
+
+## ভাইরাল-মাত্র রেফারেন্স নির্বাচন (2027-01-02, owner নির্দেশ)
+**Normal ভিডিও দেখবে না।** প্রতিটা ক্যাটাগরিতে শুধু viral outlier study করবে:
+- `outlier = views ÷ median(শেষ 10–30 একই format upload)`; 3x+ study, 5x+ replicate candidate, 10x+ পুরো structure। Views/subscriber একা যথেষ্ট নয়।
+- সঙ্গে: বয়স ও velocity (24/48h), like/share/save/comment per 1,000 views, recency (recent breakout বনাম evergreen outlier আলাদা চিহ্নিত), fame/season/news-ই কারণ কিনা, ছোট account-এ একই format চলেছে কিনা।
+- Metrics শুধু পাবলিক/সূত্রসহ, snapshot তারিখসহ; না পেলে "যাচাই হয়নি" — সংখ্যা বানানো নিষেধ। Paid ad views organic viral নয়।
+- প্রতিটা ক্যাটাগরির প্রমাণ ফাইল: `skills/categories/<category>/references/viral-examples.md`।
+
+## অ্যালগরিদমের মতো ভাবা (title/description/script শক্তিশালী করতে)
+- মূল প্রশ্ন তিনটা: মানুষ **থামবে**? **শেষ করবে**? **পাঠাবে/সেভ করবে**? প্রতিটা script/title/description সিদ্ধান্ত এই তিনে মাপো।
+- Platform signal ও সিদ্ধান্তের টেবিল: `skills/shared/algorithm-playbook.md` (FB completion+WhatsApp share, YT CTR+satisfaction, IG sends/reach, TikTok finish vs skip)।
+- কোনো platform-ই exact weight প্রকাশ করেনি; "share=5x", "70% cutoff" জাতীয় অপ্রমাণিত সংখ্যা skill-এ লিখবে না।
+- Engagement bait, clickbait, repost/watermark — distribution/monetization ঝুঁকি; ethical comment প্রশ্ন ও save-যোগ্য value ব্যবহার করো।

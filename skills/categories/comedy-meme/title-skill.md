@@ -26,3 +26,8 @@ category: comedy-meme
 - [ ] পাঞ্চলাইন ফাঁস হয়নি
 - [ ] প্রথম লাইনেই পরিস্থিতি+কৌতূহল
 - [ ] ভিডিওতে যা আছে, টাইটেলে তার বেশি দাবি নেই
+
+## ভাইরাল-অ্যালগরিদম আপডেট (2027-01-02)
+- প্রমাণিত সূত্র: [চেনা চরিত্র] + [সহজ object payoff] + Part N; অথবা [rivalry নাম] একাই hook
+- Title+thumbnail জুটি CTR test: দুটো একই কথা বলবে না; thumbnail কৌতূহল, title প্রতিশ্রুতি। High CTR + low AVD = clickbait signal (YouTube)।
+- প্রমাণ: `references/viral-examples.md`। Shared: `skills/shared/algorithm-playbook.md`।

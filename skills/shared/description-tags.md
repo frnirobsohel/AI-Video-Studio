@@ -23,3 +23,6 @@
 - AI ভয়েস/ছবি ব্যবহারে প্ল্যাটফর্মের disclosure নিয়ম মানো; music credit/license লাইন রাখো (voice-music.md)।
 - Facebook পোস্টে: প্রথম লাইনে hook, তারপর ২–৩ লাইন, শেষে প্রশ্ন-CTA + ৩–৫ hashtag; লিংক কমেন্টে দিলে reach ভালো হতে পারে।
 - প্রতিটা ভিডিওর metadata (title options, description, tags, chapters) `output/metadata/`-তে ফাইল আকারে সেভ করো।
+
+## ভাইরাল-অ্যালগরিদম আপডেট (2027-01-02)
+বিস্তারিত: `skills/shared/algorithm-playbook.md`। সার: থামবে? শেষ করবে? পাঠাবে/সেভ করবে? — FB completion+share, YT CTR+satisfaction, IG sends/reach, TikTok finish vs skip। অপ্রমাণিত weight/threshold ব্যবহার নিষেধ।

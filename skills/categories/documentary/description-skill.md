@@ -30,3 +30,8 @@ category: documentary
 - [ ] চ্যাপ্টার টাইমস্ট্যাম্প আসল ভিডিওর সঙ্গে মিলেছে
 - [ ] স্বচ্ছতা নোট + সূত্র-লিংক আছে
 - [ ] সংখ্যা স্ক্রিপ্ট/থাম্বনেইলের সঙ্গে এক
+
+## ভাইরাল-অ্যালগরিদম আপডেট (2027-01-02)
+- এলাকার নাম + বিষয় keyword প্রথম লাইনে; স্থানীয় দর্শকের share trigger
+- Hashtag: FB/IG 3–5, YouTube কার্যকর ≤3, Shorts 2–3, TikTok 2–4 specific। Keyword প্রথম লাইনে, stuffing নয়। Chapters 00:00 থেকে ≥3টি ≥10s (long-form)।
+- প্রমাণ: `references/viral-examples.md`।

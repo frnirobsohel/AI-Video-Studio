@@ -26,3 +26,6 @@
 
 ## Retention-cliff রিডার (adopted)
 প্রকাশের পর গ্রাফে খাড়া পতনের সেকেন্ড বের করে ওই মুহূর্তে বলা কথাগুলো লিখে রাখো — পরের ভিডিওতে ওই ধরনের অংশ বাদ/ছোট করো। নিজের চ্যানেলের মিডিয়ানের সঙ্গে তুলনা করো, অন্যের ভিউয়ের সঙ্গে নয়।
+
+## ভাইরাল-অ্যালগরিদম আপডেট (2027-01-02)
+বিস্তারিত: `skills/shared/algorithm-playbook.md`। সার: থামবে? শেষ করবে? পাঠাবে/সেভ করবে? — FB completion+share, YT CTR+satisfaction, IG sends/reach, TikTok finish vs skip। অপ্রমাণিত weight/threshold ব্যবহার নিষেধ।
