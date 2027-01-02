@@ -1,9 +1,10 @@
 ---
-name: ads-promo-skill
-version: 0.1.0
-category: ads-promo
-type: category-skill
-language: bn
+name: ads-promo
+description: "ads-promo category video production skill: hook, structure, script, thumbnail, title, description, program choice and QC. Use when making a ads-promo video."
+metadata:
+  version: "1.0.0"
+  category: ads-promo
+  language: bn
 ---
 
 # বিজ্ঞাপন / প্রোমো — ক্যাটাগরি স্কিল

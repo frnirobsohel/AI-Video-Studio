@@ -1,9 +1,10 @@
 ---
-name: vlog-blog-skill
-version: 0.1.0
-category: vlog-blog
-type: category-skill
-language: bn
+name: vlog-blog
+description: "vlog-blog category video production skill: hook, structure, script, thumbnail, title, description, program choice and QC. Use when making a vlog-blog video."
+metadata:
+  version: "1.0.0"
+  category: vlog-blog
+  language: bn
 ---
 
 # ভ্লগ / ব্লগ — ক্যাটাগরি স্কিল

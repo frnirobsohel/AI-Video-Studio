@@ -1,9 +1,10 @@
 ---
-name: tech-ai-skill
-version: 0.1.0
-category: tech-ai
-type: category-skill
-language: bn
+name: tech-ai
+description: "tech-ai category video production skill: hook, structure, script, thumbnail, title, description, program choice and QC. Use when making a tech-ai video."
+metadata:
+  version: "1.0.0"
+  category: tech-ai
+  language: bn
 ---
 
 # টেক / AI — ক্যাটাগরি স্কিল

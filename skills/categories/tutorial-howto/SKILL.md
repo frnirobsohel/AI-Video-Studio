@@ -1,9 +1,10 @@
 ---
-name: tutorial-howto-skill
-version: 0.1.0
-category: tutorial-howto
-type: category-skill
-language: bn
+name: tutorial-howto
+description: "tutorial-howto category video production skill: hook, structure, script, thumbnail, title, description, program choice and QC. Use when making a tutorial-howto video."
+metadata:
+  version: "1.0.0"
+  category: tutorial-howto
+  language: bn
 ---
 
 # টিউটোরিয়াল / হাউ-টু — ক্যাটাগরি স্কিল

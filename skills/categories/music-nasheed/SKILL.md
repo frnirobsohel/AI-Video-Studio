@@ -1,9 +1,10 @@
 ---
-name: music-nasheed-skill
-version: 0.1.0
-category: music-nasheed
-type: category-skill
-language: bn
+name: music-nasheed
+description: "music-nasheed category video production skill: hook, structure, script, thumbnail, title, description, program choice and QC. Use when making a music-nasheed video."
+metadata:
+  version: "1.0.0"
+  category: music-nasheed
+  language: bn
 ---
 
 # মিউজিক / নাশিদ — ক্যাটাগরি স্কিল

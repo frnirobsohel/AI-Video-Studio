@@ -1,9 +1,10 @@
 ---
-name: food-skill
-version: 0.1.0
-category: food
-type: category-skill
-language: bn
+name: food
+description: "food category video production skill: hook, structure, script, thumbnail, title, description, program choice and QC. Use when making a food video."
+metadata:
+  version: "1.0.0"
+  category: food
+  language: bn
 ---
 
 # খাবার / রেসিপি — ক্যাটাগরি স্কিল

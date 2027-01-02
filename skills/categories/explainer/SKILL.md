@@ -1,9 +1,10 @@
 ---
-name: explainer-skill
-version: 0.1.0
-category: explainer
-type: category-skill
-language: bn
+name: explainer
+description: "explainer category video production skill: hook, structure, script, thumbnail, title, description, program choice and QC. Use when making a explainer video."
+metadata:
+  version: "1.0.0"
+  category: explainer
+  language: bn
 ---
 
 # এক্সপ্লেইনার (ব্যাখ্যামূলক) — ক্যাটাগরি স্কিল

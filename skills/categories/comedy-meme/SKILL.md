@@ -1,8 +1,10 @@
 ---
 name: comedy-meme
-version: 1.0.0
-category: comedy-meme
-description: বাংলা কমেডি/মিম রিল — কনট্রাস্ট হুক, Remotion 2D+3D মোশন, অডিও-সিঙ্ক ক্যাপশন, loop।
+description: "বাংলা কমেডি/মিম রিল — কনট্রাস্ট হুক, Remotion 2D+3D মোশন, অডিও-সিঙ্ক ক্যাপশন, loop।"
+metadata:
+  version: "1.0.0"
+  category: comedy-meme
+  language: bn
 ---
 
 # কমেডি-মিম স্কিল

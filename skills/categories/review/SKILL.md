@@ -1,9 +1,10 @@
 ---
-name: review-skill
-version: 0.1.0
-category: review
-type: category-skill
-language: bn
+name: review
+description: "review category video production skill: hook, structure, script, thumbnail, title, description, program choice and QC. Use when making a review video."
+metadata:
+  version: "1.0.0"
+  category: review
+  language: bn
 ---
 
 # রিভিউ (পণ্য/সেবা) — ক্যাটাগরি স্কিল

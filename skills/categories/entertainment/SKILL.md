@@ -1,9 +1,10 @@
 ---
-name: entertainment-skill
-version: 0.1.0
-category: entertainment
-type: category-skill
-language: bn
+name: entertainment
+description: "entertainment category video production skill: hook, structure, script, thumbnail, title, description, program choice and QC. Use when making a entertainment video."
+metadata:
+  version: "1.0.0"
+  category: entertainment
+  language: bn
 ---
 
 # বিনোদন — ক্যাটাগরি স্কিল

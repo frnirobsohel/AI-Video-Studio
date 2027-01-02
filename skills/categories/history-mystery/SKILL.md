@@ -1,9 +1,10 @@
 ---
-name: history-mystery-skill
-version: 0.1.0
-category: history-mystery
-type: category-skill
-language: bn
+name: history-mystery
+description: "history-mystery category video production skill: hook, structure, script, thumbnail, title, description, program choice and QC. Use when making a history-mystery video."
+metadata:
+  version: "1.0.0"
+  category: history-mystery
+  language: bn
 ---
 
 # ইতিহাস / রহস্য — ক্যাটাগরি স্কিল

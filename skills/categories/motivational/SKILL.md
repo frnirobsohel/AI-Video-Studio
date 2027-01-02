@@ -1,9 +1,10 @@
 ---
-name: motivational-skill
-version: 0.1.0
-category: motivational
-type: category-skill
-language: bn
+name: motivational
+description: "motivational category video production skill: hook, structure, script, thumbnail, title, description, program choice and QC. Use when making a motivational video."
+metadata:
+  version: "1.0.0"
+  category: motivational
+  language: bn
 ---
 
 # মোটিভেশনাল — ক্যাটাগরি স্কিল

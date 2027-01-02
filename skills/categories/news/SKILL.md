@@ -1,9 +1,10 @@
 ---
-name: news-skill
-version: 0.1.0
-category: news
-type: category-skill
-language: bn
+name: news
+description: "news category video production skill: hook, structure, script, thumbnail, title, description, program choice and QC. Use when making a news video."
+metadata:
+  version: "1.0.0"
+  category: news
+  language: bn
 ---
 
 # নিউজ / সংবাদ — ক্যাটাগরি স্কিল

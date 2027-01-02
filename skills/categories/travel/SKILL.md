@@ -1,9 +1,10 @@
 ---
-name: travel-skill
-version: 0.1.0
-category: travel
-type: category-skill
-language: bn
+name: travel
+description: "travel category video production skill: hook, structure, script, thumbnail, title, description, program choice and QC. Use when making a travel video."
+metadata:
+  version: "1.0.0"
+  category: travel
+  language: bn
 ---
 
 # ভ্রমণ — ক্যাটাগরি স্কিল

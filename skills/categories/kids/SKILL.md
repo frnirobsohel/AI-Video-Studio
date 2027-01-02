@@ -1,9 +1,10 @@
 ---
-name: kids-skill
-version: 0.1.0
-category: kids
-type: category-skill
-language: bn
+name: kids
+description: "kids category video production skill: hook, structure, script, thumbnail, title, description, program choice and QC. Use when making a kids video."
+metadata:
+  version: "1.0.0"
+  category: kids
+  language: bn
 ---
 
 # শিশুদের কনটেন্ট — ক্যাটাগরি স্কিল

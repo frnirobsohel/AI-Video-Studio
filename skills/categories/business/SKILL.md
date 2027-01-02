@@ -1,9 +1,10 @@
 ---
-name: business-skill
-version: 0.1.0
-category: business
-type: category-skill
-language: bn
+name: business
+description: "business category video production skill: hook, structure, script, thumbnail, title, description, program choice and QC. Use when making a business video."
+metadata:
+  version: "1.0.0"
+  category: business
+  language: bn
 ---
 
 # ব্যবসা / উদ্যোক্তা — ক্যাটাগরি স্কিল

@@ -1,8 +1,10 @@
 ---
 name: documentary
-version: 1.0.0
-category: documentary
-description: বাংলা গল্প-ভিত্তিক ডকুমেন্টারি/এক্সপ্লেইনার — গবেষণা, হুক, অধ্যায়, রিটেনশন, QC।
+description: "বাংলা গল্প-ভিত্তিক ডকুমেন্টারি/এক্সপ্লেইনার — গবেষণা, হুক, অধ্যায়, রিটেনশন, QC।"
+metadata:
+  version: "1.0.0"
+  category: documentary
+  language: bn
 ---
 
 # ডকুমেন্টারি স্কিল

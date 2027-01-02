@@ -1,9 +1,10 @@
 ---
-name: story-shortfilm-skill
-version: 0.1.0
-category: story-shortfilm
-type: category-skill
-language: bn
+name: story-shortfilm
+description: "story-shortfilm category video production skill: hook, structure, script, thumbnail, title, description, program choice and QC. Use when making a story-shortfilm video."
+metadata:
+  version: "1.0.0"
+  category: story-shortfilm
+  language: bn
 ---
 
 # গল্প / শর্টফিল্ম — ক্যাটাগরি স্কিল

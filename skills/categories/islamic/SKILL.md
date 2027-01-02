@@ -1,9 +1,10 @@
 ---
-name: islamic-skill
-version: 0.1.0
-category: islamic
-type: category-skill
-language: bn
+name: islamic
+description: "islamic category video production skill: hook, structure, script, thumbnail, title, description, program choice and QC. Use when making a islamic video."
+metadata:
+  version: "1.0.0"
+  category: islamic
+  language: bn
 ---
 
 # ইসলামিক কনটেন্ট — ক্যাটাগরি স্কিল

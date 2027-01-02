@@ -1,9 +1,10 @@
 ---
-name: gaming-skill
-version: 0.1.0
-category: gaming
-type: category-skill
-language: bn
+name: gaming
+description: "gaming category video production skill: hook, structure, script, thumbnail, title, description, program choice and QC. Use when making a gaming video."
+metadata:
+  version: "1.0.0"
+  category: gaming
+  language: bn
 ---
 
 # গেমিং — ক্যাটাগরি স্কিল
