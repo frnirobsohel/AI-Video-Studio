@@ -49,3 +49,7 @@ AI-Video-Studio/
 3. **টপিক বলুন:** AI-কে শুধু বলুন কী ধরনের ভিডিও বানাতে চান (যেমন: *"HDD vs SSD টেক এক্সপ্লেইনার বানাও"* বা *"GTA 6 টপ সিক্রেট এন্টারটেইনমেন্ট ভিডিও বানাও"*)।
 4. **স্ক্রিপ্ট ও ভয়েস:** AI আপনাকে রিসার্চ করা স্ক্রিপ্ট, ৩–৪টি টাইটেল এবং ElevenLabs-এ এক ক্লিকে কপি-পেস্ট করার মতো ক্লিন ভয়েসওভার স্ক্রিপ্ট দেবে। ভয়েস আপলোড করলে আগে অডিও মিলিয়ে চেক করে তবেই ভিডিও বানাবে।
 5. **প্রিভিউ তারপর রেন্ডার:** রেন্ডারের আগে ব্রাউজারে লাইভ প্রিভিউ (`http://localhost:3110/MainVideo`) দেখাবে। আপনি **`"render koro"`** বললে ফাইনাল 60fps MP4, `.png`/`.jpg` থাম্বনেইল এবং YouTube + Facebook মেটাডাটা `output/` ফোল্ডারে সেভ হবে।
+
+## 🗂️ Category Skill Folders + Any-AI (2027-01-02)
+20 categories under `skills/categories/<category>/`, each with video/script/thumbnail/title/description skills, references and examples. Shared rules in `skills/shared/`, templates in `skills/templates/`, reference-video learning agent in `skills/video-skill-agent/`.
+Works with **any AI** — Claude, Codex, Gemini, Antigravity, Cursor, Muse, Grok, Aider, Muse. Just give the repo link and say: read `AGENTS.md` + `SKILL.md`, then only the relevant category skill (low token, better video). See [docs/ANY-AI-QUICKSTART.md](docs/ANY-AI-QUICKSTART.md) and [docs/REORGANIZE-2027-01-02.md](docs/REORGANIZE-2027-01-02.md).

@@ -32,3 +32,10 @@
 3. [`skills/scriptwriter/SKILL.md`](./skills/scriptwriter/SKILL.md) — High-retention script + voiceover formatting + SEO package.
 4. [`skills/video-producer/SKILL.md`](./skills/video-producer/SKILL.md) & [`skills/video-producer/lessons_learned.md`](./skills/video-producer/lessons_learned.md) — Remotion visuals, acoustic sync, 8kHz RMS subtitles, speaker-safe audio, thumbnail & 60fps export.
 5. [`skills/self-improver/SKILL.md`](./skills/self-improver/SKILL.md) & [`reference/learned_patterns.md`](./reference/learned_patterns.md) — Tutorial/reference digestion & autonomous online/GitHub skill evolution.
+
+## 3. Category Folders, Any-AI Entry Points, Token Rules (2027-01-02)
+- Canonical: `skills/categories/<category>/{SKILL,script-skill,thumbnail-skill,title-skill,description-skill}.md` + `references/` + `examples/` (20 categories). Legacy flat playbooks kept; folder wins.
+- Shared rules in `skills/shared/`; templates in `skills/templates/`; Facebook/YouTube reference-video → skill agent in `skills/video-skill-agent/AGENT.md`.
+- Any AI: start at this file + `SKILL.md`; pointers `CLAUDE.md`, `GEMINI.md`, `.cursor/rules/`, `.github/muse-instructions.md`, `CONVENTIONS.md`, `.agents/skills/` must stay thin, no duplicated rules.
+- Token saving: load entry + one category + applicable shared rules only. Each category skill names its program/tool per job.
+- All gates above unchanged, including NEVER push without explicit user permission.

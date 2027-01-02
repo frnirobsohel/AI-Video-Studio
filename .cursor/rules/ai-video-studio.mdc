@@ -1,0 +1,7 @@
+---
+description: AI Video Studio — read AGENTS.md and SKILL.md, then only the relevant category skill
+alwaysApply: true
+---
+Follow [AGENTS.md](../../AGENTS.md) and [SKILL.md](../../SKILL.md).
+Load only `skills/categories/<category>/` for the requested video type plus applicable `skills/shared/` rules. Do not read the whole repo (token saving).
+Gates: script sign-off, audio integrity check, preview before render, never push without user permission.

@@ -1,0 +1,39 @@
+---
+name: <category>
+description: <এক লাইনে: এই ধরনের ভিডিও কী, কার জন্য>
+version: 0.1.0
+updated: <YYYY-MM-DD>
+inherits: skills/shared/{retention,captions,voice-music,thumbnail,title,description-tags}.md
+---
+
+# <Category> — মূল Skill
+
+## পরিচিতি
+- ফরম্যাট: <16:9 / 9:16>, দৈর্ঘ্য: <মিনিট/সেকেন্ড>, ভাষা: <বাংলা/ইংরেজি>
+- দর্শক: <কে দেখে, কেন দেখে>
+
+## কাঠামো (টাইমিং টেবিল)
+| অংশ | সময় | কী হয় |
+|---|---|---|
+| Hook | 0–3s | |
+| | | |
+| Payoff + CTA | শেষ 15s | |
+
+## প্রোগ্রাম নির্বাচন
+| কাজ | প্রথম পছন্দ | বিকল্প | কেন |
+|---|---|---|---|
+| ভিজ্যুয়াল | Remotion | Google Flow (Veo) | |
+| ভয়েস | নিজের রেকর্ড | ElevenLabs | |
+| মিউজিক/এডিট | Pixabay / FFmpeg | | |
+
+## এই ক্যাটাগরির বিশেষ নিয়ম (shared থেকে ব্যতিক্রম)
+-
+
+## এড়িয়ে চলা
+-
+
+## Gates
+স্ক্রিপ্ট sign-off → audio integrity → preview → owner বললে render। Push অনুমতি ছাড়া নয়।
+
+## References
+- `references/<video-slug>.md` — <কী শেখা>

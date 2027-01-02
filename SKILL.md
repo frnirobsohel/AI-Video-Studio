@@ -100,3 +100,22 @@ When user uploads narration `.mp3`/`.wav` (or uses TTS):
 ### Stage 8 — Autonomous Skill Evolution & Clean Archive
 1. Log any newly solved problem, visual prop, or user preference into [`skills/video-producer/lessons_learned.md`](./skills/video-producer/lessons_learned.md) and [`reference/learned_patterns.md`](./reference/learned_patterns.md), and push clean skill improvements to `frnirobsohel/AI-Video-Studio` when ready.
 2. Archive project deliverables via `node studio/scripts/archive_project.cjs <slug>` before beginning the next video.
+
+---
+
+## Category Skill Folders (2027-01-02 reorganization)
+Canonical category skills now live as folders: `skills/categories/<category>/` each with
+`SKILL.md`, `script-skill.md`, `thumbnail-skill.md`, `title-skill.md`, `description-skill.md`,
+`references/`, `examples/`. Categories: documentary, explainer, comedy-meme, story-shortfilm,
+islamic, motivational, news, review, tutorial-howto, vlog-blog, tech-ai, history-mystery,
+business, kids, music-nasheed, food, travel, gaming, ads-promo, entertainment.
+Old flat `skills/categories/*.md` playbooks remain as legacy reference; folder wins on conflict.
+Common rules: `skills/shared/{retention,captions,voice-music,thumbnail,title,description-tags}.md`.
+Templates: `skills/templates/`. Reference-video learning agent: `skills/video-skill-agent/AGENT.md`.
+
+## Any-AI Support + Token Saving
+Works with Claude, Codex, Gemini, Antigravity, Cursor, Muse, Grok, Aider, Muse — entry pointers:
+`AGENTS.md` (universal), `CLAUDE.md`, `GEMINI.md`, `.cursor/rules/`, `.github/muse-instructions.md`,
+`CONVENTIONS.md`, `.agents/skills/`. Single source of truth stays here + AGENTS.md; pointers never duplicate rules.
+Token rule: read entry + ONLY the relevant category folder + applicable shared rules. Never load the whole repo.
+Each category SKILL.md states which program to use (Remotion / Google Flow-Veo / ElevenLabs / FFmpeg / Whisper / Pixabay).
